@@ -1,1 +1,71 @@
-<!doctype html><title>Christmas dinner</title>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#4b1022">
+  <title>Christmas dinner</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='18' r='12' fill='%23f08a24'/><path d='M16 8c2-5 7-6 11-5-1 5-6 7-11 5z' fill='%232f5d43'/></svg>">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <svg class="clementines" viewBox="0 0 220 96" aria-hidden="true">
+      <path class="leaf" d="M92 34C78 10 48 6 26 14c12 22 42 32 66 20z"/>
+      <path class="leaf dark" d="M100 32c0-20 18-32 42-30-2 20-20 34-42 30z"/>
+      <circle class="fruit" cx="84" cy="62" r="32"/>
+      <circle class="fruit deep" cx="140" cy="66" r="28"/>
+      <path class="stem" d="M80 34l4-7 4 7 7 1-6 4-5 5-5-5-6-4z"/>
+    </svg>
+    <h1 id="title">Christmas dinner</h1>
+  </header>
+
+  <main>
+    <noscript><p>This page needs JavaScript to save your reply.</p></noscript>
+    <p id="status" role="status">Loading…</p>
+
+    <form id="invite" hidden>
+      <h2>Your invite code</h2>
+      <label for="code">Type the code Advait sent you</label>
+      <input id="code" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+      <button>Open the invitation</button>
+    </form>
+
+    <div id="party" hidden>
+      <dl class="details">
+        <div><dt>Date</dt><dd id="date"></dd></div>
+        <div><dt>Time</dt><dd id="time"></dd></div>
+        <div><dt>Place</dt><dd id="place"></dd></div>
+      </dl>
+
+      <form id="rsvp">
+        <h2>Are you coming?</h2>
+        <fieldset>
+          <legend class="sr-only">Are you coming?</legend>
+          <label class="choice"><input type="radio" name="coming" value="yes" required><span>I’m coming</span></label>
+          <label class="choice"><input type="radio" name="coming" value="no"><span>I can’t come</span></label>
+        </fieldset>
+
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" maxlength="60" required>
+
+        <div id="allergies-field">
+          <label for="allergies">Allergies or food you don’t eat</label>
+          <textarea id="allergies" name="allergies" rows="2" maxlength="300" aria-describedby="allergies-hint"></textarea>
+          <p class="hint" id="allergies-hint">Leave this empty if you have none. Everyone with the invite link can see your reply.</p>
+        </div>
+
+        <button id="save">Send reply</button>
+        <p id="form-message" role="status"></p>
+      </form>
+
+      <section>
+        <h2 id="count"></h2>
+        <ul id="guests"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

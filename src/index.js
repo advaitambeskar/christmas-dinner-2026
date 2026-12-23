@@ -8,7 +8,7 @@ export default {
 
     // Everything behind /api/ is for invited guests only. No code set means nobody gets in.
     if (!env.INVITE_CODE) return fail(500, "The host still has to set INVITE_CODE.");
-    if (request.headers.get("X-Invite-Code") !== env.INVITE_CODE) {
+    if (request.headers.get("X-Invite-Code") !== encodeURIComponent(env.INVITE_CODE)) {
       return fail(401, "That invite code is not right.");
     }
 
