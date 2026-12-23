@@ -15,7 +15,7 @@ A one-page menu for Christmas dinner. It is plain HTML and CSS, with no build st
 
 A word-guessing game for one shared phone, in `docs/save-the-dinner`, at https://christmas-dinner-2026.advait-account.workers.dev/save-the-dinner/. It has no server: scores and used words stay on the phone.
 
-The words are in `docs/save-the-dinner/words.txt`, one card per line, as `Snowman: snow, carrot, build`. The game skips any line it can't read, and "See all the words" in the game lists the ones it skipped.
+The words are in `docs/save-the-dinner/words.txt`, one card per line, as `Shrek: green, ogre, donkey`. The game skips any line it can't read, and "See all the words" in the game lists the ones it skipped.
 
 ## Before you publish
 

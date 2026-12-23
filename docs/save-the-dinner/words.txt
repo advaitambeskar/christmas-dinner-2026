@@ -2,165 +2,992 @@
 // One card per line: the word to guess, a colon, then the words the clue-giver can't say, with commas between them.
 // A line that starts with # begins a new group of words. A line that starts with // is a note, and the game ignores it.
 
-# Christmas and winter
-Snowman: snow, carrot, build
-Mistletoe: kiss, hang, plant
-Stocking: Santa, hang, fireplace
-Reindeer: Santa, sleigh, Rudolph
-Sleigh: Santa, reindeer, ride
-Tinsel: tree, shiny, decorate
-Bauble: tree, ball, hang
-Advent calendar: chocolate, door, December
-Christmas cracker: pull, bang, joke
-Paper crown: cracker, hat, head
-Turkey: bird, roast, gobble
-Mince pie: Santa, pastry, eat
-Christmas pudding: fire, dessert, brandy
-Eggnog: drink, milk, rum
-Gingerbread man: biscuit, run, icing
-Gingerbread house: build, sweets, biscuit
-Candy cane: red, white, stripes
-Yule log: chocolate, cake, wood
-Mulled wine: hot, red, spices
-Brussels sprouts: green, vegetable, hate
-Pigs in blankets: sausage, bacon, wrapped
-Wrapping paper: present, gift, cover
-Ribbon: bow, present, tie
-Gift tag: name, present, label
-Secret Santa: gift, office, anonymous
-Elf: Santa, small, helper
-Father Christmas: Santa, presents, beard
-Rudolph: red, nose, reindeer
-Chimney: Santa, smoke, roof
-Fireplace: warm, logs, burn
-Carol singer: door, songs, choir
-Silent Night: song, carol, holy
-Jingle Bells: song, sleigh, ring
-Nativity play: school, Jesus, Mary
-Three wise men: gold, kings, gifts
-Shepherd: sheep, field, flock
-Manger: Jesus, baby, hay
-Frankincense: gold, myrrh, wise men
-Star: sky, night, twinkle
-Angel: wings, heaven, halo
-Holly: berries, prickly, green
-Ivy: climb, wall, holly
-Poinsettia: plant, red, flower
-Wreath: door, circle, hang
-Fairy lights: tree, bulbs, twinkle
-Candle: wax, flame, wick
-Boxing Day: Christmas, after, sales
-New Year's Eve: midnight, countdown, December
-Auld Lang Syne: New Year, song, midnight
-Resolution: New Year, promise, January
-Fireworks: sky, bang, November
-Snowball: throw, fight, round
-Snowflake: unique, cold, fall
-Snow angel: lie, arms, wings
-Snowboard: slope, stand, ski
-Snowplough: road, clear, lorry
-Sledge: hill, snow, slide
-Igloo: ice, house, Inuit
-Icicle: hang, frozen, drip
-Frost: cold, window, ice
-Blizzard: snow, storm, wind
-Avalanche: snow, mountain, slide
-Ice skating: rink, blades, frozen
-Ice rink: skate, frozen, hockey
-Skiing: snow, slope, poles
-Ski lift: mountain, chair, up
-Hot chocolate: drink, marshmallow, cocoa
-Marshmallow: soft, toast, campfire
-Christmas jumper: wear, knit, ugly
-Mittens: hands, gloves, fingers
-Scarf: neck, wrap, warm
-Woolly hat: head, warm, bobble
-Earmuffs: ears, warm, headphones
-Snow globe: shake, glass, inside
-Nutcracker: ballet, soldier, Tchaikovsky
-Pantomime: behind, stage, dame
-The Grinch: green, stole, Christmas
-Scrooge: Dickens, ghosts, mean
-Home Alone: Kevin, burglars, film
-Elf on the Shelf: toy, naughty, move
-North Pole: Santa, cold, top
-Lapland: Finland, Santa, reindeer
-Naughty list: Santa, nice, coal
-Lump of coal: black, naughty, stocking
-Letter to Santa: write, wish, post
-Toy workshop: elves, make, Santa
-Christmas card: post, write, envelope
-Christmas tree: decorate, pine, December
-Pine needles: tree, floor, green
-Christmas market: stalls, Germany, wooden
-Christmas shopping: buy, presents, busy
-Batteries not included: toy, power, box
-Leftovers: food, after, fridge
-Cranberry sauce: red, turkey, berries
-Bread sauce: turkey, white, crumbs
-Gravy: meat, brown, pour
-Stuffing: turkey, sage, inside
-Roast potatoes: oven, crispy, goose fat
-Parsnip: vegetable, white, carrot
-Chestnuts: roasting, open fire, nuts
-Satsuma: orange, peel, fruit
-Selection box: chocolates, gift, variety
-Chocolate coins: gold, money, foil
-Panettone: Italian, bread, cake
-Stollen: German, marzipan, cake
-Trifle: layers, custard, jelly
-Sherry: drink, trifle, Spain
-Champagne: bubbles, cork, celebrate
-The King's Speech: TV, three o'clock, Christmas Day
-Christmas special: TV, episode, show
-Christmas number one: song, chart, music
-Office party: work, drunk, colleagues
-Winter solstice: shortest, day, December
-Hibernation: bear, sleep, winter
-Penguin: black, white, Antarctica
-Polar bear: white, Arctic, ice
-Robin: bird, red, breast
-Partridge: pear tree, bird, first
-Turtle doves: two, birds, twelve
-Five gold rings: days, song, four
-Lords a-leaping: ten, jump, twelve
-Swans a-swimming: seven, birds, lake
-Bobsleigh: ice, team, track
-Hot water bottle: bed, warm, rubber
-Slippers: feet, warm, house
-Dressing gown: wear, morning, pyjamas
-Thermal underwear: warm, long, under
-Central heating: radiator, warm, boiler
-De-icer: car, windscreen, spray
-Grit: road, salt, ice
-Black ice: slip, road, invisible
-Cold snap: weather, freezing, temperature
-Snow day: school, closed, weather
-White Christmas: snow, dreaming, song
-Last Christmas: Wham, heart, song
-Mariah Carey: singer, Christmas, want
-Bublé: Michael, singer, Christmas
-Jack Frost: nose, cold, nipping
-Frosty: snowman, song, hat
-Tiny Tim: Scrooge, crutch, bless
-Bethlehem: Jesus, born, town
-Midnight Mass: church, Christmas Eve, service
-Church bells: ring, tower, wedding
-Myrrh: gold, wise men, frankincense
-Tree topper: star, angel, top
-Sellotape: sticky, wrap, scissors
-Gift receipt: return, shop, exchange
-Unwanted present: gift, return, hate
-Regifting: present, again, give
-Bath salts: water, present, relax
-Socks: feet, shoes, pair
-Jigsaw: puzzle, pieces, picture
-Board game: dice, play, Monopoly
-Charades: act, guess, film
-Christmas Eve: night, before, December
-Christmas morning: presents, wake, early
-Nap: sleep, short, afternoon
-Food coma: eat, sleep, full
+# Film and TV hits
+Barbie: Ken, doll, pink
+Ken: Barbie, Ryan Gosling, doll
+Barbenheimer: pink, bomb, same day
+Oppenheimer: bomb, Nolan, Barbie
+Avatar: blue, Pandora, James Cameron
+Inception: dream, Leonardo, spinning top
+Interstellar: space, McConaughey, bookshelf
+The Dark Knight: Batman, Joker, Gotham
+Tenet: backwards, Nolan, time
+Dune: sand, worms, Zendaya
+Gladiator II: Paul Mescal, Rome, sequel
+Deadpool: red, Ryan Reynolds, swear
+Wolverine: claws, Hugh Jackman, X-Men
+X-Men: mutants, Wolverine, professor
+Professor X: wheelchair, bald, mutants
+Magneto: metal, helmet, X-Men
+The Avengers: assemble, superheroes, Marvel
+Thanos: snap, purple, stones
+Infinity Stones: Thanos, glove, six
+Groot: tree, one line, Guardians
+Rocket Raccoon: Guardians, animal, Groot
+Loki: Thor, brother, mischief
+Black Widow: spider, Scarlett Johansson, Marvel
+Doctor Strange: Cumberbatch, magic, cape
+Ant-Man: small, insect, Paul Rudd
+Venom: Spider-Man, tongue, Tom Hardy
+Aquaman: water, trident, Momoa
+Harley Quinn: Joker, bat, Margot Robbie
+Catwoman: Batman, whip, leather
+Suicide Squad: villains, Harley, team
+The Riddler: Batman, green, question
+Alfred: Batman, butler, Wayne
+Batmobile: car, Gotham, Robin
+Baby Yoda: Grogu, green, Mandalorian
+The Mandalorian: helmet, Grogu, bounty
+Stormtrooper: white, Star Wars, miss
+Death Star: Darth Vader, moon, blow up
+Princess Leia: buns, Luke, Carrie Fisher
+Han Solo: Harrison Ford, Chewbacca, Falcon
+Millennium Falcon: Han Solo, ship, fast
+Jabba the Hutt: slug, Leia, fat
+The Force: Jedi, with you, Star Wars
+Legolas: elf, Orlando Bloom, bow
+The One Ring: Frodo, Mordor, rule
+Mordor: walk, Sauron, one does not simply
+Hagrid: giant, Hogwarts, beard
+Dobby: elf, sock, free
+Snape: potions, Always, Alan Rickman
+Ron Weasley: ginger, Harry, Rupert Grint
+Muggle: magic, Harry Potter, normal
+Butterbeer: Hogsmeade, drink, Harry Potter
+Sorting Hat: Gryffindor, houses, head
+The Hogwarts Express: train, platform, wizard
+Fast and Furious: cars, Vin Diesel, family
+John Wick: Keanu, dog, assassin
+Die Hard: Bruce Willis, Nakatomi, vest
+Speed: bus, Keanu, fast
+Fight Club: first rule, Brad Pitt, soap
+The Shawshank Redemption: prison, tunnel, Freeman
+Pretty Woman: Julia Roberts, shopping, Richard Gere
+Mean Girls: Regina, Wednesdays, pink
+Regina George: mean, plastic, Rachel McAdams
+Clueless: Cher, as if, nineties
+Legally Blonde: Elle Woods, law, pink
+The Devil Wears Prada: Meryl Streep, fashion, magazine
+Bridesmaids: wedding, Kristen Wiig, dress
+The Hangover: Las Vegas, tiger, tooth
+Superbad: McLovin, Jonah Hill, teenagers
+Step Brothers: Will Ferrell, drum kit, bunk beds
+Anchorman: Ron Burgundy, news, classy
+Zoolander: model, Blue Steel, Ben Stiller
+Dodgeball: dodge, Vince Vaughn, team
+School of Rock: Jack Black, teacher, band
+Napoleon Dynamite: dance, Pedro, llama
+Borat: Kazakhstan, very nice, mankini
+Mankini: Borat, green, swimwear
+Austin Powers: groovy, baby, spy
+Dr Evil: Austin Powers, pinky, million
+Shaun of the Dead: zombies, Simon Pegg, Winchester
+Hot Fuzz: police, village, swan
+The Inbetweeners: briefcase, Will, Jay
+The Full Monty: strip, Sheffield, steel
+Bend It Like Beckham: football, Keira Knightley, free kick
+Slumdog Millionaire: India, quiz, Dev Patel
+Saltburn: bath, Barry Keoghan, mansion
+Parasite: Korean, Oscar, basement
+Get Out: teacup, Jordan Peele, sunken
+A Quiet Place: silent, monsters, sound
+The Conjuring: haunted, horror, Annabelle
+Annabelle: doll, creepy, horror
+Chucky: doll, knife, horror
+Pennywise: clown, balloon, drain
+Scream: mask, Ghostface, horror
+Freddy Krueger: nightmare, claws, Elm Street
+Hannibal Lecter: eat, Clarice, mask
+Psycho: shower, Hitchcock, motel
+The Shining: Johnny, axe, hotel
+The Exorcist: head, spin, possessed
+The Blair Witch Project: woods, camera, shaky
+M3GAN: doll, dance, robot
+Paranormal Activity: camera, ghost, bedroom
+La La Land: Emma Stone, musical, Hollywood
+The Greatest Showman: circus, Hugh Jackman, Zac Efron
+High School Musical: Troy, Wildcats, Zac Efron
+Pitch Perfect: a cappella, cups, singing
+Moulin Rouge: Paris, Nicole Kidman, red
+A Star Is Born: Lady Gaga, Bradley Cooper, Shallow
+The Notebook: Ryan Gosling, rain, kiss
+Jumanji: board game, jungle, The Rock
+Night at the Museum: Ben Stiller, alive, exhibits
+Pirates of the Caribbean: Jack Sparrow, Depp, ship
+Jack Sparrow: captain, rum, Depp
+The Mummy: Egypt, bandages, Brendan Fraser
+Men in Black: Will Smith, aliens, suits
+Independence Day: aliens, fourth of July, Will Smith
+Transformers: robots, cars, disguise
+Kung Fu Panda: Jack Black, bear, noodles
+Despicable Me: Gru, Minions, moon
+Minion: yellow, banana, Gru
+Madagascar penguins: smile, wave, Skipper
+Ice Age: Sid, mammoth, sloth
+Ratatouille: rat, chef, Paris
+Monsters, Inc.: Sulley, Mike, scare
+Up: balloons, house, old man
+WALL-E: robot, rubbish, Eve
+Inside Out: Joy, Sadness, emotions
+The Incredibles: family, superheroes, Edna
+Edna Mode: capes, Incredibles, glasses
+Cars: Lightning McQueen, Pixar, race
+Coco: Mexico, guitar, Day of the Dead
+Moana: sea, Maui, Disney
+Encanto: Bruno, Colombia, Disney
+Elsa: Frozen, ice, Anna
+Zootopia: fox, rabbit, city
+How to Train Your Dragon: Toothless, Hiccup, Viking
+Puss in Boots: cat, Shrek, sword
+Lord Farquaad: Shrek, short, king
+Paddington 2: bear, Hugh Grant, sequel
+Chandler Bing: Friends, Monica, sarcastic
+Joey Tribbiani: how you doin', Friends, sandwich
+Ross Geller: Rachel, dinosaurs, break
+Phoebe Buffay: Smelly Cat, Friends, guitar
+Seinfeld: Jerry, Kramer, nothing
+The Big Bang Theory: Sheldon, nerds, Penny
+Sheldon Cooper: Bazinga, knock, physics
+How I Met Your Mother: Barney, Ted, kids
+Barney Stinson: legendary, suits, high five
+Modern Family: Gloria, Phil, Claire
+Brooklyn Nine-Nine: Peralta, police, Holt
+Parks and Recreation: Leslie, Ron Swanson, Pawnee
+Michael Scott: Dunder Mifflin, boss, that's what she said
+Dwight Schrute: beets, Dunder Mifflin, farm
+New Girl: Jess, Schmidt, loft
+Schitt's Creek: David, Moira, motel
+Ted Lasso: football, moustache, believe
+Sex and the City: Carrie, New York, shoes
+Carrie Bradshaw: Manolo, writer, Mr Big
+Gossip Girl: Blair, Serena, xoxo
+Gilmore Girls: Lorelai, Rory, coffee
+Buffy: vampire, slayer, Sarah Michelle Gellar
+The Vampire Diaries: Damon, Elena, brothers
+Riverdale: Archie, Jughead, Betty
+Euphoria: Zendaya, glitter, teenagers
+The White Lotus: hotel, rich, murder
+The Last of Us: fungus, Pedro Pascal, zombies
+The Walking Dead: zombies, Rick, Daryl
+Lost: island, plane, smoke monster
+Prison Break: tattoo, escape, Michael
+Grey's Anatomy: hospital, Meredith, McDreamy
+House: doctor, Hugh Laurie, cane
+Sherlock: Cumberbatch, Watson, detective
+Line of Duty: H, bent coppers, police
+Killing Eve: Villanelle, Sandra Oh, assassin
+Fleabag: Phoebe Waller-Bridge, hot priest, camera
+Derry Girls: Ireland, nineties, wee
+Gavin and Stacey: Essex, Barry Island, Smithy
+What's occurring: Nessa, Wales, happening
+Peep Show: Mark, Jez, Mitchell
+The IT Crowd: turn it off, Moss, computers
+Little Britain: Vicky Pollard, Walliams, only
+Black Mirror: technology, dark, Netflix
+Narcos: Escobar, Colombia, drugs
+Better Call Saul: lawyer, Goodman, prequel
+Walter White: chemistry, Heisenberg, Jesse
+Tony Soprano: mafia, New Jersey, therapy
+Money Heist: Spanish, red, Dalí
+Lupin: French, thief, Omar Sy
+Emily in Paris: France, Lily Collins, marketing
+The Queen's Gambit: chess, Beth, pills
+Tiger King: Joe Exotic, Carole Baskin, big cats
+Wednesday Addams: plaits, black, family
+The Addams Family: click, Morticia, Lurch
+Sex Education: Otis, Gillian Anderson, school
+Heartstopper: Nick, Charlie, school
+Baby Reindeer: Martha, stalker, Netflix
+Adolescence: teenager, one take, Stephen Graham
+House of the Dragon: Targaryen, prequel, Thrones
+Jon Snow: knows nothing, Thrones, Kit Harington
+Daenerys: dragons, mother, Khaleesi
+The Iron Throne: swords, sit, Westeros
+The Red Wedding: Starks, Thrones, massacre
+RuPaul's Drag Race: queens, lip sync, sashay
+Queer Eye: five, makeover, Tan
+Keeping Up with the Kardashians: Kim, Kris, reality
+Selling Sunset: houses, estate agents, Los Angeles
+Too Hot to Handle: Lana, kiss, money
+Married at First Sight: strangers, wedding, Australia
+The Bachelor: rose, dates, one man
+Made in Chelsea: posh, London, Spencer
+The Only Way Is Essex: reem, Gemma Collins, tan
+Gemma Collins: GC, Essex, diva
+Geordie Shore: Newcastle, Charlotte, drunk
+Big Brother: house, diary room, housemate
+I'm a Celebrity: jungle, trial, Ant and Dec
+Ant and Dec: duo, Geordie, presenters
+The Voice: chairs, turn, will.i.am
+The Masked Singer: costume, guess, Davina
+Gladiators: Wolf, pugil sticks, travelator
+Taskmaster: Greg Davies, Little Alex Horne, points
+Would I Lie to You: Lee Mack, David Mitchell, truth
+Race Across the World: no phones, travel, no flights
+Naked Attraction: dating, bodies, choose
+Four in a Bed: hotel, B&B, guests
+First Dates: Fred, restaurant, couples
+Geoguessr: map, Street View, where
+Family Guy: Peter, Stewie, Brian
+South Park: Kenny, Cartman, Colorado
+Rick and Morty: portal, scientist, pickle
+Bart Simpson: skateboard, Homer, eat my shorts
+Futurama: Bender, Fry, future
+BoJack Horseman: Hollywood, animal, Netflix
+Avatar: The Last Airbender: Aang, elements, arrow
+Pikachu: yellow, electric, Pokémon
+Dragon Ball Z: Goku, hair, power level
+Naruto: ninja, run, headband
+One Piece: Luffy, pirates, straw hat
+Spirited Away: bathhouse, Ghibli, Chihiro
+My Neighbour Totoro: Ghibli, umbrella, cat bus
+Sailor Moon: school uniform, tiara, anime
+The Powerpuff Girls: Blossom, Bubbles, Buttercup
+Dora the Explorer: map, backpack, Swiper
+Barney the Dinosaur: purple, I love you, singing
+Paw Patrol: dogs, Chase, Ryder
+In the Night Garden: Iggle Piggle, Upsy Daisy, bedtime
+Blue Peter: badge, sticky-back plastic, presenters
+Power Rangers: colours, morph, Megazord
+Teenage Mutant Ninja Turtles: pizza, sewer, Leonardo
+Baywatch: beach, red swimsuit, Hasselhoff
+The Fresh Prince of Bel-Air: Will Smith, Carlton, Philadelphia
+Carlton Banks: dance, Will, Bel-Air
+K-pop Demon Hunters: Huntrix, Golden, Netflix
+A Minecraft Movie: Jack Black, chicken jockey, Steve
+The Oscars: gold, awards, Hollywood
+The Slap: Will Smith, Chris Rock, Oscars
+Post-credits scene: Marvel, wait, end
+Sequel: second, film, follow
+Remake: again, film, new version
+Season finale: last, episode, end
+Movie trailer: preview, advert, before
+Stunt: dangerous, Tom Cruise, film
+
+# Music and stars
+Lady Gaga: meat dress, Poker Face, singer
+Poker Face: Gaga, cards, song
+Rihanna: umbrella, Fenty, Barbados
+Katy Perry: Firework, Russell Brand, singer
+Britney Spears: Toxic, shaved, school uniform
+Baby One More Time: Britney, hit me, song
+Christina Aguilera: Dirrty, Genie, Beautiful
+Justin Bieber: Baby, Canadian, Hailey
+Justin Timberlake: SexyBack, NSYNC, Britney
+Ariana Grande: ponytail, Wicked, thank u
+Billie Eilish: Bad Guy, green hair, Finneas
+Olivia Rodrigo: Vampire, drivers licence, singer
+Sabrina Carpenter: Espresso, short, blonde
+Chappell Roan: Pink Pony Club, make-up, Hot to Go
+Charli XCX: Brat, green, singer
+Brat summer: Charli, lime green, 2024
+Dua Lipa: Levitating, New Rules, Albania
+Harry Styles: One Direction, Watermelon Sugar, fluffy
+One Direction: Harry, Zayn, boy band
+Niall Horan: Irish, One Direction, blond
+Little Mix: girl band, X Factor, Perrie
+Girls Aloud: Cheryl, band, Love Machine
+Cheryl Cole: Geordie, Girls Aloud, Fight for This Love
+Destiny's Child: Beyoncé, Survivor, Kelly
+Sugababes: Push the Button, trio, girls
+Westlife: Irish, stools, ballads
+Boyzone: Ronan, Irish, band
+Backstreet Boys: I Want It That Way, band, Nick
+Busted: Year 3000, Charlie, band
+McFly: Danny, Dougie, band
+S Club 7: Reach, Rachel, party
+Vengaboys: bus, Ibiza, coming
+Aqua: Barbie Girl, Danish, water
+Posh Spice: Victoria, pout, Beckham
+Scary Spice: Mel B, leopard print, Leeds
+Robbie Williams: Angels, Take That, Rock DJ
+Angels: Robbie, wings, loving
+Oasis reunion: Liam, Noel, tickets
+Liam Gallagher: Noel, parka, Oasis
+Wonderwall: Oasis, maybe, saving me
+Blur: Damon Albarn, Song 2, Britpop
+Song 2: woo hoo, Blur, number
+Parklife: Blur, Phil Daniels, park
+Coldplay: Chris Martin, Yellow, band
+Kiss cam: stadium, Coldplay, screen
+Mr Brightside: Killers, jealousy, cage
+Radiohead: Creep, Thom Yorke, Oxford
+Arctic Monkeys: Sheffield, Alex Turner, dancefloor
+Muse: Matt Bellamy, band, inspiration
+Green Day: American Idiot, punk, September
+Blink-182: All the Small Things, punk, number
+My Chemical Romance: Black Parade, emo, band
+Emo: fringe, black, sad
+Nirvana: Kurt Cobain, grunge, teen spirit
+Smells Like Teen Spirit: Nirvana, deodorant, Cobain
+Metallica: heavy, metal, Enter Sandman
+AC/DC: Highway to Hell, school uniform, Australia
+Guns N' Roses: Slash, Axl, Sweet Child
+Bon Jovi: Livin' on a Prayer, halfway, hair
+Livin' on a Prayer: Bon Jovi, Tommy, halfway there
+Don't Stop Believin': Journey, small town girl, train
+Sweet Caroline: Neil Diamond, bah bah bah, good
+Eye of the Tiger: Rocky, Survivor, boxing
+The Final Countdown: Europe, trumpet, last
+Take On Me: A-ha, Norwegian, high note
+Never Gonna Give You Up: Rick Astley, let you down, prank
+Rickroll: Astley, link, prank
+Africa by Toto: rains, bless, dog
+YMCA: Village People, letters, arms
+Macho Man: Village People, tough, song
+Gangnam Style: Psy, horse, Korean
+Psy: Gangnam, Korean, horse
+Cha Cha Slide: left, stomp, clap
+Crazy Frog: ding ding, ringtone, moped
+Baby Shark: doo doo, family, children
+Who Let the Dogs Out: Baha Men, woof, who
+Mambo No. 5: Lou Bega, Monica, Erica
+Despacito: Spanish, Fonsi, slowly
+Shakira: hips, Colombia, waka
+Jennifer Lopez: Jenny, block, Affleck
+Bad Bunny: Puerto Rico, reggaeton, rabbit
+Cher: Believe, turn back time, Sonny
+Tina Turner: Simply the Best, legs, Ike
+Whitney Houston: Always Love You, Bodyguard, singer
+Celine Dion: Titanic, heart, Canadian
+My Heart Will Go On: Titanic, Celine, flute
+Dolly Parton: Jolene, blonde, country
+Jolene: Dolly, begging, man
+Nine to Five: Dolly, working, hours
+Shania Twain: impress, country, leopard print
+Aretha Franklin: respect, soul, singer
+Prince: Purple Rain, symbol, singer
+George Michael: Careless Whisper, Wham, saxophone
+Careless Whisper: saxophone, George Michael, dance
+Kylie Minogue: Padam, Neighbours, hot pants
+Bob Marley: reggae, dreadlocks, Jamaica
+Bob Dylan: harmonica, folk, Chalamet
+Johnny Cash: black, Ring of Fire, country
+Kate Bush: Wuthering Heights, Running Up That Hill, dancing
+Amy Winehouse: Rehab, beehive, Camden
+Lily Allen: Smile, London, sister of Alfie
+Sam Smith: Unholy, singer, Stay with Me
+Lewis Capaldi: Scottish, Someone You Loved, funny
+Stormzy: grime, rapper, beard
+Eminem: Slim Shady, Detroit, rapper
+Lose Yourself: Eminem, spaghetti, song
+Kanye West: Kim, Yeezy, rapper
+Jay-Z: 99 Problems, Beyoncé, rapper
+Drake: Hotline Bling, Kendrick, Canadian
+Kendrick Lamar: Drake, Not Like Us, rapper
+Snoop Dogg: weed, rapper, Olympics
+Nicki Minaj: Super Bass, rapper, Barbz
+Cardi B: rapper, WAP, Bodak Yellow
+Lizzo: flute, Juice, good as hell
+Lil Nas X: Old Town Road, horse, cowboy
+Old Town Road: horse, Lil Nas X, can't no more
+Doja Cat: Say So, rapper, meow
+Pitbull: Mr Worldwide, bald, dog
+Macklemore: Thrift Shop, coat, rapper
+Vanilla Ice: baby, rapper, collaborate
+MC Hammer: trousers, can't touch this, rapper
+Daft Punk: helmets, French, Get Lucky
+David Guetta: DJ, French, Titanium
+Calvin Harris: DJ, Scottish, Summer
+Fatboy Slim: DJ, Brighton, Praise You
+Avicii: Wake Me Up, DJ, Swedish
+BTS: K-pop, Dynamite, army
+Blackpink: K-pop, Lisa, girls
+K-pop: BTS, Korean, dancing
+Conchita Wurst: beard, Eurovision, Austria
+Nul points: Eurovision, zero, UK
+Friendship bracelet: beads, Taylor Swift, swap
+Swiftie: Taylor, fan, bracelets
+Travis Kelce: Taylor, American football, Chiefs
+Coachella: desert, festival, California
+Festival wristband: entry, arm, music
+Mosh pit: crowd, push, metal
+Crowd surfing: hands, concert, carry
+Mic drop: microphone, floor, Obama
+Lip-syncing: miming, mouth, sing
+Autotune: voice, robot, Cher
+Boy band: five, screaming, dance
+One-hit wonder: song, once, famous
+Spotify Wrapped: December, year, music
+Playlist: songs, Spotify, mix
+Earworm: stuck, song, head
+Half-time show: Super Bowl, Rihanna, concert
+Bass drop: DJ, beat, build
+Saxophone: jazz, brass, Lisa Simpson
+Ukulele: small, guitar, Hawaii
+Bagpipes: Scotland, blow, kilt
+Triangle: ting, three, instrument
+Kazoo: buzz, hum, toy
+Cowbell: more, ring, animal
+Timothée Chalamet: Dune, Wonka, Kylie Jenner
+Zendaya: Dune, Tom Holland, Euphoria
+Margot Robbie: Barbie, Australian, Wolf of Wall Street
+Ryan Gosling: Ken, Notebook, La La Land
+Ryan Reynolds: Deadpool, Blake Lively, Wrexham
+Brad Pitt: Angelina, Fight Club, Jennifer Aniston
+Angelina Jolie: Brad, Lara Croft, lips
+Jennifer Aniston: Rachel, Friends, hair
+George Clooney: Nespresso, Ocean's Eleven, Amal
+Tom Cruise: Mission, Scientology, Top Gun
+Keanu Reeves: Matrix, John Wick, sad
+Johnny Depp: pirate, Amber Heard, actor
+Nicolas Cage: Face/Off, National Treasure, bees
+Samuel L. Jackson: Pulp Fiction, swear, Fury
+Morgan Freeman: voice, God, narrator
+Will Smith: Fresh Prince, slap, Jada
+Dwayne Johnson: rock, wrestler, eyebrow
+Vin Diesel: bald, Fast, family
+Jason Statham: Transporter, British, bald
+Idris Elba: Luther, Stringer Bell, coat
+Daniel Craig: Bond, trunks, Knives Out
+Daniel Radcliffe: Harry Potter, scar, actor
+Emma Watson: Hermione, Belle, actress
+Benedict Cumberbatch: Sherlock, Strange, name
+Hugh Grant: floppy, Notting Hill, Prime Minister
+Pedro Pascal: Mandalorian, Last of Us, daddy
+Paul Mescal: Normal People, Gladiator, Irish
+Cillian Murphy: Peaky Blinders, Oppenheimer, Irish
+Jack Black: School of Rock, Tenacious D, Panda
+Adam Sandler: Happy Gilmore, comedy, shorts
+Danny DeVito: short, Matilda, Always Sunny
+Jim Carrey: Mask, Ace Ventura, Truman
+Kim Kardashian: break the internet, Kanye, reality
+Kylie Jenner: lip kit, youngest, Kardashian
+Paris Hilton: that's hot, hotel, Simple Life
+Meghan Markle: Harry, Suits, Duchess
+Joe Exotic: mullet, tigers, Oklahoma
+Alison Hammond: This Morning, Bake Off, laugh
+Claudia Winkleman: fringe, Traitors, jumpers
+Graham Norton: chat show, red chair, Irish
+Louis Theroux: documentary, interview, jiggle
+Bear Grylls: survival, urine, scouts
+Jeremy Clarkson: farm, Top Gear, jeans
+Piers Morgan: Good Morning Britain, storm, opinions
+Peter Crouch: robot, tall, striker
+Harry Kane: England, Tottenham, striker
+Jude Bellingham: England, Real Madrid, hey
+Gareth Southgate: waistcoat, England, manager
+Raygun: breakdancing, Olympics, Australia
+Simone Biles: gymnast, Olympics, twisties
+Emma Raducanu: tennis, US Open, British
+Luke Littler: darts, teenager, kebab
+
+# Internet, brands and trends
+TikTok: videos, dance, clock
+Instagram: photos, stories, filter
+Snapchat: ghost, disappear, streak
+Facebook: Zuckerberg, friends, wall
+Twitter: X, bird, tweet
+WhatsApp: message, group, blue ticks
+YouTube: videos, subscribe, channel
+Reddit: forum, alien, upvote
+LinkedIn: job, professional, network
+Pinterest: boards, ideas, pictures
+Tinder: swipe, dating, match
+Hinge: dating, app, door
+MySpace: Tom, top eight, old
+MSN Messenger: nudge, chat, nineties
+Bebo: school, old, website
+Netflix: chill, streaming, watch
+Netflix and chill: streaming, euphemism, relax
+Are you still watching: Netflix, asleep, episodes
+Disney Plus: streaming, Marvel, Mouse
+Spotify: music, stream, playlist
+Amazon Prime: delivery, next day, Bezos
+Alexa: Amazon, ask, speaker
+Siri: Apple, ask, voice
+ChatGPT: AI, ask, robot
+Artificial intelligence: computer, robot, smart
+Deepfake: face, video, AI
+Google: search, internet, look up
+Wikipedia: encyclopedia, edit, facts
+Google Maps: directions, Street View, route
+Incognito mode: private, browser, history
+Cookies: website, accept, biscuit
+Clickbait: headline, believe, link
+Captcha: robot, traffic lights, prove
+Two-factor authentication: code, login, phone
+Buffering: loading, wait, circle
+Airplane mode: phone, fly, off
+Bluetooth: connect, headphones, wireless
+QR code: scan, menu, square
+Voice note: WhatsApp, listen, record
+Blue ticks: WhatsApp, read, seen
+Left on read: message, ignore, reply
+Ghosting: ignore, dating, disappear
+Catfish: fake, online, dating
+Situationship: dating, relationship, label
+Red flag: warning, dating, colour
+The ick: dating, put off, turn off
+Love bombing: dating, too much, affection
+Friend zone: just, relationship, Ross
+Rizz: charm, flirt, Gen Z
+Slay: queen, kill, nailed it
+No cap: lie, truth, hat
+Side eye: look, dog, judging
+Skibidi toilet: head, YouTube, Gen Alpha
+Six-seven: numbers, meme, hands
+Delulu: delusional, solulu, dreaming
+Main character energy: film, star, confident
+Girl boss: woman, business, slay
+Girl dinner: snacks, plate, TikTok
+Girl maths: free, money, shopping
+Hot girl summer: Megan, season, fun
+Roman Empire: often, men, think
+Very demure: mindful, TikTok, modest
+Gen Z: young, millennial, born
+Millennial: avocado, nineties, generation
+Boomer: OK, old, generation
+Dad bod: father, belly, body
+Mum bun: hair, messy, top
+Man bun: hair, tied, hipster
+Hipster: beard, coffee, Shoreditch
+Nepo baby: famous, parents, Hollywood
+Karen: manager, haircut, complain
+Cancel culture: Twitter, offended, banned
+FOMO: missing, fear, party
+YOLO: once, live, Drake
+LOL: laugh, out loud, text
+BRB: back, soon, away
+Throwback Thursday: old, photo, week
+Duck face: selfie, pout, lips
+Mirror selfie: gym, photo, reflection
+Food photo: Instagram, meal, before
+Filter: Instagram, coffee, photo
+Unboxing video: open, YouTube, package
+Get ready with me: make-up, video, morning
+Mukbang: eating, video, Korean
+ASMR: whisper, tingles, sounds
+Ice Bucket Challenge: water, cold, charity
+Planking: lie, flat, photo
+Dabbing: arm, sneeze, dance
+Flossing dance: arms, hips, Fortnite
+Bottle flip: water, throw, land
+Fidget spinner: toy, twirl, fingers
+Loom bands: bracelets, rubber, colourful
+Labubu: doll, bag, teeth
+Squishmallow: soft, toy, round
+Tamagotchi: pet, egg, feed
+Furby: toy, owl, talk
+Beanie Babies: toy, collect, beans
+Pogs: discs, slammer, nineties
+Pokémon Go: walk, phone, catch
+Pokémon cards: Charizard, swap, shiny
+Panini stickers: football, swap, album
+Fortnite: battle royale, dance, game
+Grand Theft Auto: steal, cars, game
+Call of Duty: shoot, war, game
+The Sims: ladder, pool, game
+FIFA: football, EA, game
+Mario Kart: banana, race, Nintendo
+Rainbow Road: Mario, fall, colours
+Blue shell: Mario Kart, first, hit
+Animal Crossing: Tom Nook, island, Nintendo
+Tom Nook: raccoon, debt, Animal Crossing
+Zelda: Link, princess, Nintendo
+Donkey Kong: barrels, ape, Nintendo
+Sonic the Hedgehog: blue, fast, rings
+Crash Bandicoot: orange, crates, PlayStation
+Lara Croft: Tomb Raider, plait, Angelina
+Among Us: impostor, sus, crew
+Wii Sports: Nintendo, bowling, remote
+Guitar Hero: buttons, music, game
+Dance Dance Revolution: mat, arrows, arcade
+Candy Crush: sweets, phone, match
+Angry Birds: slingshot, pigs, phone
+Flappy Bird: pipes, tap, phone
+Snake on a Nokia: phone, game, tail
+Nokia 3310: phone, unbreakable, brick
+BlackBerry Messenger: phone, pin, keyboard
+Flip phone: old, snap, fold
+Game Boy: Nintendo, handheld, Tetris
+PlayStation: Sony, console, controller
+Xbox: Microsoft, console, green
+Nintendo Switch: console, handheld, Mario
+Wordle: five, green, letters
+Dungeons and Dragons: dice, roll, fantasy
+Cards Against Humanity: rude, black, game
+Uno: cards, reverse, last
+Reverse card: Uno, back, turn
+Catan: sheep, wood, trade
+Magic 8 Ball: shake, answer, future
+Etch A Sketch: draw, shake, knobs
+Play-Doh: squash, colours, smell
+Nerf gun: foam, shoot, toy
+Super Soaker: water, gun, pump
+Barbie Dreamhouse: pink, doll, slide
+Polly Pocket: small, doll, compact
+Action Man: soldier, doll, toy
+Hot Wheels: cars, track, toy
+McDonald's: Big Mac, golden arches, Ronald
+Big Mac: burger, McDonald's, two
+Happy Meal: toy, McDonald's, child
+McFlurry: ice cream, broken, McDonald's
+Burger King: whopper, crown, McDonald's
+KFC: chicken, Colonel, bucket
+Colonel Sanders: chicken, beard, Kentucky
+Nando's: peri-peri, chicken, Portuguese
+Cheeky Nando's: chicken, lads, naughty
+Greggs: sausage roll, bakery, pasty
+Vegan sausage roll: Greggs, meat, pastry
+Subway: sandwich, footlong, train
+Domino's: pizza, delivery, dots
+Pizza Hut: buffet, stuffed crust, roof
+Starbucks: coffee, name, mermaid
+Pumpkin spice latte: autumn, Starbucks, orange
+Iced coffee: cold, straw, Gen Z
+Matcha: green, tea, latte
+Oat milk: cow, vegan, latte
+Avocado toast: millennial, green, brunch
+Bubble tea: tapioca, straw, Taiwan
+Bottomless brunch: prosecco, unlimited, eggs
+Aperol spritz: orange, summer, Italian
+Espresso martini: coffee, cocktail, beans
+Pornstar martini: passion fruit, prosecco, cocktail
+Jägerbomb: Red Bull, shot, drop
+Red Bull: wings, energy, drink
+Prime energy drink: KSI, Logan Paul, bottle
+White Claw: seltzer, can, alcohol
+BrewDog: beer, punk, animal
+Wetherspoons: pub, cheap, carpet
+Pringles: tube, crisps, moustache
+Doritos: triangle, crisps, orange
+Monster Munch: crisps, feet, pickled onion
+Wotsits: orange, crisps, cheesy
+Kit Kat: break, fingers, chocolate
+Toblerone: triangle, airport, chocolate
+Maltesers: balls, chocolate, light
+Ferrero Rocher: gold, ambassador, chocolate
+Dubai chocolate: pistachio, viral, bar
+Creme Egg: Easter, Cadbury, yolk
+Freddo: frog, price, chocolate
+Percy Pig: M&S, pink, sweets
+Colin the Caterpillar: cake, M&S, Cuthbert
+Haribo: bears, sweets, chewy
+Skittles: rainbow, taste, bowling
+M&M's: colours, chocolate, Eminem
+Oreo: twist, black, dunk
+Nutella: hazelnut, spread, chocolate
+Ben and Jerry's: ice cream, tub, cookie dough
+Heinz: beans, ketchup, 57
+Sriracha: hot, sauce, rooster
+Salt Bae: steak, sprinkle, sunglasses
+Hot Ones: wings, spicy, interview
+Meal deal: Tesco, sandwich, crisps
+Clubcard: Tesco, points, scan
+Aldi middle aisle: random, Lidl, supermarket
+IKEA: Swedish, meatballs, furniture
+Primark: cheap, clothes, shop
+Topshop: clothes, closed, Kate Moss
+Argos: catalogue, pencil, collect
+Woolworths: pick and mix, closed, shop
+Blockbuster: video, rent, closed
+Poundland: cheap, shop, one
+Ann Summers: underwear, shop, rabbit
+Lush: bath bombs, smell, shop
+Vinted: sell, clothes, app
+eBay: bid, sell, online
+ASOS: clothes, online, delivery
+Deliveroo: food, bike, app
+Airbnb: stay, host, house
+Ryanair: cheap, flights, seats
+EasyJet: orange, flights, cheap
+Tesla: electric, Musk, car
+Cybertruck: Tesla, ugly, metal
+Lamborghini: fast, bull, Italian
+Lime bike: green, rent, pavement
+Fitbit: steps, wrist, count
+Ten thousand steps: walk, daily, count
+Peloton: bike, instructor, home
+Strava: running, app, kudos
+Couch to 5K: run, beginner, sofa
+Parkrun: Saturday, five, morning
+Hot yoga: sweat, stretch, heated
+Cold-water swimming: freezing, sea, dryrobe
+Padel: tennis, court, glass
+CrossFit: gym, tyres, burpees
+Crocs: shoes, holes, rubber
+Uggs: boots, sheepskin, Australia
+Birkenstocks: sandals, German, cork
+Doc Martens: boots, laces, punk
+Converse: shoes, star, canvas
+Air Jordans: Nike, basketball, trainers
+Juicy tracksuit: velour, bum, Paris Hilton
+Skinny jeans: tight, legs, millennial
+Bucket hat: head, Oasis, festival
+Bumbag: waist, zip, tourist
+Tote bag: canvas, shoulder, shopping
+Stanley cup: water, straw, handle
+Stick-on nails: glue, false, fingers
+Botox: face, needle, wrinkles
+Lip filler: pout, injection, big
+Fake eyelashes: glue, flutter, mascara
+Teeth whitening: smile, dentist, bright
+AirPods: ears, Apple, lose
+Smartwatch: wrist, steps, Apple
+Ring doorbell: camera, front, Amazon
+Robot vacuum: Roomba, floor, cat
+Weighted blanket: heavy, bed, anxiety
+Standing desk: office, legs, up
+Hot desk: office, share, sit
+Zoom quiz: lockdown, pub, video
+Lockdown: Covid, home, stay
+Banana bread: lockdown, bake, ripe
+Hand sanitiser: gel, clean, Covid
+Joe Wicks: PE, exercise, curly
+Podcast: listen, episode, microphone
+True crime: murder, podcast, documentary
+Bitcoin: crypto, money, digital
+NFT: ape, crypto, art
+E-scooter: ride, pavement, electric
+Drone: fly, camera, remote
+Virtual reality: headset, game, goggles
+3D glasses: cinema, red, blue
+Gender reveal: pink, blue, baby
+Baby shower: gifts, pregnant, games
+Dog in a handbag: Paris Hilton, small, carry
+Emotional support animal: plane, dog, comfort
+Cat video: YouTube, funny, pet
+Grumpy Cat: meme, frown, face
+Doge: dog, meme, crypto
+Distracted boyfriend: meme, look, girlfriend
+This is fine: dog, fire, meme
+Boaty McBoatface: ship, vote, name
+Moo Deng: hippo, Thailand, small
+Area 51: aliens, Nevada, raid
+Flat Earth: round, conspiracy, globe
+Moon landing: Armstrong, fake, 1969
+Bermuda shorts: long, summer, legs
+Beer pong: cups, throw, party
+Never have I ever: drink, game, fingers
+Ring of fire: cards, Johnny Cash, drinking
+Photo booth: strip, props, squeeze
+Inflatable flamingo: pool, pink, float
+Silent disco: headphones, dance, quiet
+Kebab at 3am: drunk, meat, garlic
+Walk of shame: morning, night before, heels
+Dad dancing: embarrassing, wedding, father
+Bad tattoo: ink, regret, spelling
+
+# Classic stories, stage and screen
+Harry Potter: wizard, Hogwarts, Rowling
+Hogwarts: Harry, school, magic
+Voldemort: Harry Potter, name, nose
+Dumbledore: Hogwarts, headmaster, beard
+Hermione: Harry, Ron, Emma Watson
+Quidditch: broomstick, Snitch, Harry Potter
+Star Wars: Luke, space, Force
+Darth Vader: father, Luke, black
+Yoda: green, Jedi, wise
+Lightsaber: Jedi, Star Wars, glow
+Chewbacca: hairy, Han Solo, Wookiee
+R2-D2: robot, beep, C-3PO
+The Lord of the Rings: Frodo, Tolkien, hobbit
+Gandalf: wizard, pass, hobbit
+Gollum: precious, ring, Frodo
+Hobbit: feet, small, Bilbo
+Game of Thrones: dragons, winter, Starks
+Titanic: ship, iceberg, Leonardo
+Jurassic Park: dinosaurs, Spielberg, island
+Jaws: shark, beach, boat
+E.T.: alien, phone, home
+Back to the Future: Marty, DeLorean, time
+DeLorean: car, time, Marty
+The Matrix: pill, Neo, Keanu
+Indiana Jones: whip, hat, Harrison Ford
+James Bond: 007, spy, licence
+Goldfinger: Bond, villain, Midas
+Mission: Impossible: Tom Cruise, spy, message
+Top Gun: Tom Cruise, planes, Maverick
+Forrest Gump: chocolates, run, Hanks
+Pulp Fiction: Tarantino, Travolta, dance
+The Godfather: mafia, offer, Brando
+Rocky: boxing, steps, Stallone
+The Terminator: back, Arnie, robot
+Ghostbusters: call, Slimer, proton
+Gremlins: midnight, wet, Gizmo
+King Kong: gorilla, New York, climb
+Godzilla: monster, Tokyo, lizard
+Frankenstein: monster, bolts, Shelley
+Dracula: vampire, blood, Transylvania
+Zombie: dead, brains, walk
+Werewolf: moon, hair, bite
+Ghost: boo, sheet, haunt
+Vampire: blood, bite, garlic
+Twilight: vampire, Bella, Edward
+Shrek: green, ogre, donkey
+Finding Nemo: fish, clownfish, Dory
+Toy Story: Woody, Buzz, Andy
+Buzz Lightyear: infinity, Woody, space
+Frozen: Elsa, let it go, Disney
+Olaf: snowman, Frozen, carrot
+The Lion King: Simba, Mufasa, Africa
+Simba: lion, Mufasa, cub
+Bambi: deer, mother, Disney
+Dumbo: elephant, ears, fly
+Pinocchio: nose, lie, wood
+Cinderella: slipper, ball, midnight
+Snow White: dwarfs, apple, mirror
+Sleeping Beauty: prince, kiss, spindle
+Beauty and the Beast: Belle, teapot, castle
+The Little Mermaid: Ariel, fish, legs
+Aladdin: lamp, genie, carpet
+Genie: lamp, wishes, three
+Peter Pan: Hook, never, fly
+Captain Hook: Peter Pan, crocodile, pirate
+Tinker Bell: fairy, Peter Pan, small
+Alice in Wonderland: rabbit, hole, tea party
+Mad Hatter: tea party, Alice, crazy
+Cheshire Cat: grin, Alice, disappear
+Humpty Dumpty: egg, wall, fall
+Goldilocks: bears, porridge, three
+Little Red Riding Hood: wolf, grandma, basket
+Three Little Pigs: wolf, straw, bricks
+Jack and the Beanstalk: giant, cow, climb
+Rapunzel: hair, tower, long
+Rumpelstiltskin: name, gold, straw
+Hansel and Gretel: witch, breadcrumbs, house
+The Wizard of Oz: Dorothy, yellow, Toto
+Mary Poppins: nanny, umbrella, spoonful
+The Sound of Music: nuns, hills, Maria
+Mamma Mia: ABBA, Greek, musical
+Grease: Danny, Sandy, summer
+Dirty Dancing: Baby, corner, lift
+West Side Story: Sharks, Jets, musical
+Les Misérables: French, musical, revolution
+The Phantom of the Opera: mask, musical, Lloyd Webber
+Cats: musical, Memory, feline
+Hamilton: musical, rap, America
+Wicked: green, witch, musical
+Chitty Chitty Bang Bang: car, flying, child catcher
+Charlie and the Chocolate Factory: Wonka, golden ticket, Dahl
+Willy Wonka: chocolate, factory, Charlie
+Oompa-Loompa: orange, Wonka, sing
+Matilda: Trunchbull, Dahl, clever
+The BFG: giant, big, Dahl
+The Gruffalo: mouse, wood, monster
+The Very Hungry Caterpillar: butterfly, eat, holes
+Winnie the Pooh: bear, honey, Piglet
+Paddington: bear, marmalade, Peru
+Peter Rabbit: Potter, McGregor, garden
+The Tiger Who Came to Tea: drink, stripes, Sophie
+Where's Wally: find, stripes, crowd
+Mr Men: Tickle, Happy, books
+The Lion, the Witch and the Wardrobe: Narnia, Aslan, snow
+Narnia: wardrobe, lion, witch
+The Hunger Games: Katniss, bow, fight
+The Da Vinci Code: Dan Brown, Louvre, Hanks
+Pride and Prejudice: Darcy, Austen, Elizabeth
+Mr Darcy: Austen, Colin Firth, lake
+Bridget Jones: diary, big knickers, Darcy
+Love Actually: airport, Hugh Grant, signs
+Four Weddings and a Funeral: Hugh Grant, marry, rain
+Notting Hill: Julia Roberts, bookshop, London
+Romeo and Juliet: Shakespeare, balcony, lovers
+Macbeth: Shakespeare, witches, Scottish
+Oliver Twist: more, Dickens, orphan
+Sherlock Holmes: detective, Watson, Baker Street
+Hercule Poirot: Belgian, moustache, Christie
+Murder on the Orient Express: Poirot, train, Christie
+Robin Hood: rich, poor, arrows
+Friar Tuck: Robin Hood, monk, fat
+King Arthur: round table, Merlin, sword
+Merlin: wizard, Arthur, beard
+Excalibur: sword, stone, Arthur
+Treasure Island: pirates, Long John Silver, map
+Batman: Robin, cape, Gotham
+The Joker: Batman, clown, smile
+Superman: cape, fly, kryptonite
+Kryptonite: Superman, weakness, green
+Spider-Man: web, bite, Peter Parker
+The Incredible Hulk: green, angry, smash
+Wonder Woman: lasso, superhero, Amazon
+Iron Man: Stark, suit, superhero
+Thor: hammer, thunder, god
+Captain America: shield, superhero, Avengers
+Black Panther: Wakanda, superhero, cat
+Friends: Ross, Rachel, coffee
+Central Perk: Friends, coffee, sofa
+The Office: Brent, paper, Wernham Hogg
+Mr Bean: Rowan Atkinson, teddy, mini
+Monty Python: circus, parrot, Cleese
+Doctor Who: TARDIS, Daleks, time
+TARDIS: Doctor Who, blue, police box
+The Great British Bake Off: tent, cakes, Hollywood
+Soggy bottom: Bake Off, pastry, wet
+Strictly Come Dancing: ballroom, glitter, Saturday
+The X Factor: Simon Cowell, singing, judges
+Britain's Got Talent: Ant and Dec, golden buzzer, audition
+Love Island: villa, couple, text
+The Apprentice: fired, Sugar, business
+Dragons' Den: invest, pitch, out
+Who Wants to Be a Millionaire: phone a friend, quiz, lifeline
+Pointless: quiz, Osman, zero
+Come Dine with Me: dinner, score, strangers
+MasterChef: cooking, Gregg, tougher
+Gogglebox: watching, sofa, TV
+Top Gear: cars, Clarkson, Stig
+Downton Abbey: servants, posh, Maggie Smith
+Bridgerton: Regency, Lady Whistledown, Netflix
+Peaky Blinders: Birmingham, flat caps, gang
+The Crown: Queen, Netflix, royal
+Breaking Bad: chemistry, meth, Walter
+Stranger Things: Eleven, Netflix, upside down
+Squid Game: Korean, green tracksuits, Netflix
+Succession: Logan, media, family
+The Traitors: castle, Claudia, faithful
+The Simpsons: Homer, yellow, Springfield
+Homer Simpson: doughnuts, Bart, d'oh
+Scooby-Doo: dog, Shaggy, mystery
+Tom and Jerry: cat, mouse, chase
+Bugs Bunny: carrot, rabbit, doc
+Mickey Mouse: Disney, ears, Minnie
+Donald Duck: Disney, sailor, bird
+SpongeBob SquarePants: pineapple, sea, yellow
+Peppa Pig: pink, George, muddy puddles
+Bluey: dog, Australian, Bingo
+Postman Pat: cat, letters, Greendale
+Bob the Builder: fix, can, hat
+Thomas the Tank Engine: blue, train, Fat Controller
+Teletubbies: Tinky Winky, belly, sun
+The Muppets: Kermit, puppets, Miss Piggy
+Kermit the Frog: green, Muppet, Piggy
+Sesame Street: Big Bird, Elmo, letters
+Wallace and Gromit: cheese, dog, plasticine
+Shaun the Sheep: farm, Aardman, wool
+Pokémon: Pikachu, catch, Ash
+Super Mario: plumber, moustache, Luigi
+Pac-Man: ghosts, yellow, eat
+Tetris: blocks, fall, Russian
+Minecraft: blocks, game, creeper
+The Beatles: John, Paul, Liverpool
+Yellow Submarine: Beatles, live, colour
+Abbey Road: Beatles, crossing, album
+The Rolling Stones: Mick Jagger, band, tongue
+Queen: Freddie, King, band
+Bohemian Rhapsody: Queen, Galileo, song
+Freddie Mercury: Queen, moustache, singer
+Elvis Presley: King, Graceland, hips
+Michael Jackson: moonwalk, Thriller, glove
+Thriller: Michael Jackson, zombies, video
+Madonna: Vogue, singer, Virgin
+Spice Girls: Posh, Scary, wannabe
+Take That: Gary, Robbie, band
+ABBA: Swedish, Waterloo, band
+Dancing Queen: ABBA, seventeen, song
+Elton John: glasses, piano, Rocket Man
+David Bowie: Ziggy, Starman, singer
+Taylor Swift: Eras, singer, Shake It Off
+Beyoncé: Single Ladies, Jay-Z, singer
+Adele: Hello, singer, Tottenham
+Ed Sheeran: ginger, guitar, Galway
+Bollywood: India, films, dancing
+Eurovision: song, douze points, countries
+Glastonbury: festival, mud, pyramid
+Mozart: composer, Austrian, piano
+Beethoven: deaf, composer, dog
+Swan Lake: ballet, Tchaikovsky, birds
+The Mona Lisa: smile, Leonardo, painting
 
 # Food and drink
 Spaghetti: pasta, Italian, long
@@ -202,7 +1029,6 @@ Marmite: love, hate, spread
 Peanut butter: spread, jelly, nuts
 Jam: spread, toast, strawberry
 Butter: spread, yellow, bread
-Margarine: butter, spread, fake
 Cheddar: cheese, yellow, Gorge
 Brie: cheese, French, soft
 Blue cheese: mould, Stilton, smell
@@ -313,7 +1139,6 @@ Soy sauce: sushi, dark, salty
 Tabasco: hot, sauce, spicy
 Horseradish: beef, sauce, hot
 Mint sauce: lamb, green, roast
-Tartare sauce: fish, white, capers
 Fish and chips: batter, seaside, Friday
 Mushy peas: green, chips, mashed
 Chip shop: fish, fry, takeaway
@@ -410,8 +1235,6 @@ Caviar: eggs, fish, expensive
 Pâté: toast, liver, spread
 Soup: bowl, spoon, liquid
 Stew: slow, pot, meat
-Casserole: oven, dish, stew
-Chicken stock: cube, broth, bones
 Avocado: green, toast, stone
 Tomato: red, ketchup, fruit
 Cucumber: green, salad, sandwich
@@ -454,7 +1277,7 @@ Lime: green, sour, fruit
 Kiwi: New Zealand, green, fuzzy
 Peach: fuzzy, stone, fruit
 Plum: purple, fruit, professor
-Pear: fruit, green, partridge
+Pear: fruit, green, apple
 Cherry: red, cake, stone
 Grapes: wine, bunch, raisins
 Raisin: grape, dried, fruit
@@ -476,6 +1299,12 @@ Doggy bag: restaurant, leftovers, home
 Recipe: cook, ingredients, follow
 Food poisoning: sick, ill, chicken
 Rolling pin: pastry, flat, dough
+Champagne: bubbles, cork, celebrate
+Hot chocolate: drink, marshmallow, cocoa
+Marshmallow: soft, toast, campfire
+Trifle: layers, custard, jelly
+Parsnip: vegetable, white, carrot
+Food coma: eat, sleep, full
 
 # Animals and nature
 Giraffe: neck, tall, Africa
@@ -519,7 +1348,6 @@ Mole: hill, dig, blind
 Otter: river, holding hands, swim
 Beaver: dam, tail, wood
 Ferret: trousers, long, pet
-Weasel: pop, small, sly
 Skunk: smell, stripe, spray
 Raccoon: bins, mask, America
 Porcupine: quills, spikes, animal
@@ -569,7 +1397,7 @@ Swan: Queen, white, neck
 Flamingo: pink, one leg, bird
 Peacock: feathers, tail, colourful
 Ostrich: bird, sand, fast
-Emu: Australia, bird, Rod Hull
+Emu: Australia, bird, ostrich
 Parrot: talk, pirate, bird
 Budgie: cage, bird, small
 Owl: wise, night, hoot
@@ -643,7 +1471,6 @@ Turtle: shell, sea, ninja
 Frog: green, jump, prince
 Toad: warts, frog, Mario
 Tadpole: frog, pond, baby
-Newt: pond, amphibian, tail
 Tyrannosaurus rex: dinosaur, arms, king
 Triceratops: three, horns, dinosaur
 Pterodactyl: flying, dinosaur, wings
@@ -681,7 +1508,6 @@ Moss: green, rock, damp
 Grass: green, lawn, cut
 Hay fever: sneeze, pollen, summer
 Pollen: bee, flower, sneeze
-Compost: garden, rot, heap
 Rainforest: Amazon, trees, tropical
 Desert: sand, hot, dry
 Oasis: desert, water, band
@@ -698,7 +1524,6 @@ Rainbow: colours, rain, gold
 Puddle: rain, splash, jump
 Fog: see, thick, weather
 Drizzle: rain, light, weather
-Hailstone: ice, fall, weather
 Heatwave: hot, summer, weather
 Sunrise: morning, dawn, up
 Sunset: evening, down, red
@@ -737,6 +1562,16 @@ Aquarium: fish, tank, visit
 Beehive: honey, queen, hair
 Bird's nest: eggs, tree, twigs
 Spider's web: fly, sticky, spin
+Star: sky, night, twinkle
+Snowball: throw, fight, round
+Snowflake: unique, cold, fall
+Blizzard: snow, storm, wind
+Avalanche: snow, mountain, slide
+Icicle: hang, frozen, drip
+Penguin: black, white, Antarctica
+Polar bear: white, Arctic, ice
+Robin: bird, red, Batman
+Hibernation: bear, sleep, cave
 
 # Around the house
 Toothbrush: teeth, clean, paste
@@ -778,18 +1613,14 @@ Carpet: floor, vacuum, soft
 Rug: floor, small, pull
 Doormat: welcome, feet, wipe
 Doorbell: ring, front, visitor
-Letterbox: post, door, slot
-Door handle: open, turn, hand
 Key: lock, door, open
 Padlock: key, locked, bike
 Staircase: up, steps, banister
-Banister: stairs, slide, hold
 Lift: up, floor, button
 Escalator: stairs, moving, shop
 Attic: roof, storage, top
 Cellar: wine, underground, below
 Garage: car, park, door
-Conservatory: glass, garden, room
 Greenhouse: glass, tomatoes, grow
 Garden shed: tools, wood, outside
 Garden gnome: hat, fishing, small
@@ -799,9 +1630,7 @@ Hosepipe: water, garden, ban
 Watering can: plants, garden, pour
 Lawnmower: grass, cut, push
 Wheelbarrow: push, garden, one
-Rake: leaves, garden, gather
 Spade: dig, cards, bucket
-Flowerpot: plant, clay, Bill and Ben
 Scarecrow: field, birds, straw
 Trampoline: jump, bounce, garden
 Hammock: trees, lie, swing
@@ -819,21 +1648,13 @@ Toaster: bread, pop, brown
 Kettle: boil, tea, water
 Dishwasher: plates, clean, load
 Washing machine: clothes, spin, clean
-Tumble dryer: clothes, wet, spin
-Washing line: clothes, pegs, garden
-Clothes peg: washing, line, clip
-Ironing board: clothes, creases, hot
 Iron: clothes, creases, metal
 Vacuum cleaner: carpet, dust, suck
-Dustpan: brush, sweep, floor
 Broom: witch, sweep, fly
 Mop: floor, bucket, wet
-Feather duster: clean, tickle, shelves
 Sponge: SquarePants, wash, absorb
 Rubber gloves: washing-up, hands, yellow
-Washing-up liquid: Fairy, dishes, bubbles
 Bin: rubbish, throw, lid
-Bin bag: rubbish, black, full
 Recycling: green, plastic, again
 Kitchen sink: tap, wash, everything
 Tap: water, turn, drip
@@ -853,33 +1674,25 @@ Sieve: flour, holes, sift
 Cheese grater: shred, sharp, holes
 Peeler: potato, skin, carrot
 Chopping board: knife, wood, cut
-Bread knife: cut, serrated, loaf
-Butter knife: spread, blunt, toast
 Fork: eat, prongs, knife
 Teaspoon: small, stir, sugar
 Chopsticks: Chinese, eat, two
-Tin opener: beans, can, turn
 Bottle opener: beer, cap, lid
 Wine glass: drink, stem, red
 Champagne flute: bubbles, tall, glass
 Pint glass: beer, pub, drink
 Mug: tea, handle, cup
-Saucer: cup, under, flying
 Straw: drink, suck, plastic
 Napkin: lap, wipe, folded
 Tablecloth: dinner, cover, magician
-Placemat: plate, table, under
-Candlestick: Cluedo, wax, hold
 Oven glove: hot, hand, kitchen
 Apron: cook, wear, kitchen
-Tea towel: dry, dishes, kitchen
 Cling film: wrap, plastic, food
 Tin foil: silver, wrap, turkey
 Tupperware: leftovers, plastic, lid
 Lunchbox: school, sandwich, carry
 Fruit bowl: bananas, table, apples
 Cookie jar: biscuits, hand, caught
-Salt shaker: pepper, table, season
 Fridge magnet: souvenir, stick, kitchen
 Shopping list: buy, write, supermarket
 Bed: sleep, lie, night
@@ -887,13 +1700,11 @@ Bunk beds: top, ladder, sleep
 Pillow: head, sleep, fight
 Duvet: bed, cover, warm
 Mattress: bed, springs, sleep
-Fitted sheet: bed, corners, fold
 Electric blanket: bed, warm, plug
 Pyjamas: bed, wear, sleep
 Teddy bear: cuddle, soft, picnic
 Alarm clock: wake, morning, ring
 Snooze button: alarm, sleep, minutes
-Bedside table: lamp, bed, drawer
 Lamp: light, genie, shade
 Light bulb: idea, Edison, bright
 Light switch: on, off, wall
@@ -901,9 +1712,7 @@ Lava lamp: seventies, blobs, light
 Torch: light, dark, battery
 Wardrobe: clothes, Narnia, hang
 Coat hanger: clothes, wardrobe, hook
-Chest of drawers: clothes, furniture, open
 Sock drawer: feet, clothes, pairs
-Laundry basket: dirty, clothes, wash
 Sewing machine: clothes, needle, stitch
 Needle: thread, haystack, sharp
 Button: shirt, push, hole
@@ -911,7 +1720,6 @@ Zip: trousers, fly, up
 Velcro: shoes, stick, rip
 Safety pin: nappy, punk, sharp
 Shoelace: tie, knot, bunny ears
-Shoehorn: foot, slide, heel
 Wellington boots: rain, mud, puddle
 High heels: shoes, tall, walk
 Trainers: shoes, run, sport
@@ -924,14 +1732,13 @@ Skirt: wear, short, kilt
 Kilt: Scotland, tartan, under
 Hoodie: head, jumper, zip
 Raincoat: wet, wear, yellow
-Leather jacket: motorbike, Fonz, cow
+Leather jacket: motorbike, biker, cow
 Dinner jacket: bow tie, black, posh
 Waistcoat: suit, Southgate, sleeves
 Bow tie: neck, formal, Bond
 Tie: neck, suit, knot
 Belt: trousers, buckle, waist
 Braces: teeth, trousers, metal
-Cufflinks: shirt, sleeve, wrist
 Bra: underwear, straps, support
 Boxer shorts: underwear, men, briefs
 Dungarees: denim, straps, farmer
@@ -943,7 +1750,7 @@ Reading glasses: eyes, see, book
 Contact lenses: eyes, glasses, see
 Baseball cap: head, peak, hat
 Top hat: magician, rabbit, tall
-Handbag: carry, woman, Thatcher
+Handbag: carry, shoulder, purse
 Rucksack: back, carry, straps
 Suitcase: pack, holiday, wheels
 Wallet: money, pocket, cards
@@ -973,7 +1780,6 @@ Mobile phone: call, text, pocket
 Phone charger: battery, plug, cable
 Selfie stick: photo, arm, phone
 Power bank: charge, battery, portable
-Extension lead: plug, cable, socket
 Smoke alarm: fire, beep, ceiling
 Fire extinguisher: red, spray, put out
 Burglar alarm: house, thief, loud
@@ -986,14 +1792,12 @@ Vase: flowers, water, break
 House plant: water, pot, green
 Wallpaper: wall, paste, pattern
 Paintbrush: paint, art, bristles
-Stepladder: climb, up, rungs
 Toolbox: hammer, spanner, carry
 Hammer: nail, bang, Thor
 Screwdriver: turn, tool, orange juice
 Drill: hole, wall, noisy
 Saw: cut, wood, teeth
 Spanner: nut, bolt, tool
-Spirit level: bubble, straight, shelf
 Tape measure: long, tool, centimetres
 Superglue: stick, strong, fingers
 Duct tape: sticky, silver, fix
@@ -1016,7 +1820,6 @@ Calendar: month, date, wall
 Diary: secret, write, day
 Notebook: write, paper, pages
 Dictionary: words, meaning, book
-Encyclopedia: book, facts, knowledge
 Newspaper: read, news, daily
 Magazine: read, glossy, monthly
 Crossword: clues, down, puzzle
@@ -1032,9 +1835,7 @@ Balloon: blow, pop, helium
 Bubble wrap: pop, plastic, parcel
 Cardboard box: packing, cat, brown
 Piggy bank: money, save, coins
-Moneybox: save, coins, slot
 Safe: money, code, locked
-Dressing table: mirror, make-up, bedroom
 Baby monitor: listen, sleep, room
 Pushchair: baby, wheels, walk
 Cot: baby, sleep, bars
@@ -1045,13 +1846,10 @@ Rattle: baby, shake, noise
 Cat flap: door, in, pet
 Dog lead: walk, pet, collar
 Litter tray: cat, toilet, poo
-Mousetrap: cheese, snap, catch
-Fly swatter: insect, hit, kill
 Cobweb: dust, spider, corner
 Dust: clean, sneeze, shelf
 Junk drawer: rubbish, kitchen, random
 Spare room: guest, bed, sleep
-Coaster: drink, table, roller
 Matches: light, strike, box
 Lighter: flame, cigarette, heavy
 Magnifying glass: Sherlock, bigger, look
@@ -1060,6 +1858,19 @@ Telescope: stars, far, look
 Compass: north, direction, needle
 Camera: photo, picture, lens
 Swiss Army knife: tools, red, pocket
+Candle: wax, flame, wick
+Ribbon: bow, present, tie
+Chimney: sweep, smoke, roof
+Fireplace: warm, logs, burn
+Scarf: neck, wrap, warm
+Mittens: hands, gloves, fingers
+Slippers: feet, warm, house
+Dressing gown: wear, morning, pyjamas
+Hot water bottle: bed, warm, rubber
+Socks: feet, shoes, pair
+Sellotape: sticky, wrap, scissors
+Central heating: radiator, warm, boiler
+Earmuffs: ears, warm, headphones
 
 # Places and travel
 Eiffel Tower: Paris, tall, France
@@ -1227,9 +2038,7 @@ Double-decker bus: red, London, top
 Bus stop: wait, shelter, public transport
 Night bus: late, drunk, home
 Tram: rails, street, electric
-Coach trip: bus, tour, school
 Motorway: M25, fast, cars
-Service station: motorway, stop, petrol
 Petrol station: fuel, pump, car
 Traffic jam: cars, stuck, queue
 Traffic lights: red, amber, green
@@ -1240,7 +2049,6 @@ Speed camera: flash, fast, fine
 Parking ticket: fine, warden, car
 Traffic cone: orange, road, student
 Pothole: road, hole, bump
-Toll booth: pay, road, barrier
 Sat nav: directions, car, lost
 Road map: directions, atlas, fold
 Seatbelt: car, safe, clunk
@@ -1267,9 +2075,8 @@ Police car: siren, blue, chase
 Ice cream van: music, summer, cone
 Caravan: holiday, tow, site
 Campervan: Volkswagen, holiday, sleep
-Milk float: electric, bottles, morning
 Tractor: farm, slow, field
-Combine harvester: wheat, farm, Wurzels
+Combine harvester: wheat, farm, tractor
 Lorry: big, driver, truck
 Digger: dig, building site, yellow
 Forklift truck: warehouse, lift, pallets
@@ -1310,7 +2117,6 @@ Room service: hotel, food, bed
 Minibar: hotel, drinks, expensive
 Do not disturb: hotel, door, sign
 Bed and breakfast: stay, guest house, morning
-Youth hostel: bunk, backpacker, cheap
 Backpacking: travel, rucksack, gap year
 Gap year: university, travel, after
 Hitchhiker: thumb, lift, road
@@ -1327,8 +2133,6 @@ Postcard: wish you were here, holiday, write
 Souvenir: holiday, buy, remember
 Tourist: visit, camera, holiday
 Travel insurance: holiday, cancel, cover
-Currency exchange: money, holiday, bureau
-Phrasebook: language, holiday, speak
 Theme park: rides, queue, Alton Towers
 Roller coaster: ride, loop, scream
 Ferris wheel: big, fair, round
@@ -1380,239 +2184,6 @@ Crossroads: junction, four, meet
 Dead end: road, no way, street
 Shortcut: quick, route, faster
 
-# Film, TV, books and music
-Harry Potter: wizard, Hogwarts, Rowling
-Hogwarts: Harry, school, magic
-Voldemort: Harry Potter, name, nose
-Dumbledore: Hogwarts, headmaster, beard
-Hermione: Harry, Ron, Emma Watson
-Quidditch: broomstick, Snitch, Harry Potter
-Star Wars: Luke, space, Force
-Darth Vader: father, Luke, black
-Yoda: green, Jedi, wise
-Lightsaber: Jedi, Star Wars, glow
-Chewbacca: hairy, Han Solo, Wookiee
-R2-D2: robot, beep, C-3PO
-The Lord of the Rings: Frodo, Tolkien, hobbit
-Gandalf: wizard, pass, hobbit
-Gollum: precious, ring, Frodo
-Hobbit: feet, small, Bilbo
-Game of Thrones: dragons, winter, Starks
-Titanic: ship, iceberg, Leonardo
-Jurassic Park: dinosaurs, Spielberg, island
-Jaws: shark, beach, boat
-E.T.: alien, phone, home
-Back to the Future: Marty, DeLorean, time
-DeLorean: car, time, Marty
-The Matrix: pill, Neo, Keanu
-Indiana Jones: whip, hat, Harrison Ford
-James Bond: 007, spy, licence
-Goldfinger: Bond, villain, Midas
-Mission: Impossible: Tom Cruise, spy, message
-Top Gun: Tom Cruise, planes, Maverick
-Forrest Gump: chocolates, run, Hanks
-Pulp Fiction: Tarantino, Travolta, dance
-The Godfather: mafia, offer, Brando
-Rocky: boxing, steps, Stallone
-The Terminator: back, Arnie, robot
-Ghostbusters: call, Slimer, proton
-Gremlins: midnight, wet, Gizmo
-King Kong: gorilla, New York, climb
-Godzilla: monster, Tokyo, lizard
-Frankenstein: monster, bolts, Shelley
-Dracula: vampire, blood, Transylvania
-Zombie: dead, brains, walk
-Werewolf: moon, hair, bite
-Ghost: boo, sheet, haunt
-Vampire: blood, bite, garlic
-Twilight: vampire, Bella, Edward
-Shrek: green, ogre, donkey
-Finding Nemo: fish, clownfish, Dory
-Toy Story: Woody, Buzz, Andy
-Buzz Lightyear: infinity, Woody, space
-Frozen: Elsa, let it go, Disney
-Olaf: snowman, Frozen, carrot
-The Lion King: Simba, Mufasa, Africa
-Simba: lion, Mufasa, cub
-Bambi: deer, mother, Disney
-Dumbo: elephant, ears, fly
-Pinocchio: nose, lie, wood
-Cinderella: slipper, ball, midnight
-Snow White: dwarfs, apple, mirror
-Sleeping Beauty: prince, kiss, spindle
-Beauty and the Beast: Belle, teapot, castle
-The Little Mermaid: Ariel, fish, legs
-Aladdin: lamp, genie, carpet
-Genie: lamp, wishes, three
-Peter Pan: Hook, never, fly
-Captain Hook: Peter Pan, crocodile, pirate
-Tinker Bell: fairy, Peter Pan, small
-Alice in Wonderland: rabbit, hole, tea party
-Mad Hatter: tea party, Alice, crazy
-Cheshire Cat: grin, Alice, disappear
-Humpty Dumpty: egg, wall, fall
-Goldilocks: bears, porridge, three
-Little Red Riding Hood: wolf, grandma, basket
-Three Little Pigs: wolf, straw, bricks
-Jack and the Beanstalk: giant, cow, climb
-Rapunzel: hair, tower, long
-Rumpelstiltskin: name, gold, straw
-Hansel and Gretel: witch, breadcrumbs, house
-The Wizard of Oz: Dorothy, yellow, Toto
-Mary Poppins: nanny, umbrella, spoonful
-The Sound of Music: nuns, hills, Maria
-Mamma Mia: ABBA, Greek, musical
-Grease: Danny, Sandy, summer
-Dirty Dancing: Baby, corner, lift
-West Side Story: Sharks, Jets, musical
-Les Misérables: French, musical, revolution
-The Phantom of the Opera: mask, musical, Lloyd Webber
-Cats: musical, Memory, feline
-Hamilton: musical, rap, America
-Wicked: green, witch, musical
-Chitty Chitty Bang Bang: car, flying, child catcher
-Charlie and the Chocolate Factory: Wonka, golden ticket, Dahl
-Willy Wonka: chocolate, factory, Charlie
-Oompa-Loompa: orange, Wonka, sing
-Matilda: Trunchbull, Dahl, clever
-The BFG: giant, big, Dahl
-The Gruffalo: mouse, wood, monster
-The Very Hungry Caterpillar: butterfly, eat, holes
-Winnie the Pooh: bear, honey, Piglet
-Paddington: bear, marmalade, Peru
-Peter Rabbit: Potter, McGregor, garden
-The Tiger Who Came to Tea: drink, stripes, Sophie
-Where's Wally: find, stripes, crowd
-Mr Men: Tickle, Happy, books
-The Lion, the Witch and the Wardrobe: Narnia, Aslan, snow
-Narnia: wardrobe, lion, witch
-The Hunger Games: Katniss, bow, fight
-The Da Vinci Code: Dan Brown, Louvre, Hanks
-Pride and Prejudice: Darcy, Austen, Elizabeth
-Mr Darcy: Austen, Colin Firth, lake
-Bridget Jones: diary, big knickers, Darcy
-Love Actually: Christmas, Hugh Grant, signs
-Four Weddings and a Funeral: Hugh Grant, marry, rain
-Notting Hill: Julia Roberts, bookshop, London
-Romeo and Juliet: Shakespeare, balcony, lovers
-Hamlet: Shakespeare, skull, be
-Macbeth: Shakespeare, witches, Scottish
-Oliver Twist: more, Dickens, orphan
-Sherlock Holmes: detective, Watson, Baker Street
-Hercule Poirot: Belgian, moustache, Christie
-Murder on the Orient Express: Poirot, train, Christie
-Robin Hood: rich, poor, arrows
-Friar Tuck: Robin Hood, monk, fat
-King Arthur: round table, Merlin, sword
-Merlin: wizard, Arthur, beard
-Excalibur: sword, stone, Arthur
-Moby Dick: whale, white, captain
-Robinson Crusoe: island, Friday, stranded
-Treasure Island: pirates, Long John Silver, map
-Batman: Robin, cape, Gotham
-The Joker: Batman, clown, smile
-Superman: cape, fly, kryptonite
-Kryptonite: Superman, weakness, green
-Spider-Man: web, bite, Peter Parker
-The Incredible Hulk: green, angry, smash
-Wonder Woman: lasso, superhero, Amazon
-Iron Man: Stark, suit, superhero
-Thor: hammer, thunder, god
-Captain America: shield, superhero, Avengers
-Black Panther: Wakanda, superhero, cat
-Friends: Ross, Rachel, coffee
-Central Perk: Friends, coffee, sofa
-The Office: Brent, paper, Wernham Hogg
-Fawlty Towers: Basil, hotel, Manuel
-Only Fools and Horses: Del Boy, Rodney, Peckham
-Mr Bean: Rowan Atkinson, teddy, mini
-Blackadder: Baldrick, cunning, Atkinson
-Monty Python: circus, parrot, Cleese
-Doctor Who: TARDIS, Daleks, time
-Dalek: Doctor Who, exterminate, robot
-TARDIS: Doctor Who, blue, police box
-EastEnders: Albert Square, London, soap
-Coronation Street: soap, Manchester, Rovers Return
-The Great British Bake Off: tent, cakes, Hollywood
-Soggy bottom: Bake Off, pastry, wet
-Strictly Come Dancing: ballroom, glitter, Saturday
-The X Factor: Simon Cowell, singing, judges
-Britain's Got Talent: Ant and Dec, golden buzzer, audition
-Love Island: villa, couple, text
-The Apprentice: fired, Sugar, business
-Dragons' Den: invest, pitch, out
-Who Wants to Be a Millionaire: phone a friend, quiz, Tarrant
-Countdown: letters, numbers, conundrum
-Pointless: quiz, Osman, zero
-Mastermind: black chair, quiz, specialist
-Come Dine with Me: dinner, score, strangers
-MasterChef: cooking, Gregg, tougher
-Gogglebox: watching, sofa, TV
-Top Gear: cars, Clarkson, Stig
-Desert Island Discs: records, radio, eight
-The Archers: radio, farming, Ambridge
-Downton Abbey: servants, posh, Maggie Smith
-Bridgerton: Regency, Lady Whistledown, Netflix
-Peaky Blinders: Birmingham, flat caps, gang
-The Crown: Queen, Netflix, royal
-Breaking Bad: chemistry, meth, Walter
-Stranger Things: Eleven, Netflix, upside down
-Squid Game: Korean, green tracksuits, Netflix
-Succession: Logan, media, family
-The Traitors: castle, Claudia, faithful
-The Simpsons: Homer, yellow, Springfield
-Homer Simpson: doughnuts, Bart, d'oh
-Scooby-Doo: dog, Shaggy, mystery
-Tom and Jerry: cat, mouse, chase
-Bugs Bunny: carrot, rabbit, doc
-Mickey Mouse: Disney, ears, Minnie
-Donald Duck: Disney, sailor, bird
-SpongeBob SquarePants: pineapple, sea, yellow
-Peppa Pig: pink, George, muddy puddles
-Bluey: dog, Australian, Bingo
-Postman Pat: cat, letters, Greendale
-Bob the Builder: fix, can, hat
-Thomas the Tank Engine: blue, train, Fat Controller
-Teletubbies: Tinky Winky, belly, sun
-The Muppets: Kermit, puppets, Miss Piggy
-Kermit the Frog: green, Muppet, Piggy
-Sesame Street: Big Bird, Elmo, letters
-Wallace and Gromit: cheese, dog, plasticine
-Shaun the Sheep: farm, Aardman, wool
-Pokémon: Pikachu, catch, Ash
-Super Mario: plumber, moustache, Luigi
-Pac-Man: ghosts, yellow, eat
-Tetris: blocks, fall, Russian
-Minecraft: blocks, game, creeper
-The Beatles: John, Paul, Liverpool
-Yellow Submarine: Beatles, live, colour
-Abbey Road: Beatles, crossing, album
-The Rolling Stones: Mick Jagger, band, tongue
-Queen: Freddie, King, band
-Bohemian Rhapsody: Queen, Galileo, song
-Freddie Mercury: Queen, moustache, singer
-Elvis Presley: King, Graceland, hips
-Michael Jackson: moonwalk, Thriller, glove
-Thriller: Michael Jackson, zombies, video
-Madonna: Vogue, singer, Virgin
-Spice Girls: Posh, Scary, wannabe
-Take That: Gary, Robbie, band
-ABBA: Swedish, Waterloo, band
-Dancing Queen: ABBA, seventeen, song
-Elton John: glasses, piano, Rocket Man
-David Bowie: Ziggy, Starman, singer
-Taylor Swift: Eras, singer, Shake It Off
-Beyoncé: Single Ladies, Jay-Z, singer
-Adele: Hello, singer, Tottenham
-Ed Sheeran: ginger, guitar, Galway
-Bollywood: India, films, dancing
-Eurovision: song, douze points, countries
-Glastonbury: festival, mud, pyramid
-Mozart: composer, Austrian, piano
-Beethoven: deaf, composer, dog
-Swan Lake: ballet, Tchaikovsky, birds
-The Mona Lisa: smile, Leonardo, painting
-
 # People and jobs
 Astronaut: space, moon, rocket
 Doctor: hospital, ill, medicine
@@ -1627,8 +2198,6 @@ Psychologist: mind, talk, couch
 Pharmacist: medicine, prescription, chemist
 Teacher: school, class, children
 Head teacher: school, boss, office
-Supply teacher: school, temporary, cover
-Lecturer: university, teach, students
 Librarian: books, quiet, shh
 Police officer: arrest, crime, uniform
 Detective: clues, crime, solve
@@ -1644,16 +2213,10 @@ Builder: house, bricks, tea
 Plumber: pipes, toilet, leak
 Electrician: wires, lights, shock
 Carpenter: wood, Jesus, saw
-Painter and decorator: walls, brush, house
 Mechanic: car, garage, fix
-Bus driver: wheels, passengers, stop
-Taxi driver: cab, passengers, meter
-Lorry driver: truck, motorway, deliver
 Pilot: plane, fly, captain
 Flight attendant: plane, trolley, serve
-Train conductor: tickets, station, whistle
 Postman: letters, deliver, dog
-Milkman: deliver, bottles, morning
 Bin man: rubbish, lorry, collect
 Window cleaner: ladder, glass, bucket
 Chimney sweep: Mary Poppins, brush, soot
@@ -1667,7 +2230,6 @@ Pastry chef: cakes, dessert, kitchen
 Gordon Ramsay: swear, chef, kitchen
 Jamie Oliver: chef, naked, school dinners
 Nigella Lawson: cook, microwave, domestic goddess
-Mary Berry: Bake Off, cakes, Paul
 Waiter: restaurant, serve, tip
 Barista: coffee, make, Starbucks
 Bartender: drinks, pub, serve
@@ -1699,7 +2261,6 @@ Pianist: keys, piano, play
 Songwriter: lyrics, music, compose
 Author: book, write, novel
 Journalist: news, write, interview
-Newsreader: TV, desk, headlines
 Weather presenter: forecast, map, rain
 Photographer: camera, pictures, wedding
 Paparazzi: celebrity, photos, chase
@@ -1721,7 +2282,6 @@ Queen Elizabeth II: corgis, royal, longest
 Princess Diana: Charles, Wales, royal
 Prince Harry: Meghan, ginger, Spare
 Winston Churchill: cigar, war, beaches
-Margaret Thatcher: iron, milk, Prime Minister
 Henry VIII: six, wives, king
 Anne Boleyn: Henry, beheaded, wife
 Queen Victoria: amused, Albert, reign
@@ -1732,7 +2292,7 @@ Napoleon: short, France, Waterloo
 Joan of Arc: burned, France, stake
 Guy Fawkes: gunpowder, Parliament, November
 William Shakespeare: Hamlet, playwright, Stratford
-Charles Dickens: author, Scrooge, Victorian
+Charles Dickens: author, Oliver Twist, Victorian
 Jane Austen: author, Darcy, ten-pound note
 J.K. Rowling: Harry Potter, author, Edinburgh
 Roald Dahl: author, Matilda, BFG
@@ -1742,7 +2302,6 @@ Isaac Newton: apple, gravity, scientist
 Charles Darwin: evolution, beard, finches
 Stephen Hawking: wheelchair, black holes, scientist
 Marie Curie: radiation, scientist, Polish
-Florence Nightingale: nurse, lamp, Crimea
 Leonardo da Vinci: Mona Lisa, inventor, Italian
 Pablo Picasso: cubism, painter, Spanish
 Vincent van Gogh: ear, sunflowers, painter
@@ -1813,7 +2372,6 @@ Security guard: protect, uniform, shop
 Bodyguard: Whitney, protect, Kevin Costner
 Burglar: steal, house, swag
 Pickpocket: steal, wallet, Fagin
-Traffic warden: parking, ticket, fine
 Private investigator: detective, follow, hired
 Butler: servant, posh, did it
 Nanny: children, look after, Poppins
@@ -1825,7 +2383,6 @@ Receptionist: desk, phone, front
 Intern: work, unpaid, coffee
 Boss: work, manager, charge
 Colleague: work, office, with
-Shop assistant: till, help, customer
 Personal shopper: clothes, buy, help
 Call centre worker: phone, headset, hold
 Wedding planner: bride, organise, big day
@@ -1838,7 +2395,6 @@ Stepmother: wicked, dad, new
 Identical twins: two, same, born
 Godparent: christening, baby, fairy
 Grandmother: old, mum, nan
-Great-uncle: grandparent, brother, relative
 Only child: siblings, spoilt, one
 Middle child: oldest, youngest, siblings
 Teenager: thirteen, moody, adolescent
@@ -1847,7 +2403,7 @@ Newborn baby: birth, small, cry
 Next-door neighbour: live, fence, sugar
 Best friend: close, forever, mate
 Imaginary friend: child, invisible, pretend
-Blind date: Cilla, meet, stranger
+Blind date: set up, meet, stranger
 Ex-boyfriend: relationship, dumped, previous
 Soulmate: love, partner, one
 Pen pal: write, letters, abroad
@@ -1879,6 +2435,8 @@ Alien: space, green, UFO
 Robot: machine, metal, human
 Superhero: cape, powers, save
 Villain: baddie, evil, hero
+Angel: wings, heaven, halo
+Shepherd: sheep, field, flock
 
 # Sports, games and hobbies
 Football: goal, kick, pitch
@@ -1922,7 +2480,6 @@ Darts: pub, 180, throw
 Snooker: balls, cue, table
 Pool: table, balls, water
 Ten-pin bowling: pins, strike, alley
-Lawn bowls: old, green, roll
 Croquet: mallet, hoops, lawn
 Athletics: running, track, jumping
 Marathon: run, 26, London
@@ -2003,11 +2560,8 @@ Hiking: walk, boots, hills
 Orienteering: map, compass, find
 Dog walking: lead, park, pet
 Birdwatching: binoculars, twitcher, hide
-Trainspotting: numbers, anorak, platform
-Stamp collecting: album, post, hobby
 Knitting: needles, wool, jumper
 Crochet: hook, wool, knit
-Embroidery: needle, thread, sew
 Origami: paper, fold, Japan
 Pottery: clay, wheel, Ghost
 Life drawing: naked, art, model
@@ -2016,7 +2570,6 @@ Colouring book: crayons, lines, children
 Face painting: tiger, children, brush
 Baking: oven, cake, flour
 Gardening: plants, flowers, grow
-Metal detecting: beep, treasure, field
 Karaoke: sing, microphone, words
 Ballroom dancing: Strictly, waltz, partner
 Tap dancing: shoes, noise, feet
@@ -2065,13 +2618,11 @@ Guess Who: face, glasses, game
 Dominoes: dots, fall, pizza
 Chess: king, board, check
 Checkmate: king, end, game
-Draughts: board, black, jump
 Backgammon: dice, board, counters
 Poker: cards, bluff, face
 Royal flush: poker, cards, best
 Blackjack: twenty-one, twist, cards
 Snap: cards, same, shout
-Old Maid: cards, pairs, last
 Solitaire: alone, cards, one
 Bridge: cards, partners, river
 Bingo: numbers, house, balls
@@ -2106,6 +2657,15 @@ Video game: controller, console, play
 Joystick: control, move, arcade
 High score: best, points, record
 Game over: end, lose, finish
+Ice skating: rink, blades, frozen
+Skiing: snow, slope, poles
+Snowboard: slope, stand, ski
+Ski lift: mountain, chair, up
+Bobsleigh: ice, team, track
+Sledge: hill, snow, slide
+Jigsaw: puzzle, pieces, picture
+Board game: dice, play, Monopoly
+Charades: act, guess, film
 
 # Actions, ideas and everyday life
 Sneeze: nose, bless, cold
@@ -2201,7 +2761,6 @@ Multitasking: two, same time, juggle
 Burnout: work, tired, stress
 Retirement: old, stop, work
 Sick day: ill, work, off
-Bank holiday: Monday, off, work
 Monday morning: week, start, work
 Friday night: weekend, party, end
 Weekend: Saturday, Sunday, off
@@ -2291,7 +2850,6 @@ Receipt: shop, paper, till
 Refund: money, back, return
 Discount: cheaper, sale, percent
 Black Friday: sales, November, shopping
-January sales: shopping, discount, Christmas
 Window shopping: look, buy, glass
 Shopping trolley: supermarket, push, wonky
 Shopping bag: carry, plastic, 10p
@@ -2301,15 +2859,12 @@ Bargain: cheap, deal, price
 Auction: bid, going, hammer
 Mortgage: house, bank, loan
 Rent: landlord, flat, monthly
-Tax return: January, money, HMRC
-Inheritance: will, die, money
 Bankruptcy: money, lost, Monopoly
 Millionaire: rich, money, lots
 Charity: give, money, Oxfam
 Sponsored walk: charity, money, miles
 Volunteer: free, help, work
 Election: vote, party, government
-Ballot paper: vote, cross, box
 Democracy: vote, Greek, people
 Protest: march, signs, street
 Petition: sign, names, change
@@ -2404,7 +2959,6 @@ Needle in a haystack: find, hard, farm
 Red herring: false, clue, fish
 Black sheep: family, wool, baa
 Scapegoat: blame, animal, fault
-White elephant: useless, animal, gift
 Bull in a china shop: clumsy, break, animal
 Ants in your pants: fidget, insects, still
 Bee in your bonnet: obsessed, insect, hat
@@ -2457,3 +3011,12 @@ Table manners: elbows, polite, eat
 Elbows on the table: rude, manners, arms
 Party trick: show, impress, talent
 Leaving party: goodbye, job, last
+Nap: sleep, short, afternoon
+Office party: work, drunk, colleagues
+Snow day: school, closed, weather
+Snow angel: lie, arms, wings
+Fireworks: sky, bang, November
+Resolution: New Year, promise, give up
+Regifting: present, again, give
+Igloo: ice, house, Inuit
+Leftovers: food, after, fridge
