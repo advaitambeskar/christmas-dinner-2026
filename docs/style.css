@@ -1,7 +1,7 @@
 @font-face {
-  font-family: "Familjen Grotesk";
-  src: url("fonts/familjen-grotesk-latin-wght-normal.woff2") format("woff2");
-  font-weight: 400 700;
+  font-family: "Tenor Sans";
+  src: url("fonts/tenor-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
   font-display: swap;
 }
 
@@ -12,7 +12,7 @@
   --green: #0d5a40;
   --white: #fff;
   --ink: #4a0716;
-  --gutter: max(24px, env(safe-area-inset-left), env(safe-area-inset-right));
+  --gutter: max(28px, env(safe-area-inset-left), env(safe-area-inset-right));
 }
 
 * {
@@ -23,7 +23,7 @@
 body {
   background: var(--white);
   color: var(--ink);
-  font: 18px/1.4 "Familjen Grotesk", system-ui, sans-serif;
+  font: 17px/1.45 "Tenor Sans", Optima, Candara, sans-serif;
 }
 
 /* Wrapping paper */
@@ -49,45 +49,39 @@ header, main { overflow: clip; }
 .white-green { --c: var(--white); --s: var(--green); }
 
 /* Title */
-.title { padding: 30px var(--gutter) 32px; }
+.title { padding: 40px var(--gutter) 44px; }
+
+h1, h2, h3 { font-weight: 400; }
 
 h1 {
   color: var(--red);
-  font-size: clamp(52px, 15.4vw, 88px);
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 0.95;
+  font-size: clamp(48px, 14.5vw, 88px);
+  letter-spacing: -0.02em;
+  line-height: 1;
 }
 
 h1 + p { margin-top: 18px; }
 
-/* Courses */
-section { padding: 26px var(--gutter) 30px; }
-h2 { font-size: 18px; font-weight: 500; line-height: 1.2; }
+/* Menu */
+main { background: var(--green); color: var(--white); }
+
+section { padding: 48px var(--gutter) 0; }
+section:last-of-type { padding-bottom: 56px; }
+
+h2 { color: var(--pink); font-size: 17px; line-height: 1.2; }
 
 h3 {
-  margin-top: 16px;
-  font-size: clamp(30px, 8.2vw, 44px);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.05;
-  overflow-wrap: break-word;
+  margin-top: 26px;
+  font-size: clamp(27px, 7.4vw, 40px);
+  line-height: 1.15;
   text-wrap: balance;
 }
 
-section p { margin-top: 6px; }
+h2 + h3 { margin-top: 16px; }
+section p { margin-top: 5px; text-wrap: balance; }
 
-/* Dessert and wine ideas */
-.ideas { display: grid; gap: 12px 32px; }
-ul { margin-top: 10px; padding: 0; list-style: none; }
-li { padding-block: 4px; font-size: 21px; font-weight: 500; line-height: 1.25; }
-
-.starter { background: var(--pink); }
-.mains { background: var(--red); color: var(--white); }
-.guests { background: var(--green); color: var(--white); }
-
-/* Laptops, and phones or tablets held sideways: title and paper on the left, the whole menu on the right.
-   Type follows the height as well as the width, so the menu fits on one screen. */
+/* Laptops, and phones or tablets held sideways: title and paper on the left, the whole menu
+   on the right. Type follows the height as well as the width, so the menu fits on one screen. */
 @media screen and (min-width: 640px) and (min-aspect-ratio: 1/1) {
   body { display: grid; grid-template-columns: 1fr 1fr; }
 
@@ -113,42 +107,29 @@ li { padding-block: 4px; font-size: 21px; font-weight: 500; line-height: 1.25; }
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-block: 20px;
+    padding: 20px clamp(28px, 5vw, 120px);
   }
 
-  h1 { font-size: clamp(44px, min(7.4vw, 13vh), 160px); }
-  h1 + p { margin-top: clamp(8px, 2vh, 24px); font-size: clamp(18px, 1.6vw, 28px); }
+  h1 { font-size: clamp(42px, min(6.6vw, 12vh), 150px); }
+  h1 + p { margin-top: clamp(8px, 2vh, 24px); font-size: clamp(17px, 1.5vw, 28px); }
 
   main {
     display: flex;
     flex-direction: column;
+    justify-content: space-evenly;
     min-height: 100vh;
     min-height: 100svh;
+    padding-block: clamp(20px, 3vh, 60px);
   }
 
-  section {
-    flex: 1 0 auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding-block: clamp(14px, 2vh, 40px);
-  }
-
-  .mains { flex-grow: 2; }
-  .title, section { padding-inline: clamp(24px, 4vw, 96px); }
-  h2, section p { font-size: clamp(16px, min(1.5vw, 2.2vh), 28px); }
-  h3 { margin-top: clamp(8px, 1.4vh, 24px); font-size: clamp(28px, min(3.3vw, 4.2vh), 72px); }
-  section p { margin-top: 2px; }
-  ul { margin-top: clamp(6px, 1vh, 16px); }
-  li { padding-block: clamp(2px, 0.4vh, 8px); font-size: clamp(18px, min(1.7vw, 2.6vh), 34px); }
+  section, section:last-of-type { padding: clamp(8px, 1vh, 20px) clamp(28px, 5vw, 120px); }
+  h2, section p { font-size: clamp(16px, min(1.4vw, 2.1vh), 28px); }
+  h3 { margin-top: clamp(8px, 1.7vh, 28px); font-size: clamp(23px, min(2.5vw, 3.5vh), 56px); }
+  h2 + h3 { margin-top: clamp(6px, 1.2vh, 20px); }
+  section p { margin-top: 2px; line-height: 1.35; }
 
   /* The paper beside the menu is always in view, so it needs no second strip. */
   main .paper { display: none; }
-}
-
-/* Room for dessert and wine side by side. */
-@media screen and (min-width: 960px) and (min-aspect-ratio: 1/1) {
-  .ideas { grid-template-columns: 1fr 1fr; }
 }
 
 @media print {
