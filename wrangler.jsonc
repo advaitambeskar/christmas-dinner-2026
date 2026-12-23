@@ -1,0 +1,15 @@
+{
+  // The menu in docs/ is served as plain files. The Worker script only runs for the game.
+  "name": "christmas-dinner-2026",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "docs",
+    "binding": "ASSETS",
+    "run_worker_first": ["/mafia/api/*"]
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "TABLES", "class_name": "Table" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Table"] }]
+}
