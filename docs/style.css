@@ -79,13 +79,14 @@ h3 {
   letter-spacing: -0.02em;
   line-height: 1.05;
   overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
 section p { margin-top: 6px; }
 
-.starter, .dessert { background: var(--pink); }
-.main { background: var(--red); color: var(--white); }
-.sides { background: var(--green); color: var(--white); }
+.starter { background: var(--pink); }
+.mains { background: var(--red); color: var(--white); }
+.dessert { background: var(--green); color: var(--white); }
 
 /* On a wide screen the title and paper stay put while the menu scrolls. */
 @media (min-width: 800px) {
