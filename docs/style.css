@@ -77,7 +77,8 @@ h3 {
 
 section p { margin-top: 6px; }
 
-/* Wine ideas */
+/* Dessert and wine ideas */
+.ideas { display: grid; gap: 12px 32px; }
 ul { margin-top: 14px; padding: 0; list-style: none; }
 li { padding-block: 9px; border-top: 1px solid rgb(255 255 255 / 0.35); line-height: 1.25; }
 li b { display: block; font-size: 1.15em; }
@@ -141,10 +142,14 @@ li b { display: block; font-size: 1.15em; }
   section p { margin-top: 2px; }
   ul { margin-top: clamp(6px, 1vh, 16px); }
   li { padding-block: clamp(3px, 0.6vh, 10px); }
-  li b { display: inline; font-size: 1em; }
 
   /* The paper beside the menu is always in view, so it needs no second strip. */
   main .paper { display: none; }
+}
+
+/* Room for dessert and wine side by side. */
+@media screen and (min-width: 960px) and (min-aspect-ratio: 1/1) {
+  .ideas { grid-template-columns: 1fr 1fr; }
 }
 
 @media print {
