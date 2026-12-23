@@ -1,29 +1,41 @@
 @font-face {
-  font-family: "Tenor Sans";
-  src: url("../fonts/tenor-sans-latin-400-normal.woff2") format("woff2");
+  font-family: "Shrikhand";
+  src: url("fonts/shrikhand-latin-400-normal.woff2") format("woff2");
   font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/familjen-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
   font-display: swap;
 }
 
 :root {
   color-scheme: light;
-  --red: #d4213d;
-  --pink: #ffc2cf;
-  --green: #0d5a40;
+  --ink: #1a0b2e;
   --white: #fff;
-  --ink: #4a0716;
+  --pink: #ff8ac2;
+  --yellow: #ffd23f;
+  --red: #ff5136;
+  --violet: #3b1478;
+  --lilac: #c8a8ff;
 
-  /* The room: each phase repaints these three. */
-  --room: var(--white);
+  /* The room: each phase repaints these. */
+  --room: var(--pink);
   --text: var(--ink);
-  --accent: var(--red);
-  --on-accent: var(--white);
+  --accent: var(--ink);
 }
 
+/* Set on the body, not the root, so that it follows the phase's own room colour. */
+body { --on-accent: var(--room); }
+
 /* Night, talk and vote look different from across the table, so everyone can see who is still catching up. */
-[data-room="night"] { --room: var(--green); --text: var(--white); --accent: var(--pink); --on-accent: var(--ink); }
-[data-room="vote"] { --room: var(--red); --text: var(--white); --accent: var(--white); --on-accent: var(--red); }
-[data-room="verdict"] { --room: var(--pink); --accent: #a30f29; }
+[data-room="night"] { --room: var(--violet); --text: var(--white); --accent: var(--yellow); --on-accent: var(--ink); }
+[data-room="day"] { --room: var(--yellow); }
+[data-room="vote"] { --room: var(--red); }
+[data-room="verdict"] { --room: var(--lilac); }
 
 * { box-sizing: border-box; margin: 0; }
 [hidden] { display: none !important; }
@@ -35,28 +47,27 @@ body {
   min-height: 100dvh;
   background: var(--room);
   color: var(--text);
-  font: 17px/1.45 "Tenor Sans", Optima, Candara, sans-serif;
+  font: 500 17px/1.4 "Familjen Grotesk", "Trebuchet MS", sans-serif;
   overflow-wrap: break-word;
   transition: background-color 0.4s;
 }
 
 .tiles { position: absolute; }
-.strip { display: block; flex: none; width: 100%; max-height: 110px; background: var(--red); }
+.strip { display: block; flex: none; width: 100%; max-height: 110px; background: var(--ink); }
 [data-playing] .strip { display: none; }
 
 .ground { fill: var(--ground); }
 .c { fill: var(--c); }
 .s { fill: var(--s); }
-.on-red { --ground: var(--red); }
-.on-pink { --ground: var(--pink); }
-.on-green { --ground: var(--green); }
-.on-white { --ground: var(--white); }
-.white-green { --c: var(--white); --s: var(--green); }
-.green-red { --c: var(--green); --s: var(--red); }
-.green-white { --c: var(--green); --s: var(--white); }
-.pink-red { --c: var(--pink); --s: var(--red); }
-.pink-white { --c: var(--pink); --s: var(--white); }
-.red-green { --c: var(--red); --s: var(--green); }
+.ink-white-red { --ground: var(--ink); --c: var(--white); --s: var(--red); }
+.red-white-ink { --ground: var(--red); --c: var(--white); --s: var(--ink); }
+.yellow-violet-red { --ground: var(--yellow); --c: var(--violet); --s: var(--red); }
+.violet-white-red { --ground: var(--violet); --c: var(--white); --s: var(--red); }
+.red-ink-yellow { --ground: var(--red); --c: var(--ink); --s: var(--yellow); }
+.yellow-red-ink { --ground: var(--yellow); --c: var(--red); --s: var(--ink); }
+
+/* Every role's tile has the same colours, so a glimpse across the table gives nothing away. */
+.tile { --ground: var(--yellow); --c: var(--ink); --s: var(--red); }
 
 main {
   flex: 1;
@@ -66,10 +77,11 @@ main {
   padding: 28px max(20px, env(safe-area-inset-right)) 28px max(20px, env(safe-area-inset-left));
 }
 
-h1, h2, th { font-weight: 400; }
-h1 { color: var(--accent); font-size: 2.3rem; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; }
+h1, h2, #card h2 { font-family: "Shrikhand", "Cooper Black", serif; font-weight: 400; }
+th { font-weight: 500; }
+h1 { color: var(--accent); font-size: 2.6rem; line-height: 1.05; text-wrap: balance; }
 h1 + p { margin-top: 0.6rem; }
-h2 { margin-top: 2rem; color: var(--accent); font-size: 1.25rem; line-height: 1.2; }
+h2 { margin-top: 2rem; color: var(--accent); font-size: 1.4rem; line-height: 1.2; }
 h2 + * { margin-top: 0.7rem; }
 p + p { margin-top: 0.6rem; }
 ul, ol { padding: 0; list-style: none; }
@@ -93,7 +105,8 @@ button { cursor: pointer; touch-action: manipulation; }
   border: 2px solid var(--accent);
   background: var(--accent);
   color: var(--on-accent);
-  font-size: 1.15rem;
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
 .button.plain { background: none; color: var(--accent); }
@@ -127,7 +140,7 @@ input.code { letter-spacing: 0.2em; text-transform: uppercase; }
 .invite { display: flex; align-items: center; gap: 1rem; margin-top: 1.4rem; }
 .qr { flex: none; width: 150px; height: 150px; }
 .qr svg { display: block; width: 100%; height: 100%; }
-.invite strong { display: block; color: var(--accent); font-size: 2.3rem; font-weight: 400; letter-spacing: 0.04em; line-height: 1.2; }
+.invite strong { display: block; color: var(--accent); font-size: 2.3rem; font-weight: 700; letter-spacing: 0.04em; line-height: 1.2; }
 
 .people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.2rem; }
 .people li { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; min-height: 44px; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
@@ -152,8 +165,15 @@ input.code { letter-spacing: 0.2em; text-transform: uppercase; }
 .wide { grid-column: 1 / -1; }
 
 .status { margin-top: 0.9rem; min-height: 2.9em; }
-.timer { margin-top: 1rem; color: var(--accent); font-size: 3.4rem; line-height: 1; font-variant-numeric: tabular-nums; }
-.lead { font-size: 1.15rem; }
+.timer { margin-top: 1.4rem; color: var(--accent); font-size: 3.6rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.lead { font-size: 1.2rem; }
+
+blockquote { margin: 1.2rem 0; font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+blockquote small { display: block; font-size: 0.85rem; font-weight: 500; }
+
+.curse { display: flex; align-items: center; gap: 1rem; margin-top: 1.2rem; padding: 12px; background: var(--ink); color: var(--white); }
+.curse svg { flex: none; width: 72px; height: 72px; }
+.curse strong { display: block; font-size: 1.15rem; }
 
 .tally { width: 100%; table-layout: fixed; border-collapse: collapse; }
 .tally th, .tally td { padding: 0.5rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); text-align: left; vertical-align: top; }
@@ -165,7 +185,7 @@ details { margin-top: 2rem; }
 summary { min-height: 44px; padding: 0.6rem 0; color: var(--accent); cursor: pointer; }
 .roles li { display: flex; gap: 0.9rem; margin-top: 0.9rem; }
 .roles svg { flex: none; width: 60px; height: 60px; }
-.roles strong { display: block; font-weight: 400; font-size: 1.15rem; }
+.roles strong { display: block; font-weight: 700; font-size: 1.15rem; }
 
 /* The secret card */
 #peek {
@@ -178,12 +198,13 @@ summary { min-height: 44px; padding: 0.6rem 0; color: var(--accent); cursor: poi
   background: var(--ink);
   color: var(--white);
   font-size: 1.15rem;
+  font-weight: 700;
   touch-action: none;
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;
 }
-#peek:focus-visible { outline-color: var(--pink); outline-offset: -6px; }
+#peek:focus-visible { outline-color: var(--yellow); outline-offset: -6px; }
 
 #card {
   position: fixed;
@@ -191,15 +212,15 @@ summary { min-height: 44px; padding: 0.6rem 0; color: var(--accent); cursor: poi
   z-index: 2;
   overflow: auto;
   padding: 28px 20px;
-  background: var(--white);
-  color: var(--ink);
+  background: var(--ink);
+  color: var(--white);
   text-align: center;
   user-select: none;
   -webkit-user-select: none;
 }
 #card > * { max-width: 28rem; margin-inline: auto; }
 #card svg { display: block; width: min(52vw, 26vh, 240px); height: min(52vw, 26vh, 240px); }
-#card h2 { margin-top: 1.2rem; font-size: 2.3rem; color: var(--red); }
+#card h2 { margin-top: 1.2rem; font-size: 2.8rem; color: var(--yellow); }
 #card ul { margin-top: 1rem; }
 
 @media (prefers-reduced-motion: reduce) {

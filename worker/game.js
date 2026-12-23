@@ -1,4 +1,6 @@
-// The rules of Humbug, with no networking. `act` changes a game, `viewFor` says what one player may see.
+// The rules of Dead by Dessert, with no networking. `act` changes a game, `viewFor` says what one player may see.
+
+import { CURSES, DEATHS } from "./flavour.js";
 
 export const MIN_PLAYERS = 5;
 export const MAX_PLAYERS = 16;
@@ -14,10 +16,12 @@ export function newGame(code) {
     phase: "lobby", // lobby, roles, night, day, vote, verdict, over
     round: 0,
     hostId: null,
-    players: [], // { id, token, name, role, out, notes }
+    players: [], // { id, token, name, lastWords, role, out, notes }
     picks: {}, // player id: { target, locked }
+    haunts: {}, // dead player id: the living player they want to haunt
+    used: {}, // jokes this table has already heard
     claims: [], // { token, playerId }: people asking for their seat back on a new phone
-    lastCoffee: null,
+    lastPatient: null,
     talkEndsAt: null,
     news: null,
     history: [],
@@ -26,10 +30,11 @@ export function newGame(code) {
 }
 
 export function rolesFor(count) {
-  const humbugs = count < 7 ? 1 : Math.round(count / 4);
-  const roles = Array(humbugs).fill("humbug");
-  roles.push("snoop");
-  if (count >= 6) roles.push("coffee");
+  const killers = count < 7 ? 1 : Math.round(count / 4);
+  const roles = Array(killers).fill("killer");
+  roles.push("detective");
+  if (count >= 6) roles.push("doctor");
+  if (count >= 9) roles.push("martyr");
   while (roles.length < count) roles.push("guest");
   return roles;
 }
@@ -51,6 +56,18 @@ function shuffle(items) {
   return result;
 }
 
+/** A random line this table has not heard yet. */
+function draw(game, name, lines) {
+  let left = lines.filter((line) => !game.used[name]?.includes(line));
+  if (!left.length) {
+    game.used[name] = [];
+    left = lines;
+  }
+  const line = left[random(left.length)];
+  game.used[name] = [...(game.used[name] ?? []), line];
+  return line;
+}
+
 /** The most-picked targets, or an empty list when nobody picked. */
 function leaders(targets) {
   const counts = new Map();
@@ -59,28 +76,32 @@ function leaders(targets) {
   return [...counts.keys()].filter((target) => counts.get(target) === most);
 }
 
+const canHaunt = (game, player) => ["killed", "buried"].includes(player.out) && game.phase !== "over";
+
 /** Who this player may pick right now. */
 function targetsFor(game, player) {
   if (player.out) return [];
   const others = living(game).filter((p) => p !== player);
   if (game.phase === "vote") return [...others.map((p) => p.id), NO_ONE];
   if (game.phase !== "night") return [];
-  if (player.role === "humbug" && !isQuiet(game)) {
-    return others.filter((p) => p.role !== "humbug").map((p) => p.id);
+  if (player.role === "killer" && !isQuiet(game)) {
+    return others.filter((p) => p.role !== "killer").map((p) => p.id);
   }
-  if (player.role === "coffee" && !isQuiet(game)) {
-    return living(game).filter((p) => p.id !== game.lastCoffee).map((p) => p.id);
+  if (player.role === "doctor" && !isQuiet(game)) {
+    return living(game).filter((p) => p.id !== game.lastPatient).map((p) => p.id);
   }
   return others.map((p) => p.id);
 }
 
+const tidy = (text, length) => String(text ?? "").replace(/\s+/g, " ").trim().slice(0, length).trim();
+
 function cleanName(name) {
-  const clean = String(name ?? "").replace(/\s+/g, " ").trim().slice(0, 16).trim();
+  const clean = tidy(name, 16);
   if (!clean) throw new RuleError("Type your name first.");
   return clean;
 }
 
-export function join(game, token, name) {
+export function join(game, token, name, lastWords) {
   const clean = cleanName(name);
   const namesake = game.players.find((p) => p.name.toLowerCase() === clean.toLowerCase());
   if (game.phase !== "lobby") {
@@ -91,7 +112,7 @@ export function join(game, token, name) {
   }
   if (namesake) throw new RuleError(`There is already a ${namesake.name}. Add an initial.`);
   if (game.players.length >= MAX_PLAYERS) throw new RuleError(`The table is full at ${MAX_PLAYERS}.`);
-  const player = { id: crypto.randomUUID().slice(0, 8), token, name: clean, role: null, out: null, notes: [] };
+  const player = { id: crypto.randomUUID().slice(0, 8), token, name: clean, lastWords: tidy(lastWords, 60), role: null, out: null, notes: [] };
   game.players.push(player);
   game.hostId ??= player.id;
   return player;
@@ -114,6 +135,12 @@ export function act(game, playerId, action, { now, hostOnline }) {
       if (!targetsFor(game, player).includes(action.target)) throw new RuleError("Pick someone else.");
       game.picks[player.id] = { target: action.target, locked: Boolean(action.locked) };
       return settle(game, now);
+    }
+    case "haunt": {
+      if (!canHaunt(game, player)) return;
+      const target = find(game, action.target);
+      if (target && !target.out) game.haunts[player.id] = target.id;
+      return;
     }
     case "takeOver":
       if (hostOnline) throw new RuleError("The host is still here.");
@@ -165,9 +192,10 @@ function start(game) {
 }
 
 function backToLobby(game) {
-  const { code, hostId, players } = game;
+  const { code, hostId, players, used } = game;
   Object.assign(game, newGame(code), {
     hostId,
+    used,
     players: players.filter((p) => p.out !== "left").map((p) => ({ ...p, role: null, out: null, notes: [] })),
   });
   if (!find(game, hostId)) game.hostId = game.players[0]?.id ?? null;
@@ -210,40 +238,49 @@ function advance(game, now) {
   game.picks = {};
 }
 
+const obituary = ({ id, name, role, lastWords }) => ({ id, name, role, lastWords });
+
 function endNight(game, now) {
   const quiet = isQuiet(game);
   const alive = living(game);
   const picksBy = (test) => alive.filter(test).map((p) => game.picks[p.id]?.target).filter(Boolean);
 
-  const snoop = alive.find((p) => p.role === "snoop");
-  const checked = snoop && find(game, game.picks[snoop.id]?.target);
+  const detective = alive.find((p) => p.role === "detective");
+  const checked = detective && find(game, game.picks[detective.id]?.target);
   if (checked) {
-    snoop.notes.push({ round: game.round, id: checked.id, name: checked.name, humbug: checked.role === "humbug" });
+    detective.notes.push({ round: game.round, id: checked.id, name: checked.name, killer: checked.role === "killer" });
   }
 
   let fell = null;
   let saved = false;
   if (!quiet) {
-    const coffee = alive.find((p) => p.role === "coffee");
-    const kept = coffee ? (game.picks[coffee.id]?.target ?? null) : null;
-    game.lastCoffee = kept;
-    const wanted = leaders(picksBy((p) => p.role === "humbug"));
+    const doctor = alive.find((p) => p.role === "doctor");
+    const kept = doctor ? (game.picks[doctor.id]?.target ?? null) : null;
+    game.lastPatient = kept;
+    const wanted = leaders(picksBy((p) => p.role === "killer"));
     const target = wanted.length ? find(game, wanted[random(wanted.length)]) : null;
     saved = Boolean(target) && target.id === kept;
     if (target && !saved) {
-      target.out = "coma";
+      target.out = "killed";
       fell = target;
     }
   }
 
-  const whispers = leaders(picksBy((p) => p.role === "guest" || (quiet && p.role !== "snoop")));
+  // The dead's favourite is haunted for the day. Anyone killed overnight has escaped it.
+  const haunted = leaders(Object.values(game.haunts).filter((id) => !find(game, id).out));
+  game.haunts = {};
+
+  const whispers = leaders(picksBy((p) => ["guest", "martyr"].includes(p.role) || (quiet && p.role !== "detective")));
   game.news = {
     quiet,
     saved,
-    fell: fell && { id: fell.id, name: fell.name, role: fell.role },
+    fell: fell && { ...obituary(fell), how: draw(game, "deaths", DEATHS) },
+    haunted: haunted.length
+      ? { name: find(game, haunted[random(haunted.length)]).name, curse: draw(game, "curses", CURSES) }
+      : null,
     whispers: whispers.length <= 2 ? whispers.map((id) => find(game, id).name) : [],
   };
-  if (!quiet) game.history.push({ kind: "night", round: game.round, saved, name: fell?.name, role: fell?.role });
+  if (!quiet) game.history.push({ kind: "night", round: game.round, saved, name: fell?.name, role: fell?.role, how: game.news.fell?.how });
   if (checkWinner(game)) return;
   game.phase = "day";
   game.talkEndsAt = now + TALK_MS;
@@ -253,9 +290,9 @@ function endVote(game) {
   const votes = living(game).map((p) => ({ from: p.name, target: game.picks[p.id]?.target ?? null }));
   const top = leaders(votes.map((v) => v.target).filter(Boolean));
   const sent = top.length === 1 && top[0] !== NO_ONE ? find(game, top[0]) : null;
-  if (sent) sent.out = "washing";
+  if (sent) sent.out = "buried";
   game.news = {
-    sent: sent && { id: sent.id, name: sent.name, role: sent.role },
+    sent: sent && obituary(sent),
     tie: top.length > 1,
     votes: votes.map((v) => ({ from: v.from, to: find(game, v.target)?.name ?? null })),
   };
@@ -266,9 +303,9 @@ function endVote(game) {
 
 function checkWinner(game) {
   const alive = living(game);
-  const humbugs = alive.filter((p) => p.role === "humbug").length;
-  if (humbugs === 0) game.winner = "guests";
-  else if (humbugs >= alive.length - humbugs) game.winner = "humbugs";
+  const killers = alive.filter((p) => p.role === "killer").length;
+  if (killers === 0) game.winner = "guests";
+  else if (killers >= alive.length - killers) game.winner = "killers";
   else return false;
   Object.assign(game, { phase: "over", picks: {}, talkEndsAt: null });
   return true;
@@ -279,9 +316,9 @@ export function viewFor(game, playerId, { now, online }) {
   const me = find(game, playerId);
   const seesAll = game.phase === "over" || Boolean(me.out);
   const knowsRole = (p) =>
-    seesAll || p === me || Boolean(p.out) || (me.role === "humbug" && p.role === "humbug");
+    seesAll || p === me || Boolean(p.out) || (me.role === "killer" && p.role === "killer");
   const seesPick = (p) =>
-    game.phase === "night" && !p.out && (Boolean(me.out) || (me.role === "humbug" && p.role === "humbug" && !isQuiet(game)));
+    game.phase === "night" && !p.out && (Boolean(me.out) || (me.role === "killer" && p.role === "killer" && !isQuiet(game)));
   const collecting = ["roles", "night", "vote"].includes(game.phase);
   const isHost = me.id === game.hostId;
 
@@ -305,6 +342,8 @@ export function viewFor(game, playerId, { now, online }) {
       notes: me.notes,
       pick: game.picks[me.id] ?? null,
       targets: targetsFor(game, me),
+      canHaunt: canHaunt(game, me),
+      haunt: game.haunts[me.id] ?? null,
     },
     players: game.players.map((p) => ({
       id: p.id,

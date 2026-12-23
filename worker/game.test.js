@@ -33,7 +33,7 @@ function everyonePicks(game, choose = () => undefined) {
   }
 }
 
-/** From the first night to the morning after a night where the Humbugs may strike. */
+/** From the first night to the morning after a night where the Killers may strike. */
 function reachSecondNight(game) {
   everyonePicks(game);
   host(game, { type: "next", phase: "day" });
@@ -41,14 +41,14 @@ function reachSecondNight(game) {
   host(game, { type: "next", phase: "verdict" });
 }
 
-test("every table size starts with fewer Humbugs than others", () => {
+test("every table size starts with fewer Killers than others", () => {
   for (let count = MIN_PLAYERS; count <= MAX_PLAYERS; count++) {
     const roles = rolesFor(count);
-    const humbugs = roles.filter((r) => r === "humbug").length;
+    const killers = roles.filter((r) => r === "killer").length;
     assert.equal(roles.length, count);
-    assert.ok(humbugs >= 1 && humbugs < count / 2);
+    assert.ok(killers >= 1 && killers < count / 2);
   }
-  assert.equal(rolesFor(12).filter((r) => r === "humbug").length, 3);
+  assert.equal(rolesFor(12).filter((r) => r === "killer").length, 3);
 });
 
 test("nobody falls on the first night", () => {
@@ -58,24 +58,24 @@ test("nobody falls on the first night", () => {
   assert.equal(living(game).length, 12);
 });
 
-test("the Humbugs' pick falls, unless coffee keeps them awake", () => {
+test("the Killers' pick falls, unless the Doctor picks them too", () => {
   for (const saved of [false, true]) {
     const game = deal(12);
     reachSecondNight(game);
     const [victim, other] = withRole(game, "guest");
-    everyonePicks(game, (p) => ({ humbug: victim.id, coffee: saved ? victim.id : other.id })[p.role]);
-    assert.equal(victim.out, saved ? null : "coma");
+    everyonePicks(game, (p) => ({ killer: victim.id, doctor: saved ? victim.id : other.id })[p.role]);
+    assert.equal(victim.out, saved ? null : "killed");
     assert.equal(game.news.saved, saved);
   }
 });
 
-test("the Snoop alone learns the answer", () => {
+test("the Detective alone learns the answer", () => {
   const game = deal(12);
-  const [humbug] = withRole(game, "humbug");
-  const [snoop] = withRole(game, "snoop");
-  everyonePicks(game, (p) => (p === snoop ? humbug.id : undefined));
-  assert.equal(snoop.notes[0].humbug, true);
-  for (const p of game.players.filter((p) => p !== snoop)) {
+  const [killer] = withRole(game, "killer");
+  const [detective] = withRole(game, "detective");
+  everyonePicks(game, (p) => (p === detective ? killer.id : undefined));
+  assert.equal(detective.notes[0].killer, true);
+  for (const p of game.players.filter((p) => p !== detective)) {
     assert.deepEqual(viewFor(game, p.id, everyoneOnline(game)).me.notes, []);
   }
 });
@@ -83,18 +83,18 @@ test("the Snoop alone learns the answer", () => {
 test("a player's view gives away no roles, picks or tokens", () => {
   const game = deal(12);
   reachSecondNight(game);
-  const [humbug] = withRole(game, "humbug");
+  const [killer] = withRole(game, "killer");
   const [guest, victim] = withRole(game, "guest");
-  act(game, humbug.id, { type: "pick", target: victim.id, locked: false, phase: "night", round: 2 }, context);
+  act(game, killer.id, { type: "pick", target: victim.id, locked: false, phase: "night", round: 2 }, context);
 
   const seen = viewFor(game, guest.id, everyoneOnline(game));
   assert.deepEqual(seen.players.filter((p) => p.role).map((p) => p.id), [guest.id]);
   assert.ok(seen.players.every((p) => p.pick === null));
   assert.ok(!JSON.stringify(seen).includes("token-"));
 
-  const partner = viewFor(game, withRole(game, "humbug")[1].id, everyoneOnline(game));
-  assert.equal(partner.players.filter((p) => p.role === "humbug").length, 3);
-  assert.equal(partner.players.find((p) => p.id === humbug.id).pick, victim.id);
+  const partner = viewFor(game, withRole(game, "killer")[1].id, everyoneOnline(game));
+  assert.equal(partner.players.filter((p) => p.role === "killer").length, 3);
+  assert.equal(partner.players.find((p) => p.id === killer.id).pick, victim.id);
 });
 
 test("a tied vote sends no one", () => {
@@ -108,8 +108,8 @@ test("a tied vote sends no one", () => {
   assert.equal(living(game).length, 12);
 });
 
-test("guests win when the last Humbug goes, Humbugs win at half", () => {
-  for (const [role, winner] of [["humbug", "guests"], ["guest", "humbugs"]]) {
+test("guests win when the last Killer goes, Killers win at half", () => {
+  for (const [role, winner] of [["killer", "guests"], ["guest", "killers"]]) {
     const game = deal(12);
     for (const p of withRole(game, role)) {
       if (game.phase !== "over") host(game, { type: "remove", target: p.id });
@@ -128,6 +128,42 @@ test("a round finishes when the only person left to choose goes home", () => {
   assert.equal(game.phase, "night");
   host(game, { type: "remove", target: guest.id });
   assert.equal(game.phase, "day");
+});
+
+test("the Martyr is buried, and the game goes on", () => {
+  const game = deal(12);
+  everyonePicks(game);
+  host(game, { type: "next", phase: "day" });
+  const [martyr] = withRole(game, "martyr");
+  everyonePicks(game, (p) => (p === martyr ? "none" : martyr.id));
+  assert.equal(martyr.out, "buried");
+  assert.equal(game.news.sent.role, "martyr");
+  assert.equal(game.phase, "verdict");
+});
+
+test("the dead haunt someone still alive, and the living can't haunt", () => {
+  const game = deal(12);
+  reachSecondNight(game);
+  const [ghost, victim, haunted] = withRole(game, "guest");
+  ghost.out = "killed";
+  act(game, haunted.id, { type: "haunt", target: ghost.id }, context);
+  assert.deepEqual(game.haunts, {});
+  act(game, ghost.id, { type: "haunt", target: haunted.id }, context);
+  everyonePicks(game, (p) => ({ killer: victim.id, doctor: haunted.id })[p.role]);
+  assert.equal(game.news.haunted.name, haunted.name);
+  assert.ok(game.news.haunted.curse);
+  assert.deepEqual(game.haunts, {});
+});
+
+test("nobody is haunted once the haunted person is killed", () => {
+  const game = deal(12);
+  reachSecondNight(game);
+  const [ghost, victim, other] = withRole(game, "guest");
+  ghost.out = "killed";
+  act(game, ghost.id, { type: "haunt", target: victim.id }, context);
+  everyonePicks(game, (p) => ({ killer: victim.id, doctor: other.id })[p.role]);
+  assert.equal(game.news.fell.id, victim.id);
+  assert.equal(game.news.haunted, null);
 });
 
 test("late taps from an earlier phase are ignored", () => {
@@ -157,7 +193,7 @@ test("only the host runs the game, until their phone is gone", () => {
 
 test("playing again keeps the people and clears the secrets", () => {
   const game = deal(6);
-  for (const p of withRole(game, "humbug")) host(game, { type: "remove", target: p.id });
+  for (const p of withRole(game, "killer")) host(game, { type: "remove", target: p.id });
   host(game, { type: "again" });
   assert.equal(game.phase, "lobby");
   assert.equal(game.players.length, 5);

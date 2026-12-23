@@ -69,7 +69,7 @@ export class Table extends DurableObject {
       // Phones are remembered by token, so a reload or a lost signal returns to the same seat.
       socket.serializeAttachment({ token });
       if (message.type === "join" && !this.playerFor(socket)) {
-        join(this.game, token, message.name);
+        join(this.game, token, message.name, message.lastWords);
         this.save();
       }
       return;

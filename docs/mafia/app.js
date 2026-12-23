@@ -3,33 +3,39 @@ const NO_ONE = "none";
 const PING_MS = 10_000;
 
 const ROLES = {
-  humbug: {
-    name: "Humbug",
-    plural: "Humbugs",
-    tile: "on-red white-green",
-    does: "Each night, the Humbugs together choose a guest to put in a food coma. By day, act innocent.",
+  killer: {
+    name: "Killer",
+    plural: "Killers",
+    was: "a Killer",
+    does: "Every night, the Killers pick someone to murder. By day, look shocked.",
   },
-  snoop: {
-    name: "Snoop",
-    plural: "Snoops",
-    tile: "on-green pink-red",
-    does: "Each night, pick one person and find out if they are a Humbug.",
+  detective: {
+    name: "Detective",
+    plural: "Detectives",
+    was: "the Detective",
+    does: "Every night, investigate one person and find out if they are a Killer. Being right makes you a target.",
   },
-  coffee: {
-    name: "Coffee maker",
-    plural: "Coffee makers",
-    tile: "on-pink red-green",
-    does: "Each night, pick one person to keep awake. If the Humbugs chose them too, they are safe.",
+  doctor: {
+    name: "Doctor",
+    plural: "Doctors",
+    was: "the Doctor",
+    does: "You lost your licence but kept the bag. Every night, pick one person. If the Killers come for them, you stitch them up.",
+  },
+  martyr: {
+    name: "Martyr",
+    plural: "Martyrs",
+    was: "the Martyr",
+    does: "You’ll do anything for the spotlight. Get the table to bury you and you win. Being murdered doesn’t count.",
   },
   guest: {
     name: "Guest",
     plural: "Guests",
-    tile: "on-pink green-red",
-    does: "You have no special power. Listen, argue, and vote out the Humbugs.",
+    was: "a Guest",
+    does: "You came for the food. Stay alive, accuse people loudly, and bury the Killers.",
   },
 };
 
-const OUT = { coma: "food coma", washing: "washing up", left: "went home" };
+const OUT = { killed: "murdered", buried: "buried", left: "fled" };
 
 const screen = document.querySelector("#screen");
 const notice = document.querySelector("#notice");
@@ -41,7 +47,7 @@ let socket = null;
 let retry = 0;
 let view = null; // what the server says this player may see
 let door = null; // set when connected but without a seat
-let joinName = null; // sent once the connection opens
+let joinAs = null; // { name, lastWords }, sent once the connection opens
 let hasPeeked = false;
 let talkEndsAt = null;
 let qr = "";
@@ -59,8 +65,8 @@ const store = {
   },
 };
 
-const token = store.get("humbug-token") ?? crypto.randomUUID();
-store.set("humbug-token", token);
+const token = store.get("mafia-token") ?? crypto.randomUUID();
+store.set("mafia-token", token);
 
 function readCode() {
   const value = new URLSearchParams(location.search).get("g")?.toUpperCase() ?? "";
@@ -79,8 +85,8 @@ function connect() {
   current.onopen = () => {
     retry = 0;
     offline = false;
-    current.send(JSON.stringify(joinName ? { type: "join", token, name: joinName } : { type: "hello", token }));
-    joinName = null;
+    current.send(JSON.stringify(joinAs ? { type: "join", token, ...joinAs } : { type: "hello", token }));
+    joinAs = null;
     current.send("ping");
     render();
   };
@@ -166,7 +172,7 @@ const esc = (text) =>
   String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 const listNames = (names) => new Intl.ListFormat("en-GB").format(names);
-const tile = (role) => `<svg class="${ROLES[role].tile}" aria-hidden="true"><use href="#${role}"/></svg>`;
+const tile = (role) => `<svg class="tile" aria-hidden="true"><use href="#${role}"/></svg>`;
 const byId = (id) => view.players.find((p) => p.id === id);
 const plural = (count, one, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
 
@@ -176,12 +182,12 @@ function button(action, label, { plain = false, disabled = false, value = "" } =
 
 function render() {
   const phase = view?.phase;
-  const html = view ? SCREENS[phase]() : door ? doorScreen() : code ? "<h1>Humbug</h1><p>Finding your table…</p>" : homeScreen();
+  const html = view ? SCREENS[phase]() : door ? doorScreen() : code ? "<h1>Dead by Dessert</h1><p>Finding your table…</p>" : homeScreen();
 
   document.body.dataset.room = phase ?? "home";
   document.body.toggleAttribute("data-playing", Boolean(view) && !["lobby", "over"].includes(phase));
   const colour = getComputedStyle(document.body).getPropertyValue("--room").trim();
-  document.querySelector('meta[name="theme-color"]').content = phase && phase !== "lobby" ? colour : "#d4213d";
+  document.querySelector('meta[name="theme-color"]').content = colour;
 
   notice.textContent = problem || (offline ? "Reconnecting…" : "");
   notice.hidden = !notice.textContent;
@@ -220,15 +226,20 @@ function draw(html) {
 
 const nameField = (label) => `
   <label for="name">${label}</label>
-  <input id="name" name="name" maxlength="16" autocomplete="given-name" autocapitalize="words" enterkeyhint="go" required value="${esc(store.get("humbug-name") ?? "")}">`;
+  <input id="name" name="name" maxlength="16" autocomplete="given-name" autocapitalize="words" enterkeyhint="go" required value="${esc(store.get("mafia-name") ?? "")}">`;
+
+const wordsField = () => `
+  <label for="words">Your last words, for when you die</label>
+  <input id="words" name="words" maxlength="60" autocomplete="off" enterkeyhint="go" value="${esc(store.get("mafia-words") ?? "")}">`;
 
 const RULES = `
   <details id="rules">
     <summary>How to play</summary>
-    <p>A few people at the table are secretly Humbugs, out to spoil dinner. Everyone else has to find them.</p>
-    <p><strong>At night</strong>, everyone looks at their own phone and picks a name, so nobody can tell who is up to something. The Humbugs put one guest in a food coma. The first night is quiet.</p>
-    <p><strong>By day</strong>, everyone talks. Then you all vote, and one person is sent to do the washing up.</p>
-    <p>Whoever is out shows their card and stops playing. The guests win when every Humbug is out. The Humbugs win when they are half of those left.</p>
+    <p>A few people at this table are Killers, and only they know who. Everyone else has to work it out before they run out of friends.</p>
+    <p><strong>At night</strong>, everyone picks a name on their own phone, so nobody can tell who is up to something. The Killers murder one person. The first night is safe.</p>
+    <p><strong>By day</strong>, you argue. Then you vote, and bury someone alive.</p>
+    <p><strong>If you die</strong>, you see everyone’s cards and get to haunt the living. The dead vote for one person each night, and that person spends the next day under a curse.</p>
+    <p>The guests win when every Killer is buried. The Killers win when they are half of those left.</p>
     <ul class="roles">
       ${Object.entries(ROLES).map(([id, role]) => `<li>${tile(id)}<div><strong>${role.name}</strong>${role.does}</div></li>`).join("")}
     </ul>
@@ -236,10 +247,11 @@ const RULES = `
 
 function homeScreen() {
   return `
-    <h1>Humbug</h1>
-    <p>A game of secret roles for the Christmas table. Everyone plays on their own phone.</p>
+    <h1>Dead by Dessert</h1>
+    <p class="lead">Someone at this table is a murderer. Find out who before they get to you.</p>
     <form data-form="create">
       ${nameField("Your name")}
+      ${wordsField()}
       <button class="button">Start a game</button>
     </form>
     <form data-form="code">
@@ -261,9 +273,9 @@ function doorScreen() {
       <form data-form="join">${nameField("Your name in this game")}<button class="button">Ask to come back</button></form>`;
   }
   return `
-    <h1>You’re invited to play Humbug</h1>
-    <p>Table ${code}</p>
-    <form data-form="join">${nameField("Your name")}<button class="button">Join</button></form>
+    <h1>You’re invited to a murder</h1>
+    <p class="lead">Possibly yours. Table ${code}.</p>
+    <form data-form="join">${nameField("Your name")}${wordsField()}<button class="button">Join</button></form>
     ${RULES}`;
 }
 
@@ -282,17 +294,25 @@ function whoIsOut() {
   const rows = view.players
     .filter((p) => p.out)
     .map((p) => `<tr><th scope="row">${esc(p.name)}</th><td>${ROLES[p.role].name}, ${OUT[p.out]}</td></tr>`);
-  return rows.length ? `<h2>Out</h2><table class="tally">${rows.join("")}</table>` : "";
+  return rows.length ? `<h2>No longer with us</h2><table class="tally">${rows.join("")}</table>` : "";
 }
 
-/** Shown to everyone who is out. Only they get the roles from the server. */
-function sofa() {
-  const rows = view.players
-    .filter((p) => !p.out)
+/** What the dead see: who is who, live, and someone to haunt. Only they get the roles from the server. */
+function afterlife() {
+  const alive = view.players.filter((p) => !p.out);
+  const { haunt } = view.me;
+  const haunting = view.me.canHaunt
+    ? `<h2>Haunt someone</h2>
+      <p>The dead’s favourite wakes up cursed. You can change your mind until morning.</p>
+      <ul class="names">${alive.map((p) => `<li><button type="button" data-action="haunt" data-value="${p.id}" aria-pressed="${haunt === p.id}">${esc(p.name)}</button></li>`).join("")}</ul>`
+    : "";
+  const rows = alive
     .map((p) => `<tr><th scope="row">${esc(p.name)}</th><td>${ROLES[p.role].name}${p.pick && p.pick !== NO_ONE ? `, picking ${esc(byId(p.pick).name)}` : ""}</td></tr>`)
     .join("");
-  return `<h2>Who is who</h2><p>Only people who are out can see this. Don’t give it away.</p><table class="tally">${rows}</table>`;
+  return `${haunting}<h2>Who is who</h2><p>Only the dead can see this. Take it to the grave.</p><table class="tally">${rows}</table>`;
 }
+
+const lastWords = (person) => (person.lastWords ? `<blockquote><small>Last words</small>${esc(person.lastWords)}</blockquote>` : "");
 
 function hostTools() {
   if (!view.isHost) {
@@ -343,25 +363,24 @@ function chooser(lockLabel) {
 
 function nightTask() {
   const { role } = view.me;
-  if (role === "snoop") return "Pick someone to snoop on. The answer will be on your card in the morning.";
-  if (view.quiet) return "Nobody falls tonight. Pick who you trust least. The top name is announced in the morning.";
-  if (role === "humbug") {
-    const partners = view.players.some((p) => p.role === "humbug" && !p.out && p.id !== view.me.id);
-    return `Pick who gets a fourth helping.${partners ? " The other Humbugs’ picks show under the names. The most picked falls." : ""}`;
+  if (role === "detective") return "Pick someone to investigate. The answer will be on your card in the morning.";
+  if (view.quiet) return "Nobody dies tonight. Pick who you trust least. The top name is announced in the morning.";
+  if (role === "killer") {
+    const partners = view.players.some((p) => p.role === "killer" && !p.out && p.id !== view.me.id);
+    return `Pick who dies.${partners ? " The other Killers’ picks show under the names. The most picked is murdered." : ""}`;
   }
-  if (role === "coffee") return "Pick who to keep awake. You can’t pick the same person two nights running.";
+  if (role === "doctor") return "Pick who to stitch up. You can’t pick the same person two nights running.";
   return "Pick who you trust least. The top name is announced in the morning.";
 }
 
-const outHeading = () =>
-  ({ coma: "You’re in a food coma", washing: "You’re on washing up", left: "You’ve left the game" })[view.me.out];
+const outHeading = () => ({ killed: "You’re dead", buried: "You’re six feet under", left: "You’ve left the game" })[view.me.out];
 
 const SCREENS = {
   lobby() {
     const count = view.players.length;
     const missing = view.minPlayers - count;
     return `
-      <h1>${view.isHost ? "Gather the table" : "You’re in"}</h1>
+      <h1>${view.isHost ? "Gather your victims" : "You’re in"}</h1>
       <p>${view.isHost ? "Ask everyone to point their camera at this square, or send them the link." : "Pass it on. Anyone can scan this to join."}</p>
       <div class="invite">
         <div class="qr" role="img" aria-label="QR code to join">${qrFor(link())}</div>
@@ -387,49 +406,57 @@ const SCREENS = {
   },
 
   night() {
-    if (view.me.out) return `<h1>${outHeading()}</h1><p>It is night ${view.round}.</p>${sofa()}${hostTools()}`;
+    if (view.me.out) return `<h1>${outHeading()}</h1><p>It is night ${view.round}.</p>${afterlife()}${hostTools()}`;
     return `<h1>Night ${view.round}</h1><p>${nightTask()}</p>${chooser("Lock it in")}${hostTools()}`;
   },
 
   day() {
-    const { fell, saved, whispers, quiet } = view.news;
+    const { fell, saved, whispers, haunted, quiet } = view.news;
+    const you = fell?.id === view.me.id;
     const headline = fell
-      ? fell.id === view.me.id ? "You’re in a food coma" : `${esc(fell.name)} is in a food coma`
-      : quiet ? "A quiet first night" : "Everyone made it to morning";
+      ? you ? "You’re dead" : `${esc(fell.name)} is dead`
+      : quiet ? "Everyone is still breathing" : "Nobody died";
     const detail = fell
-      ? `${fell.id === view.me.id ? "You were" : "They were"} a ${ROLES[fell.role].name}.`
-      : saved ? "Someone was offered a fourth helping, but strong coffee kept them awake." : "Nobody was put to sleep.";
+      ? `${esc(fell.how)} ${you ? "You were" : "They were"} ${ROLES[fell.role].was}.`
+      : quiet ? "The Killers spent the night getting to know each other. Tonight they start work."
+      : saved ? "The Killers got to someone, but so did the Doctor. There was a lot of thread involved."
+      : "The Killers couldn’t get it together.";
     const suspects = whispers.length ? `<p>Most suspected overnight: ${listNames(whispers.map(esc))}.</p>` : "";
+    const curse = haunted
+      ? `<div class="curse"><svg class="tile" aria-hidden="true"><use href="#skull"/></svg><p><strong>${esc(haunted.name)} is haunted</strong>Until the vote, they ${esc(haunted.curse)}.</p></div>`
+      : "";
     return `
       <h1>${headline}</h1>
-      <p class="lead">${detail}</p>${suspects}
+      <p class="lead">${detail}</p>${fell ? lastWords(fell) : ""}${suspects}${curse}
       <p class="timer" id="timer" role="timer"></p>
-      <p>${view.me.out ? "Listen, but stay out of it." : "Talk it over. Who is a Humbug?"}</p>
+      <p>${view.me.out ? "Listen, but the dead don’t talk." : "Talk it over. Somebody here is lying."}</p>
       ${hostStep("Open the vote", "open the vote")}
-      ${view.me.out ? sofa() : `<h2>Still in</h2>${people()}`}
+      ${view.me.out ? afterlife() : `<h2>Still breathing</h2>${people()}`}
       ${whoIsOut()}
       ${hostTools()}`;
   },
 
   vote() {
-    if (view.me.out) return `<h1>The table is voting</h1><p class="status">${waitingLine()}</p>${sofa()}${hostTools()}`;
-    return `<h1>Who does the washing up?</h1><p>Votes stay hidden until everyone is done. A tie sends no one.</p>${chooser("Lock in my vote")}${hostTools()}`;
+    if (view.me.out) return `<h1>The table is voting</h1><p class="status">${waitingLine()}</p>${afterlife()}${hostTools()}`;
+    return `<h1>Who do we bury?</h1><p>Votes stay hidden until everyone is done. If it’s a tie, nobody goes in the ground.</p>${chooser("Lock in my vote")}${hostTools()}`;
   },
 
   verdict() {
     const { sent, tie } = view.news;
-    const headline = sent
-      ? sent.id === view.me.id ? "You’re on washing up" : `${esc(sent.name)} is on washing up`
-      : "Nobody is sent away";
-    const detail = sent
-      ? `${sent.id === view.me.id ? "You were" : "They were"} a ${ROLES[sent.role].name}.`
-      : tie ? "The vote was tied." : "The table chose no one.";
+    const you = sent?.id === view.me.id;
+    const headline = sent ? you ? "You’ve been buried alive" : `${esc(sent.name)} is buried alive` : "Nobody gets buried";
+    const was = sent && `${you ? "You were" : "They were"} ${ROLES[sent.role].was}`;
+    const detail = !sent
+      ? tie ? "The vote was tied. The hole was dug for nothing." : "The table chose mercy. We’ll see how that goes."
+      : sent.role === "killer" ? `${was}. Good digging.`
+      : sent.role === "martyr" ? `${was}, so this is exactly what ${you ? "you" : "they"} wanted. ${you ? "You win" : "They win"}. Everyone else plays on.`
+      : `${was}. Oops.`;
     return `
       <h1>${headline}</h1>
-      <p class="lead">${detail}</p>
+      <p class="lead">${detail}</p>${sent ? lastWords(sent) : ""}
       ${hostStep("Start the next night", "start the next night")}
       ${tally()}
-      ${view.me.out ? sofa() : ""}
+      ${view.me.out ? afterlife() : ""}
       ${hostTools()}`;
   },
 
@@ -437,19 +464,20 @@ const SCREENS = {
     const story = view.history
       .map((h) => {
         const who = h.name && `${esc(h.name)} (${ROLES[h.role].name})`;
-        if (h.kind === "left") return `${who} went home.`;
-        if (h.kind === "vote") return `Day ${h.round}: ${who ? `${who} was sent to wash up.` : "nobody was sent away."}`;
-        return `Night ${h.round}: ${who ? `${who} fell into a food coma.` : h.saved ? "coffee saved the Humbugs’ pick." : "nobody fell."}`;
+        if (h.kind === "left") return `${who} fled.`;
+        if (h.kind === "vote") return `Day ${h.round}: ${who ? `${who} was buried alive.` : "nobody was buried."}`;
+        return `Night ${h.round}: ${who ? `${who} died. ${esc(h.how)}` : h.saved ? "the Doctor saved someone." : "nobody died."}`;
       })
       .map((line) => `<li>${line}</li>`)
       .join("");
     const guests = view.winner === "guests";
+    const martyr = view.history.find((h) => h.kind === "vote" && h.role === "martyr");
     return `
-      <h1>${guests ? "The guests win" : "The Humbugs win"}</h1>
-      <p class="lead">${guests ? "Every Humbug has been found. Dinner is saved." : "There aren’t enough guests left to stop them."}</p>
+      <h1>${guests ? "The guests survive" : "The Killers win"}</h1>
+      <p class="lead">${guests ? "Every Killer has been dealt with. Some of you even made it to dessert." : "There aren’t enough of you left to stop them. Dessert is theirs."}${martyr ? ` ${esc(martyr.name)} the Martyr got buried, so they win too.` : ""}</p>
       ${view.isHost ? button("again", "Play again") : `<p class="status">${esc(view.host)} can start another game.</p>`}
       <h2>Who was who</h2>
-      <table class="tally">${["humbug", "snoop", "coffee", "guest"]
+      <table class="tally">${["killer", "detective", "doctor", "martyr", "guest"]
         .map((role) => [role, view.players.filter((p) => p.role === role)])
         .filter(([, players]) => players.length)
         .map(([role, players]) => `<tr><th scope="row">${players.length > 1 ? ROLES[role].plural : ROLES[role].name}</th><td>${listNames(players.map((p) => esc(p.name)))}</td></tr>`)
@@ -476,7 +504,7 @@ function tally() {
 function qrFor(text) {
   if (!qr) {
     import("./qr.js").then(({ renderSVG }) => {
-      qr = renderSVG(text, { border: 1, blackColor: "#4a0716" });
+      qr = renderSVG(text, { border: 1, blackColor: "#1a0b2e" });
       render();
     });
   }
@@ -495,11 +523,11 @@ setInterval(tick, 500);
 
 function drawCard() {
   const { role, notes } = view.me;
-  const partners = view.players.filter((p) => p.role === "humbug" && p.id !== view.me.id);
-  const extra = role === "humbug"
-    ? partners.length ? `<p>With you: ${listNames(partners.map((p) => esc(p.name)))}.</p>` : "<p>You are the only Humbug.</p>"
+  const partners = view.players.filter((p) => p.role === "killer" && p.id !== view.me.id);
+  const extra = role === "killer"
+    ? partners.length ? `<p>With you: ${listNames(partners.map((p) => esc(p.name)))}.</p>` : "<p>You work alone.</p>"
     : notes.length
-      ? `<ul>${notes.map((n) => `<li>${esc(n.name)} ${n.humbug ? "is a Humbug" : "is not a Humbug"}</li>`).join("")}</ul>`
+      ? `<ul>${notes.map((n) => `<li>${esc(n.name)} ${n.killer ? "is a Killer" : "is not a Killer"}</li>`).join("")}</ul>`
       : "";
   const html = `${tile(role)}<h2>${ROLES[role].name}</h2><p>${ROLES[role].does}</p>${extra}`;
   if (card.dataset.html === html) return;
@@ -544,6 +572,7 @@ addEventListener("blur", closeCard);
 const ACTIONS = {
   pick: (target) => send({ type: "pick", target, locked: false, phase: view.phase, round: view.round }),
   lock: () => send({ type: "pick", target: view.me.pick.target, locked: true, phase: view.phase, round: view.round }),
+  haunt: (target) => send({ type: "haunt", target }),
   ready: () => send({ type: "ready" }),
   start: () => send({ type: "start" }),
   next: () => send({ type: "next", phase: view.phase }),
@@ -559,7 +588,7 @@ const ACTIONS = {
   },
   async share() {
     try {
-      if (navigator.share) return await navigator.share({ title: "Humbug", url: link() });
+      if (navigator.share) return await navigator.share({ title: "Dead by Dessert", url: link() });
       await navigator.clipboard.writeText(link());
       complain("Link copied.");
     } catch (error) {
@@ -580,7 +609,7 @@ const FORMS = {
     try {
       const response = await fetch(API, { method: "POST" });
       if (!response.ok) throw new Error(`Status ${response.status}`);
-      sit((await response.json()).code, form.elements.name.value);
+      sit((await response.json()).code, seat(form));
     } catch {
       submit.disabled = false;
       complain("Couldn’t start a game. Check your signal and try again.");
@@ -592,16 +621,22 @@ const FORMS = {
     sit(value, null);
   },
   join(form) {
-    store.set("humbug-name", form.elements.name.value.trim());
-    send({ type: "join", token, name: form.elements.name.value });
+    send({ type: "join", token, ...seat(form) });
   },
 };
 
-function sit(newCode, name) {
+/** What someone typed to join, remembered for next time. The form for getting a seat back has no last words. */
+function seat(form) {
+  const { name, words } = form.elements;
+  store.set("mafia-name", name.value.trim());
+  if (words) store.set("mafia-words", words.value.trim());
+  return { name: name.value, lastWords: words?.value };
+}
+
+function sit(newCode, person) {
   code = newCode;
   qr = "";
-  joinName = name;
-  if (name) store.set("humbug-name", name.trim());
+  joinAs = person;
   history.replaceState(null, "", `?g=${code}`);
   connect();
   render();
