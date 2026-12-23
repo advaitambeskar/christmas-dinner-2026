@@ -7,6 +7,7 @@ const LABEL = { got: 'Got it +1', skip: 'Skipped 0', buzz: 'Forbidden −1' };
 const AFTER = { got: 'skip', skip: 'buzz', buzz: 'got' };
 
 const app = document.getElementById('app');
+const ribbon = document.querySelector('.ribbon');
 const $ = s => app.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const nice = s => esc(s.replace(/'/g, '’'));
@@ -28,6 +29,7 @@ let code = new URLSearchParams(location.search).get('g')?.toUpperCase().match(/^
 let table = null, socket = null, offline = false, retry = 0;
 const token = read('std-token', null) ?? crypto.randomUUID();
 write('std-token', token);
+ribbon.hidden = !!code;
 
 let v; // what this phone shows
 let draft = local.set; // the settings on the start screen
@@ -369,6 +371,8 @@ function show() {
   const key = [name, code, v?.turn, name === 'play' && v.n, v?.paused].join();
   const fresh = key !== shownKey;
   const held = !fresh && document.activeElement?.id;
+  // No way to wander off by accident once a game is on.
+  ribbon.hidden = !/setup|end/.test(name);
   app.innerHTML = SCREENS[name]();
   app.className = name + (/wait|ready|review|end/.test(name) ? ' on' : '');
   let ground = -1;

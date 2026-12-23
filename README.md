@@ -9,6 +9,10 @@ A one-page menu for Christmas dinner, and a murder game to play at the table. Th
 - Take it offline: delete the project in its Cloudflare settings.
 - Change the address: update `og:image` in `docs/index.html`, or links sent in chats lose their picture.
 
+## The ribbon
+
+The navigation on all three pages. Its look is in `docs/ribbon.css`, and its links are at the top of each page's `index.html`, so change a link in all three. The games hide it while someone is playing.
+
 ## Dead by Dessert, the game
 
 A Mafia-style game for 5 to 16 people, each on their own phone, at `/mafia/`. One person starts a game and the others scan its square code.

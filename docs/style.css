@@ -77,7 +77,7 @@ section p { margin-top: 0.25em; }
     display: grid;
     place-items: center;
     min-height: 100vh;
-    padding: 3vh 32px;
+    padding-inline: 32px;
   }
 
   .strip { display: none; }
@@ -87,9 +87,10 @@ section p { margin-top: 0.25em; }
     position: relative;
     width: 100%;
     max-width: 36em;
+    margin-block: 2vh;
     padding: 3.2em 3em 3.4em;
     background: var(--white);
-    font-size: clamp(16px, 1.8vh, 30px);
+    font-size: clamp(16px, (100vh - var(--ribbon)) * 0.018, 30px);
     line-height: 1.4;
     box-shadow: 0 0.5em 2em rgb(74 7 22 / 0.4);
   }
@@ -109,8 +110,7 @@ section p { margin-top: 0.25em; }
 
 /* Laptop windows are short, so the card tightens to stay on one screen. */
 @media screen and (min-width: 640px) and (max-height: 880px) {
-  body { padding-block: 16px; }
-  main { padding-block: 2.3em 2.2em; }
+  main { margin-block: 16px; padding-block: 2.3em 2.2em; }
   h1 { font-size: 2.3em; }
   h1 + p { margin-top: 0.4em; }
   section { margin-top: 1.6em; }

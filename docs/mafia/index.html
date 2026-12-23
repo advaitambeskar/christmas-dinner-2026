@@ -13,9 +13,25 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../ribbon.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
+  <!-- The same ribbon is on all three pages. The bow goes in the link to the page it is on. -->
+  <nav class="ribbon" aria-label="Pages">
+    <a href="./" aria-current="page">
+      <svg class="bow" viewBox="0 0 96 56" aria-hidden="true">
+        <path class="tail" d="M45 24 24 50 34 49 38 56 52 28ZM51 24 72 50 62 49 58 56 44 28Z"/>
+        <path class="loop" d="M48 24C38 6 14-3 6 6-1 14 3 36 13 39 25 42 40 34 48 24ZM48 24C58 6 82-3 90 6 97 14 93 36 83 39 71 42 56 34 48 24Z"/>
+        <path class="fold" d="M42 23C33 14 19 9 14 14 10 19 12 29 17 31 24 33 35 28 42 23ZM54 23C63 14 77 9 82 14 86 19 84 29 79 31 72 33 61 28 54 23Z"/>
+        <rect class="knot" x="40" y="15" width="16" height="19" rx="6"/>
+      </svg>
+      <span>Dead by Dessert</span>
+    </a>
+    <a href="../"><span>Menu</span></a>
+    <a href="../save-the-dinner/"><span>Save the Dinner</span></a>
+  </nav>
+
   <!-- Picture tiles: a ground, a main colour (--c) and a second colour (--s). -->
   <svg class="tiles" width="0" height="0" aria-hidden="true">
     <symbol id="killer" viewBox="0 0 100 100">

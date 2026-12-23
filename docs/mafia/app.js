@@ -41,6 +41,7 @@ const screen = document.querySelector("#screen");
 const notice = document.querySelector("#notice");
 const card = document.querySelector("#card");
 const peek = document.querySelector("#peek");
+const ribbon = document.querySelector(".ribbon");
 
 let code = readCode();
 let socket = null;
@@ -191,6 +192,9 @@ function render() {
 
   notice.textContent = problem || (offline ? "Reconnecting…" : "");
   notice.hidden = !notice.textContent;
+
+  // No way to wander off by accident once someone has a table.
+  ribbon.hidden = Boolean(code) && phase !== "over";
 
   peek.hidden = !view?.me.role || phase === "over";
   if (peek.hidden) closeCard();
