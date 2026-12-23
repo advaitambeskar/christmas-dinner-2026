@@ -24,6 +24,10 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
+/* With the ribbon showing, the page grows with its content so the end stays clear of it. */
+body:has(> .ribbon:not([hidden])) { display: flex; flex-direction: column; height: auto; min-height: 100%; }
+body:has(> .ribbon:not([hidden])) > main { flex: 1; min-height: 0; }
+
 /* Each team has a ground colour, and text that reads on it. */
 .t0 { --ground: var(--red); --on: var(--white); }
 .t1 { --ground: var(--green); --on: var(--white); }
@@ -133,7 +137,7 @@ legend { padding: 0; color: var(--red); font-size: 19px; }
 .teams [aria-pressed="true"] span:first-child::after { content: " (you)"; }
 .lobby .big, .settings .big { margin-top: 26px; }
 .links { display: grid; justify-items: center; margin-top: 8px; }
-#offline { position: fixed; inset: auto 0 0; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); background: var(--ink); color: var(--white); text-align: center; }
+#offline { position: fixed; inset: auto 0 0; z-index: 2; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); background: var(--ink); color: var(--white); text-align: center; }
 #offline[hidden] { display: none; }
 
 /* Between turns, and the end. Text sits straight on the team's colour. */
@@ -143,6 +147,7 @@ legend { padding: 0; color: var(--red); font-size: 19px; }
 .on .say { margin-top: 18px; font-size: 19px; }
 .on .foot { margin-top: auto; padding-top: 28px; text-align: center; }
 .on .big { background: var(--white); color: var(--ink); }
+@media (max-width: 639px) { .end { padding-bottom: 46px; } } /* clear of the ribbon's bow */
 .scores { display: grid; margin-top: 28px; padding: 0; list-style: none; }
 .scores li { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid; font-size: 21px; }
 .scores li:last-child { border-bottom: 1px solid; }
