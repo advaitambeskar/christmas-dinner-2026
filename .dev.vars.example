@@ -1,0 +1,7 @@
+# Local settings. `npm run dev` copies this file to .dev.vars, which git ignores.
+# Put the real address and invite code in .dev.vars, never in this file: the repository is public.
+INVITE_CODE="local-test"
+EVENT_TITLE="Christmas dinner"
+EVENT_DATE=""
+EVENT_TIME=""
+EVENT_PLACE=""

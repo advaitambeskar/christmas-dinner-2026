@@ -1,0 +1,12 @@
+{
+  "name": "christmas-dinner-2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node -e \"fs.existsSync('.dev.vars') || fs.copyFileSync('.dev.vars.example', '.dev.vars')\" && wrangler d1 migrations apply DB --local",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
