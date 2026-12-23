@@ -82,12 +82,6 @@ Mankini: Borat, green, swimwear
 Austin Powers: groovy, baby, spy
 Dr Evil: Austin Powers, pinky, million
 Shaun of the Dead: zombies, Simon Pegg, Winchester
-Hot Fuzz: police, village, swan
-The Inbetweeners: briefcase, Will, Jay
-The Full Monty: strip, Sheffield, steel
-Bend It Like Beckham: football, Keira Knightley, free kick
-Slumdog Millionaire: India, quiz, Dev Patel
-Saltburn: bath, Barry Keoghan, mansion
 Parasite: Korean, Oscar, basement
 Get Out: teacup, Jordan Peele, sunken
 A Quiet Place: silent, monsters, sound
@@ -156,7 +150,6 @@ Parks and Recreation: Leslie, Ron Swanson, Pawnee
 Michael Scott: Dunder Mifflin, boss, that's what she said
 Dwight Schrute: beets, Dunder Mifflin, farm
 New Girl: Jess, Schmidt, loft
-Schitt's Creek: David, Moira, motel
 Ted Lasso: football, moustache, believe
 Sex and the City: Carrie, New York, shoes
 Carrie Bradshaw: Manolo, writer, Mr Big
@@ -174,15 +167,7 @@ Prison Break: tattoo, escape, Michael
 Grey's Anatomy: hospital, Meredith, McDreamy
 House: doctor, Hugh Laurie, cane
 Sherlock: Cumberbatch, Watson, detective
-Line of Duty: H, bent coppers, police
-Killing Eve: Villanelle, Sandra Oh, assassin
 Fleabag: Phoebe Waller-Bridge, hot priest, camera
-Derry Girls: Ireland, nineties, wee
-Gavin and Stacey: Essex, Barry Island, Smithy
-What's occurring: Nessa, Wales, happening
-Peep Show: Mark, Jez, Mitchell
-The IT Crowd: turn it off, Moss, computers
-Little Britain: Vicky Pollard, Walliams, only
 Black Mirror: technology, dark, Netflix
 Narcos: Escobar, Colombia, drugs
 Better Call Saul: lawyer, Goodman, prequel
@@ -197,8 +182,6 @@ Wednesday Addams: plaits, black, family
 The Addams Family: click, Morticia, Lurch
 Sex Education: Otis, Gillian Anderson, school
 Heartstopper: Nick, Charlie, school
-Baby Reindeer: Martha, stalker, Netflix
-Adolescence: teenager, one take, Stephen Graham
 House of the Dragon: Targaryen, prequel, Thrones
 Jon Snow: knows nothing, Thrones, Kit Harington
 Daenerys: dragons, mother, Khaleesi
@@ -211,22 +194,9 @@ Selling Sunset: houses, estate agents, Los Angeles
 Too Hot to Handle: Lana, kiss, money
 Married at First Sight: strangers, wedding, Australia
 The Bachelor: rose, dates, one man
-Made in Chelsea: posh, London, Spencer
-The Only Way Is Essex: reem, Gemma Collins, tan
-Gemma Collins: GC, Essex, diva
-Geordie Shore: Newcastle, Charlotte, drunk
 Big Brother: house, diary room, housemate
-I'm a Celebrity: jungle, trial, Ant and Dec
-Ant and Dec: duo, Geordie, presenters
 The Voice: chairs, turn, will.i.am
-The Masked Singer: costume, guess, Davina
-Gladiators: Wolf, pugil sticks, travelator
-Taskmaster: Greg Davies, Little Alex Horne, points
-Would I Lie to You: Lee Mack, David Mitchell, truth
-Race Across the World: no phones, travel, no flights
-Naked Attraction: dating, bodies, choose
-Four in a Bed: hotel, B&B, guests
-First Dates: Fred, restaurant, couples
+The Masked Singer: costume, guess, voice
 Geoguessr: map, Street View, where
 Family Guy: Peter, Stewie, Brian
 South Park: Kenny, Cartman, Colorado
@@ -244,10 +214,7 @@ My Neighbour Totoro: Ghibli, umbrella, cat bus
 Sailor Moon: school uniform, tiara, anime
 The Powerpuff Girls: Blossom, Bubbles, Buttercup
 Dora the Explorer: map, backpack, Swiper
-Barney the Dinosaur: purple, I love you, singing
 Paw Patrol: dogs, Chase, Ryder
-In the Night Garden: Iggle Piggle, Upsy Daisy, bedtime
-Blue Peter: badge, sticky-back plastic, presenters
 Power Rangers: colours, morph, Megazord
 Teenage Mutant Ninja Turtles: pizza, sewer, Leonardo
 Baywatch: beach, red swimsuit, Hasselhoff
@@ -285,34 +252,19 @@ Dua Lipa: Levitating, New Rules, Albania
 Harry Styles: One Direction, Watermelon Sugar, fluffy
 One Direction: Harry, Zayn, boy band
 Niall Horan: Irish, One Direction, blond
-Little Mix: girl band, X Factor, Perrie
-Girls Aloud: Cheryl, band, Love Machine
-Cheryl Cole: Geordie, Girls Aloud, Fight for This Love
 Destiny's Child: Beyoncé, Survivor, Kelly
-Sugababes: Push the Button, trio, girls
-Westlife: Irish, stools, ballads
-Boyzone: Ronan, Irish, band
 Backstreet Boys: I Want It That Way, band, Nick
-Busted: Year 3000, Charlie, band
-McFly: Danny, Dougie, band
-S Club 7: Reach, Rachel, party
-Vengaboys: bus, Ibiza, coming
 Aqua: Barbie Girl, Danish, water
 Posh Spice: Victoria, pout, Beckham
 Scary Spice: Mel B, leopard print, Leeds
-Robbie Williams: Angels, Take That, Rock DJ
-Angels: Robbie, wings, loving
 Oasis reunion: Liam, Noel, tickets
 Liam Gallagher: Noel, parka, Oasis
 Wonderwall: Oasis, maybe, saving me
-Blur: Damon Albarn, Song 2, Britpop
-Song 2: woo hoo, Blur, number
-Parklife: Blur, Phil Daniels, park
 Coldplay: Chris Martin, Yellow, band
 Kiss cam: stadium, Coldplay, screen
 Mr Brightside: Killers, jealousy, cage
 Radiohead: Creep, Thom Yorke, Oxford
-Arctic Monkeys: Sheffield, Alex Turner, dancefloor
+Arctic Monkeys: Do I Wanna Know, Alex Turner, dancefloor
 Muse: Matt Bellamy, band, inspiration
 Green Day: American Idiot, punk, September
 Blink-182: All the Small Things, punk, number
@@ -338,7 +290,6 @@ Macho Man: Village People, tough, song
 Gangnam Style: Psy, horse, Korean
 Psy: Gangnam, Korean, horse
 Cha Cha Slide: left, stomp, clap
-Crazy Frog: ding ding, ringtone, moped
 Baby Shark: doo doo, family, children
 Who Let the Dogs Out: Baha Men, woof, who
 Mambo No. 5: Lou Bega, Monica, Erica
@@ -359,16 +310,13 @@ Aretha Franklin: respect, soul, singer
 Prince: Purple Rain, symbol, singer
 George Michael: Careless Whisper, Wham, saxophone
 Careless Whisper: saxophone, George Michael, dance
-Kylie Minogue: Padam, Neighbours, hot pants
 Bob Marley: reggae, dreadlocks, Jamaica
 Bob Dylan: harmonica, folk, Chalamet
 Johnny Cash: black, Ring of Fire, country
 Kate Bush: Wuthering Heights, Running Up That Hill, dancing
-Amy Winehouse: Rehab, beehive, Camden
-Lily Allen: Smile, London, sister of Alfie
+Amy Winehouse: Rehab, beehive, singer
 Sam Smith: Unholy, singer, Stay with Me
 Lewis Capaldi: Scottish, Someone You Loved, funny
-Stormzy: grime, rapper, beard
 Eminem: Slim Shady, Detroit, rapper
 Lose Yourself: Eminem, spaghetti, song
 Kanye West: Kim, Yeezy, rapper
@@ -389,16 +337,12 @@ MC Hammer: trousers, can't touch this, rapper
 Daft Punk: helmets, French, Get Lucky
 David Guetta: DJ, French, Titanium
 Calvin Harris: DJ, Scottish, Summer
-Fatboy Slim: DJ, Brighton, Praise You
 Avicii: Wake Me Up, DJ, Swedish
 BTS: K-pop, Dynamite, army
 Blackpink: K-pop, Lisa, girls
 K-pop: BTS, Korean, dancing
-Conchita Wurst: beard, Eurovision, Austria
-Nul points: Eurovision, zero, UK
 Friendship bracelet: beads, Taylor Swift, swap
 Swiftie: Taylor, fan, bracelets
-Travis Kelce: Taylor, American football, Chiefs
 Coachella: desert, festival, California
 Festival wristband: entry, arm, music
 Mosh pit: crowd, push, metal
@@ -423,7 +367,7 @@ Timothée Chalamet: Dune, Wonka, Kylie Jenner
 Zendaya: Dune, Tom Holland, Euphoria
 Margot Robbie: Barbie, Australian, Wolf of Wall Street
 Ryan Gosling: Ken, Notebook, La La Land
-Ryan Reynolds: Deadpool, Blake Lively, Wrexham
+Ryan Reynolds: Deadpool, Blake Lively, Canadian
 Brad Pitt: Angelina, Fight Club, Jennifer Aniston
 Angelina Jolie: Brad, Lara Croft, lips
 Jennifer Aniston: Rachel, Friends, hair
@@ -456,21 +400,8 @@ Kylie Jenner: lip kit, youngest, Kardashian
 Paris Hilton: that's hot, hotel, Simple Life
 Meghan Markle: Harry, Suits, Duchess
 Joe Exotic: mullet, tigers, Oklahoma
-Alison Hammond: This Morning, Bake Off, laugh
-Claudia Winkleman: fringe, Traitors, jumpers
-Graham Norton: chat show, red chair, Irish
-Louis Theroux: documentary, interview, jiggle
 Bear Grylls: survival, urine, scouts
-Jeremy Clarkson: farm, Top Gear, jeans
-Piers Morgan: Good Morning Britain, storm, opinions
-Peter Crouch: robot, tall, striker
-Harry Kane: England, Tottenham, striker
-Jude Bellingham: England, Real Madrid, hey
-Gareth Southgate: waistcoat, England, manager
-Raygun: breakdancing, Olympics, Australia
 Simone Biles: gymnast, Olympics, twisties
-Emma Raducanu: tennis, US Open, British
-Luke Littler: darts, teenager, kebab
 
 # Internet, brands and trends
 TikTok: videos, dance, clock
@@ -487,7 +418,6 @@ Tinder: swipe, dating, match
 Hinge: dating, app, door
 MySpace: Tom, top eight, old
 MSN Messenger: nudge, chat, nineties
-Bebo: school, old, website
 Netflix: chill, streaming, watch
 Netflix and chill: streaming, euphemism, relax
 Are you still watching: Netflix, asleep, episodes
@@ -541,7 +471,7 @@ Boomer: OK, old, generation
 Dad bod: father, belly, body
 Mum bun: hair, messy, top
 Man bun: hair, tied, hipster
-Hipster: beard, coffee, Shoreditch
+Hipster: beard, coffee, trendy
 Nepo baby: famous, parents, Hollywood
 Karen: manager, haircut, complain
 Cancel culture: Twitter, offended, banned
@@ -573,7 +503,6 @@ Beanie Babies: toy, collect, beans
 Pogs: discs, slammer, nineties
 Pokémon Go: walk, phone, catch
 Pokémon cards: Charizard, swap, shiny
-Panini stickers: football, swap, album
 Fortnite: battle royale, dance, game
 Grand Theft Auto: steal, cars, game
 Call of Duty: shoot, war, game
@@ -626,10 +555,6 @@ McFlurry: ice cream, broken, McDonald's
 Burger King: whopper, crown, McDonald's
 KFC: chicken, Colonel, bucket
 Colonel Sanders: chicken, beard, Kentucky
-Nando's: peri-peri, chicken, Portuguese
-Cheeky Nando's: chicken, lads, naughty
-Greggs: sausage roll, bakery, pasty
-Vegan sausage roll: Greggs, meat, pastry
 Subway: sandwich, footlong, train
 Domino's: pizza, delivery, dots
 Pizza Hut: buffet, stuffed crust, roof
@@ -640,29 +565,17 @@ Matcha: green, tea, latte
 Oat milk: cow, vegan, latte
 Avocado toast: millennial, green, brunch
 Bubble tea: tapioca, straw, Taiwan
-Bottomless brunch: prosecco, unlimited, eggs
 Aperol spritz: orange, summer, Italian
 Espresso martini: coffee, cocktail, beans
-Pornstar martini: passion fruit, prosecco, cocktail
 Jägerbomb: Red Bull, shot, drop
 Red Bull: wings, energy, drink
-Prime energy drink: KSI, Logan Paul, bottle
-White Claw: seltzer, can, alcohol
-BrewDog: beer, punk, animal
-Wetherspoons: pub, cheap, carpet
 Pringles: tube, crisps, moustache
 Doritos: triangle, crisps, orange
-Monster Munch: crisps, feet, pickled onion
-Wotsits: orange, crisps, cheesy
 Kit Kat: break, fingers, chocolate
 Toblerone: triangle, airport, chocolate
 Maltesers: balls, chocolate, light
 Ferrero Rocher: gold, ambassador, chocolate
 Dubai chocolate: pistachio, viral, bar
-Creme Egg: Easter, Cadbury, yolk
-Freddo: frog, price, chocolate
-Percy Pig: M&S, pink, sweets
-Colin the Caterpillar: cake, M&S, Cuthbert
 Haribo: bears, sweets, chewy
 Skittles: rainbow, taste, bowling
 M&M's: colours, chocolate, Eminem
@@ -673,38 +586,19 @@ Heinz: beans, ketchup, 57
 Sriracha: hot, sauce, rooster
 Salt Bae: steak, sprinkle, sunglasses
 Hot Ones: wings, spicy, interview
-Meal deal: Tesco, sandwich, crisps
-Clubcard: Tesco, points, scan
-Aldi middle aisle: random, Lidl, supermarket
 IKEA: Swedish, meatballs, furniture
-Primark: cheap, clothes, shop
-Topshop: clothes, closed, Kate Moss
-Argos: catalogue, pencil, collect
-Woolworths: pick and mix, closed, shop
 Blockbuster: video, rent, closed
-Poundland: cheap, shop, one
-Ann Summers: underwear, shop, rabbit
-Lush: bath bombs, smell, shop
-Vinted: sell, clothes, app
 eBay: bid, sell, online
-ASOS: clothes, online, delivery
-Deliveroo: food, bike, app
 Airbnb: stay, host, house
-Ryanair: cheap, flights, seats
-EasyJet: orange, flights, cheap
 Tesla: electric, Musk, car
 Cybertruck: Tesla, ugly, metal
 Lamborghini: fast, bull, Italian
-Lime bike: green, rent, pavement
 Fitbit: steps, wrist, count
 Ten thousand steps: walk, daily, count
 Peloton: bike, instructor, home
 Strava: running, app, kudos
-Couch to 5K: run, beginner, sofa
-Parkrun: Saturday, five, morning
 Hot yoga: sweat, stretch, heated
 Cold-water swimming: freezing, sea, dryrobe
-Padel: tennis, court, glass
 CrossFit: gym, tyres, burpees
 Crocs: shoes, holes, rubber
 Uggs: boots, sheepskin, Australia
@@ -715,7 +609,6 @@ Air Jordans: Nike, basketball, trainers
 Juicy tracksuit: velour, bum, Paris Hilton
 Skinny jeans: tight, legs, millennial
 Bucket hat: head, Oasis, festival
-Bumbag: waist, zip, tourist
 Tote bag: canvas, shoulder, shopping
 Stanley cup: water, straw, handle
 Stick-on nails: glue, false, fingers
@@ -734,7 +627,6 @@ Zoom quiz: lockdown, pub, video
 Lockdown: Covid, home, stay
 Banana bread: lockdown, bake, ripe
 Hand sanitiser: gel, clean, Covid
-Joe Wicks: PE, exercise, curly
 Podcast: listen, episode, microphone
 True crime: murder, podcast, documentary
 Bitcoin: crypto, money, digital
@@ -752,8 +644,6 @@ Grumpy Cat: meme, frown, face
 Doge: dog, meme, crypto
 Distracted boyfriend: meme, look, girlfriend
 This is fine: dog, fire, meme
-Boaty McBoatface: ship, vote, name
-Moo Deng: hippo, Thailand, small
 Area 51: aliens, Nevada, raid
 Flat Earth: round, conspiracy, globe
 Moon landing: Armstrong, fake, 1969
@@ -764,7 +654,6 @@ Ring of fire: cards, Johnny Cash, drinking
 Photo booth: strip, props, squeeze
 Inflatable flamingo: pool, pink, float
 Silent disco: headphones, dance, quiet
-Kebab at 3am: drunk, meat, garlic
 Walk of shame: morning, night before, heels
 Dad dancing: embarrassing, wedding, father
 Bad tattoo: ink, regret, spelling
@@ -859,7 +748,6 @@ The Phantom of the Opera: mask, musical, Lloyd Webber
 Cats: musical, Memory, feline
 Hamilton: musical, rap, America
 Wicked: green, witch, musical
-Chitty Chitty Bang Bang: car, flying, child catcher
 Charlie and the Chocolate Factory: Wonka, golden ticket, Dahl
 Willy Wonka: chocolate, factory, Charlie
 Oompa-Loompa: orange, Wonka, sing
@@ -870,9 +758,7 @@ The Very Hungry Caterpillar: butterfly, eat, holes
 Winnie the Pooh: bear, honey, Piglet
 Paddington: bear, marmalade, Peru
 Peter Rabbit: Potter, McGregor, garden
-The Tiger Who Came to Tea: drink, stripes, Sophie
 Where's Wally: find, stripes, crowd
-Mr Men: Tickle, Happy, books
 The Lion, the Witch and the Wardrobe: Narnia, Aslan, snow
 Narnia: wardrobe, lion, witch
 The Hunger Games: Katniss, bow, fight
@@ -881,8 +767,6 @@ Pride and Prejudice: Darcy, Austen, Elizabeth
 Mr Darcy: Austen, Colin Firth, lake
 Bridget Jones: diary, big knickers, Darcy
 Love Actually: airport, Hugh Grant, signs
-Four Weddings and a Funeral: Hugh Grant, marry, rain
-Notting Hill: Julia Roberts, bookshop, London
 Romeo and Juliet: Shakespeare, balcony, lovers
 Macbeth: Shakespeare, witches, Scottish
 Oliver Twist: more, Dickens, orphan
@@ -890,7 +774,6 @@ Sherlock Holmes: detective, Watson, Baker Street
 Hercule Poirot: Belgian, moustache, Christie
 Murder on the Orient Express: Poirot, train, Christie
 Robin Hood: rich, poor, arrows
-Friar Tuck: Robin Hood, monk, fat
 King Arthur: round table, Merlin, sword
 Merlin: wizard, Arthur, beard
 Excalibur: sword, stone, Arthur
@@ -908,25 +791,14 @@ Captain America: shield, superhero, Avengers
 Black Panther: Wakanda, superhero, cat
 Friends: Ross, Rachel, coffee
 Central Perk: Friends, coffee, sofa
-The Office: Brent, paper, Wernham Hogg
+The Office: Michael, paper, Dwight
 Mr Bean: Rowan Atkinson, teddy, mini
 Monty Python: circus, parrot, Cleese
 Doctor Who: TARDIS, Daleks, time
 TARDIS: Doctor Who, blue, police box
-The Great British Bake Off: tent, cakes, Hollywood
-Soggy bottom: Bake Off, pastry, wet
-Strictly Come Dancing: ballroom, glitter, Saturday
 The X Factor: Simon Cowell, singing, judges
-Britain's Got Talent: Ant and Dec, golden buzzer, audition
-Love Island: villa, couple, text
-The Apprentice: fired, Sugar, business
-Dragons' Den: invest, pitch, out
 Who Wants to Be a Millionaire: phone a friend, quiz, lifeline
-Pointless: quiz, Osman, zero
-Come Dine with Me: dinner, score, strangers
 MasterChef: cooking, Gregg, tougher
-Gogglebox: watching, sofa, TV
-Top Gear: cars, Clarkson, Stig
 Downton Abbey: servants, posh, Maggie Smith
 Bridgerton: Regency, Lady Whistledown, Netflix
 Peaky Blinders: Birmingham, flat caps, gang
@@ -935,7 +807,6 @@ Breaking Bad: chemistry, meth, Walter
 Stranger Things: Eleven, Netflix, upside down
 Squid Game: Korean, green tracksuits, Netflix
 Succession: Logan, media, family
-The Traitors: castle, Claudia, faithful
 The Simpsons: Homer, yellow, Springfield
 Homer Simpson: doughnuts, Bart, d'oh
 Scooby-Doo: dog, Shaggy, mystery
@@ -946,10 +817,7 @@ Donald Duck: Disney, sailor, bird
 SpongeBob SquarePants: pineapple, sea, yellow
 Peppa Pig: pink, George, muddy puddles
 Bluey: dog, Australian, Bingo
-Postman Pat: cat, letters, Greendale
-Bob the Builder: fix, can, hat
 Thomas the Tank Engine: blue, train, Fat Controller
-Teletubbies: Tinky Winky, belly, sun
 The Muppets: Kermit, puppets, Miss Piggy
 Kermit the Frog: green, Muppet, Piggy
 Sesame Street: Big Bird, Elmo, letters
@@ -972,7 +840,6 @@ Michael Jackson: moonwalk, Thriller, glove
 Thriller: Michael Jackson, zombies, video
 Madonna: Vogue, singer, Virgin
 Spice Girls: Posh, Scary, wannabe
-Take That: Gary, Robbie, band
 ABBA: Swedish, Waterloo, band
 Dancing Queen: ABBA, seventeen, song
 Elton John: glasses, piano, Rocket Man
@@ -983,7 +850,6 @@ Adele: Hello, singer, Tottenham
 Ed Sheeran: ginger, guitar, Galway
 Bollywood: India, films, dancing
 Eurovision: song, douze points, countries
-Glastonbury: festival, mud, pyramid
 Mozart: composer, Austrian, piano
 Beethoven: deaf, composer, dog
 Swan Lake: ballet, Tchaikovsky, birds
@@ -1009,11 +875,7 @@ Latte: coffee, milk, tall
 Tea bag: hot, water, cup
 Teapot: pour, spout, brew
 Biscuit: dunk, tea, crunchy
-Digestive: biscuit, chocolate, tea
-Jaffa Cake: orange, chocolate, biscuit
-Scone: jam, cream, Devon
-Clotted cream: scone, Cornwall, thick
-Crumpet: butter, holes, toast
+Scone: jam, cream, tea
 Croissant: French, breakfast, pastry
 Baguette: French, bread, long
 Sourdough: bread, starter, bake
@@ -1025,7 +887,6 @@ Waffle: squares, syrup, Belgium
 Maple syrup: Canada, pancake, tree
 Honey: bee, sweet, sticky
 Marmalade: orange, toast, Paddington
-Marmite: love, hate, spread
 Peanut butter: spread, jelly, nuts
 Jam: spread, toast, strawberry
 Butter: spread, yellow, bread
@@ -1039,9 +900,6 @@ Yoghurt: pot, milk, Greek
 Custard: yellow, crumble, pour
 Apple crumble: dessert, custard, topping
 Apple pie: dessert, pastry, American
-Banoffee pie: banana, toffee, dessert
-Sticky toffee pudding: dessert, dates, sauce
-Eton mess: strawberries, cream, meringue
 Pavlova: meringue, fruit, ballerina
 Meringue: egg white, sugar, whisk
 Crème brûlée: burnt, sugar, torch
@@ -1052,7 +910,6 @@ Birthday cake: candles, blow, wish
 Wedding cake: tiers, white, bride
 Brownie: chocolate, square, bake
 Cookie: chocolate chip, biscuit, bake
-Flapjack: oats, syrup, bar
 Fudge: soft, sweet, square
 Toffee: sticky, chew, sweet
 Caramel: sugar, sauce, brown
@@ -1060,7 +917,7 @@ Popcorn: cinema, corn, kernel
 Candyfloss: sugar, pink, fair
 Lollipop: stick, lick, sweet
 Chewing gum: bubble, mint, swallow
-Liquorice: black, sweet, allsorts
+Liquorice: black, sweet, root
 Jelly: wobble, gelatine, ice cream
 Ice cream: cold, cone, scoop
 Ice lolly: stick, frozen, summer
@@ -1078,7 +935,6 @@ Tequila: Mexico, shot, salt
 Rum: pirate, Caribbean, drink
 Beer: pint, hops, pub
 Guinness: Irish, black, pint
-Cider: apples, drink, pint
 Red wine: grapes, bottle, drink
 Prosecco: Italian, bubbles, fizzy
 Cocktail: shake, umbrella, mix
@@ -1106,20 +962,11 @@ Moussaka: Greek, aubergine, layers
 Baklava: Turkish, nuts, pastry
 Turkish delight: rose, sweet, Narnia
 Couscous: grains, Morocco, small
-Tagine: Morocco, pot, stew
 Curry: spicy, Indian, rice
 Tikka masala: chicken, curry, Indian
-Korma: mild, curry, creamy
-Vindaloo: hot, curry, spicy
 Naan: bread, Indian, curry
-Poppadom: crispy, Indian, chutney
 Samosa: triangle, Indian, fried
-Onion bhaji: Indian, fried, starter
 Biryani: rice, Indian, spices
-Dal: lentils, Indian, yellow
-Paneer: cheese, Indian, cubes
-Mango chutney: poppadom, sweet, dip
-Lassi: yoghurt, mango, drink
 Chai: tea, spiced, Indian
 Turmeric: yellow, spice, stain
 Saffron: expensive, yellow, spice
@@ -1134,25 +981,10 @@ Balsamic vinegar: oil, dark, salad
 Ketchup: tomato, red, sauce
 Mayonnaise: egg, white, sauce
 Mustard: yellow, hot dog, sauce
-Brown sauce: HP, bacon, bottle
 Soy sauce: sushi, dark, salty
 Tabasco: hot, sauce, spicy
-Horseradish: beef, sauce, hot
-Mint sauce: lamb, green, roast
-Fish and chips: batter, seaside, Friday
-Mushy peas: green, chips, mashed
-Chip shop: fish, fry, takeaway
-Bangers and mash: sausage, potato, gravy
-Toad in the hole: sausage, batter, oven
-Shepherd's pie: lamb, mash, mince
-Cornish pasty: Cornwall, pastry, crimp
-Sausage roll: pastry, Greggs, meat
-Pork pie: Melton Mowbray, jelly, pastry
-Scotch egg: sausage, breadcrumbs, boiled
-Yorkshire pudding: batter, roast, gravy
+Fish and chips: batter, seaside, newspaper
 Sunday roast: lunch, meat, weekly
-Full English: breakfast, bacon, fried
-Black pudding: blood, breakfast, sausage
 Baked beans: tin, toast, tomato
 Hash brown: potato, breakfast, fried
 Fried egg: yolk, pan, sunny
@@ -1165,13 +997,8 @@ Porridge: oats, Goldilocks, breakfast
 Cereal: milk, bowl, breakfast
 Cornflakes: breakfast, cereal, yellow
 Granola: breakfast, oats, crunchy
-Beans on toast: tin, bread, orange
-Cheese on toast: grill, bread, melted
-Bacon sandwich: bread, pig, hangover
 Club sandwich: layers, bread, stick
 Tuna melt: fish, cheese, sandwich
-Haggis: Scotland, sheep, Burns
-Porchetta: pork, Italian, roll
 Steak: beef, rare, grill
 Hamburger: bun, beef, McDonald's
 Hot dog: sausage, bun, mustard
@@ -1206,7 +1033,6 @@ Egg fried rice: Chinese, wok, takeaway
 Pad thai: noodles, peanuts, Thailand
 Green curry: Thai, coconut, spicy
 Pho: Vietnam, noodles, soup
-Satay: peanut, skewer, sauce
 Taco: Mexican, shell, folded
 Burrito: Mexican, wrap, beans
 Fajitas: Mexican, sizzling, peppers
@@ -1216,11 +1042,6 @@ Salsa: tomato, dip, dance
 Quesadilla: cheese, Mexican, folded
 Chilli con carne: beans, mince, spicy
 Jalapeño: hot, green, pepper
-Goulash: Hungary, stew, paprika
-Borscht: beetroot, soup, Ukraine
-Schnitzel: breaded, Austria, flat
-Bratwurst: German, sausage, grill
-Moules frites: mussels, chips, Belgium
 Escargot: snails, French, garlic
 Frogs' legs: French, jump, eat
 Oyster: pearl, shell, slurp
@@ -1246,12 +1067,11 @@ Cabbage: green, leaves, vegetable
 Carrot: orange, rabbit, dark
 Potato: chips, mash, vegetable
 Sweet potato: orange, fries, vegetable
-Jacket potato: baked, beans, skin
 Mashed potato: butter, lumpy, smooth
 Aubergine: purple, vegetable, emoji
 Courgette: green, vegetable, spiralise
 Beetroot: purple, stain, vegetable
-Asparagus: green, spears, wee
+Asparagus: green, spears, smell
 Artichoke: heart, vegetable, leaves
 Leek: Wales, onion, vegetable
 Onion: cry, layers, chop
@@ -1261,7 +1081,6 @@ Sweetcorn: yellow, cob, tin
 Peas: green, pod, frozen
 Pumpkin: Halloween, orange, carve
 Radish: red, salad, crunchy
-Rhubarb: custard, pink, crumble
 Strawberry: red, Wimbledon, cream
 Raspberry: red, fruit, blow
 Blueberry: fruit, muffin, small
@@ -1295,15 +1114,12 @@ Barbecue: grill, summer, sausages
 Takeaway: deliver, order, food
 Buffet: help yourself, eat, plates
 Midnight snack: fridge, night, eat
-Doggy bag: restaurant, leftovers, home
 Recipe: cook, ingredients, follow
 Food poisoning: sick, ill, chicken
 Rolling pin: pastry, flat, dough
 Champagne: bubbles, cork, celebrate
 Hot chocolate: drink, marshmallow, cocoa
 Marshmallow: soft, toast, campfire
-Trifle: layers, custard, jelly
-Parsnip: vegetable, white, carrot
 Food coma: eat, sleep, full
 
 # Animals and nature
@@ -1321,7 +1137,7 @@ Gorilla: ape, chest, big
 Chimpanzee: monkey, ape, banana
 Orangutan: orange, ape, Borneo
 Baboon: monkey, bottom, red
-Meerkat: insurance, stand, desert
+Meerkat: Timon, stand, desert
 Hyena: laugh, Africa, scavenger
 Warthog: Pumbaa, tusks, pig
 Wildebeest: herd, migrate, Africa
@@ -1399,17 +1215,15 @@ Peacock: feathers, tail, colourful
 Ostrich: bird, sand, fast
 Emu: Australia, bird, ostrich
 Parrot: talk, pirate, bird
-Budgie: cage, bird, small
 Owl: wise, night, hoot
 Eagle: bird, America, bald
 Vulture: dead, bird, circle
-Pigeon: Trafalgar Square, bird, grey
+Pigeon: bird, grey, city
 Seagull: chips, bird, steal
 Pelican: beak, bird, crossing
 Puffin: bird, colourful, beak
 Kingfisher: bird, blue, river
 Woodpecker: tree, bird, bang
-Magpie: shiny, one for sorrow, black
 Crow: black, bird, scare
 Blackbird: song, pie, black
 Cuckoo: clock, nest, bird
@@ -1484,7 +1298,6 @@ Bigfoot: hairy, yeti, forest
 Mermaid: tail, sea, Ariel
 Oak tree: acorn, big, leaves
 Acorn: oak, squirrel, nut
-Conker: string, horse chestnut, smash
 Willow tree: weeping, branches, cricket
 Palm tree: coconut, beach, tropical
 Bonsai tree: small, Japan, prune
@@ -1497,11 +1310,8 @@ Daisy: chain, white, flower
 Dandelion: blow, clock, weed
 Sunflower: yellow, tall, Van Gogh
 Lavender: purple, smell, sleep
-Poppy: red, November, wear
+Poppy: red, flower, seeds
 Orchid: flower, pot, exotic
-Snowdrop: flower, white, winter
-Bluebell: flower, woods, blue
-Nettle: sting, leaves, dock
 Weed: garden, pull, unwanted
 Seaweed: beach, green, sushi
 Moss: green, rock, damp
@@ -1540,11 +1350,11 @@ Asteroid: space, rock, dinosaurs
 Northern Lights: sky, green, Iceland
 Waterfall: river, Niagara, drop
 River: water, flow, bank
-Lake: water, swim, district
+Lake: water, swim, boat
 Swamp: Shrek, wet, muddy
 Island: water, desert, surrounded
 Cave: dark, bat, bear
-Cliff: edge, Dover, fall
+Cliff: edge, high, fall
 Beach: sand, sea, sun
 Quicksand: sink, stuck, slow
 Coral reef: Australia, sea, fish
@@ -1599,7 +1409,6 @@ Nail varnish: paint, fingers, colour
 Tweezers: eyebrows, pluck, splinter
 Plaster: cut, sticky, wall
 Thermometer: temperature, hot, mercury
-Paracetamol: pill, headache, pain
 Sofa: sit, living room, couch
 Armchair: sit, comfy, living room
 Cushion: sofa, soft, pillow
@@ -1720,7 +1529,6 @@ Zip: trousers, fly, up
 Velcro: shoes, stick, rip
 Safety pin: nappy, punk, sharp
 Shoelace: tie, knot, bunny ears
-Wellington boots: rain, mud, puddle
 High heels: shoes, tall, walk
 Trainers: shoes, run, sport
 Flip-flops: beach, toes, summer
@@ -1734,7 +1542,7 @@ Hoodie: head, jumper, zip
 Raincoat: wet, wear, yellow
 Leather jacket: motorbike, biker, cow
 Dinner jacket: bow tie, black, posh
-Waistcoat: suit, Southgate, sleeves
+Waistcoat: suit, buttons, sleeves
 Bow tie: neck, formal, Bond
 Tie: neck, suit, knot
 Belt: trousers, buckle, waist
@@ -1868,7 +1676,7 @@ Slippers: feet, warm, house
 Dressing gown: wear, morning, pyjamas
 Hot water bottle: bed, warm, rubber
 Socks: feet, shoes, pair
-Sellotape: sticky, wrap, scissors
+Sticky tape: glue, wrap, scissors
 Central heating: radiator, warm, boiler
 Earmuffs: ears, warm, headphones
 
@@ -1880,19 +1688,10 @@ London Eye: wheel, Thames, view
 Tower of London: ravens, crown jewels, Beefeater
 Tower Bridge: London, Thames, open
 Stonehenge: rocks, circle, druids
-Hadrian's Wall: Roman, Scotland, England
-Angel of the North: Gateshead, wings, statue
 Edinburgh: Scotland, festival, castle
-Cardiff: Wales, capital, rugby
 Liverpool: Beatles, football, Mersey
 Manchester: football, north, United
 Oxford: university, Cambridge, dictionary
-Bath Spa: Roman, city, water
-Brighton: beach, pier, south
-Blackpool: tower, lights, beach
-Cornwall: pasty, south-west, surfing
-Lake District: Wordsworth, water, walking
-Isle of Wight: ferry, festival, south
 Paris: France, Eiffel, capital
 The Louvre: Mona Lisa, Paris, museum
 Disneyland: Mickey, rides, castle
@@ -1907,7 +1706,6 @@ Barcelona: Gaudí, Spain, football
 Sagrada Família: Barcelona, Gaudí, church
 Madrid: Spain, capital, Real
 Ibiza: party, island, clubs
-Benidorm: Spain, holiday, package
 Lisbon: Portugal, trams, capital
 Amsterdam: canals, bikes, Holland
 Windmill: Holland, wind, flour
@@ -1932,9 +1730,7 @@ Egypt: pyramids, Nile, Cairo
 Pyramid: Egypt, triangle, tomb
 Sphinx: Egypt, nose, lion
 River Nile: Egypt, longest, water
-Suez Canal: Egypt, ship, stuck
 Sahara: desert, sand, Africa
-Marrakesh: Morocco, market, souk
 Safari: animals, Africa, jeep
 Mount Kilimanjaro: Africa, climb, Tanzania
 Table Mountain: Cape Town, flat, Africa
@@ -1942,13 +1738,8 @@ Madagascar: island, lemurs, film
 Dubai: tall, desert, rich
 Burj Khalifa: Dubai, tallest, building
 Dead Sea: salt, float, mud
-Petra: Jordan, rock, Indiana Jones
 Taj Mahal: India, love, white
-Mumbai: India, Bollywood, Bombay
-Goa: India, beach, hippies
-River Ganges: India, holy, water
 Mount Everest: tallest, climb, Nepal
-Kathmandu: Nepal, capital, Himalayas
 Great Wall of China: long, space, Beijing
 Forbidden City: Beijing, China, palace
 Hong Kong: island, China, British
@@ -1956,14 +1747,11 @@ Tokyo: Japan, capital, city
 Mount Fuji: Japan, volcano, mountain
 Bullet train: Japan, fast, rails
 Bangkok: Thailand, capital, city
-Tuk-tuk: Thailand, taxi, three
 Angkor Wat: Cambodia, temple, old
 Singapore: Sling, clean, airport
 Bali: Indonesia, yoga, island
 Sydney Opera House: Australia, white, harbour
-Uluru: Ayers Rock, Australia, red
 Great Barrier Reef: Australia, coral, diving
-Outback: Australia, desert, remote
 New Zealand: kiwi, rugby, hobbits
 Hawaii: surfing, island, garland
 Statue of Liberty: New York, torch, green
@@ -1976,19 +1764,15 @@ Las Vegas: casino, gamble, wedding
 Golden Gate Bridge: San Francisco, red, cross
 Alcatraz: prison, island, escape
 Grand Canyon: America, big, Arizona
-Yellowstone: geyser, park, Yogi
 Niagara Falls: water, Canada, barrel
 Mount Rushmore: presidents, faces, rock
 The White House: president, Washington, live
-The Pentagon: five, Washington, military
-Route 66: road, America, kicks
 Miami: Florida, beach, Vice
 Texas: cowboys, big, America
 Alaska: cold, America, north
 Toronto: Canada, tower, city
 Mexico: tequila, sombrero, country
 Bermuda Triangle: planes, disappear, ocean
-Panama Canal: ships, hat, water
 Machu Picchu: Peru, Inca, llama
 Amazon River: Brazil, long, delivery
 Rio de Janeiro: Brazil, carnival, Christ
@@ -2000,7 +1784,6 @@ South Pole: Scott, cold, bottom
 Equator: middle, hot, line
 Tropical island: palm, beach, paradise
 Channel Tunnel: France, train, under
-White Cliffs of Dover: bluebirds, France, ferry
 Aeroplane: fly, wings, pilot
 Airport: fly, terminal, luggage
 Duty free: airport, tax, perfume
@@ -2027,40 +1810,34 @@ Flying saucer: alien, UFO, disc
 Train: station, tracks, choo-choo
 Steam train: Thomas, coal, old
 Sleeper train: night, bed, rails
-Rail replacement bus: train, Sunday, cancelled
 Train station: platform, King's Cross, tracks
 Platform nine and three-quarters: Harry Potter, train, Hogwarts
 London Underground: Tube, gap, map
 Rush hour: busy, morning, traffic
-Oyster card: London, tap, Tube
 Black cab: London, taxi, driver
 Double-decker bus: red, London, top
 Bus stop: wait, shelter, public transport
-Night bus: late, drunk, home
 Tram: rails, street, electric
-Motorway: M25, fast, cars
+Motorway: road, fast, cars
 Petrol station: fuel, pump, car
 Traffic jam: cars, stuck, queue
 Traffic lights: red, amber, green
 Roundabout: give way, circle, magic
 Zebra crossing: road, black, walk
-Lollipop lady: school, cross, road
 Speed camera: flash, fast, fine
 Parking ticket: fine, warden, car
 Traffic cone: orange, road, student
 Pothole: road, hole, bump
 Sat nav: directions, car, lost
 Road map: directions, atlas, fold
-Seatbelt: car, safe, clunk
+Seatbelt: car, safe, click
 Steering wheel: car, turn, drive
 Windscreen wiper: rain, car, swish
-Car boot: back, sale, luggage
 Handbrake: car, stop, hill
 Clutch: car, pedal, gear
 Spare tyre: flat, car, belly
 Number plate: car, letters, registration
 Car horn: beep, loud, steering wheel
-Learner driver: L-plates, test, lessons
 Driving test: pass, fail, car
 Three-point turn: car, reverse, road
 Parallel parking: car, reverse, space
@@ -2096,14 +1873,11 @@ Speedboat: fast, water, engine
 Yacht: rich, sail, boat
 Submarine: yellow, under, water
 Canoe: paddle, boat, river
-Pedalo: legs, swan, lake
-Narrowboat: canal, lock, slow
-Lifeboat: rescue, sea, RNLI
+Lifeboat: rescue, sea, Titanic
 Aircraft carrier: planes, ship, navy
 Pirate ship: skull, treasure, Jolly Roger
 Shipwreck: Titanic, sunk, bottom
 Lighthouse: sea, rocks, beam
-Pier: seaside, walk, Brighton
 Harbour: boats, ships, port
 Seaside: beach, sand, rock
 Sandcastle: bucket, beach, build
@@ -2133,7 +1907,7 @@ Postcard: wish you were here, holiday, write
 Souvenir: holiday, buy, remember
 Tourist: visit, camera, holiday
 Travel insurance: holiday, cancel, cover
-Theme park: rides, queue, Alton Towers
+Theme park: rides, queue, Disney
 Roller coaster: ride, loop, scream
 Ferris wheel: big, fair, round
 Dodgems: bump, cars, fair
@@ -2142,7 +1916,7 @@ Haunted house: ghost, scary, spooky
 Museum: old, exhibits, dinosaurs
 Art gallery: paintings, wall, look
 Library: books, quiet, borrow
-Bookshop: read, buy, Waterstones
+Bookshop: read, buy, novels
 Cinema: film, popcorn, screen
 Theatre: stage, play, actors
 Swimming pool: water, lifeguard, lengths
@@ -2151,14 +1925,12 @@ Spa: relax, massage, hotel
 Casino: gamble, roulette, Vegas
 Nightclub: dance, DJ, bouncer
 Pub: drink, pint, local
-Beer garden: pub, outside, summer
 Coffee shop: Starbucks, latte, barista
 Restaurant: eat, waiter, menu
 Bakery: bread, cakes, smell
 Butcher's: meat, sausages, shop
-Supermarket: shop, trolley, Tesco
+Supermarket: shop, trolley, food
 Self-checkout: bagging area, unexpected, supermarket
-Charity shop: second-hand, clothes, donate
 Car park: ticket, multi-storey, space
 Hospital: doctor, ill, nurse
 Dentist's waiting room: teeth, magazines, sit
@@ -2193,7 +1965,7 @@ Dentist: teeth, drill, chair
 Optician: eyes, glasses, letters
 Vet: animals, sick, pets
 Midwife: baby, birth, deliver
-Paramedic: ambulance, emergency, 999
+Paramedic: ambulance, emergency, doctor
 Psychologist: mind, talk, couch
 Pharmacist: medicine, prescription, chemist
 Teacher: school, class, children
@@ -2217,7 +1989,6 @@ Mechanic: car, garage, fix
 Pilot: plane, fly, captain
 Flight attendant: plane, trolley, serve
 Postman: letters, deliver, dog
-Bin man: rubbish, lorry, collect
 Window cleaner: ladder, glass, bucket
 Chimney sweep: Mary Poppins, brush, soot
 Gardener: plants, flowers, dig
@@ -2228,8 +1999,6 @@ Baker: bread, oven, dozen
 Chef: cook, kitchen, hat
 Pastry chef: cakes, dessert, kitchen
 Gordon Ramsay: swear, chef, kitchen
-Jamie Oliver: chef, naked, school dinners
-Nigella Lawson: cook, microwave, domestic goddess
 Waiter: restaurant, serve, tip
 Barista: coffee, make, Starbucks
 Bartender: drinks, pub, serve
@@ -2250,7 +2019,7 @@ Clown: circus, red nose, funny
 Ventriloquist: dummy, mouth, voice
 Acrobat: circus, flips, trapeze
 Lion tamer: circus, whip, animal
-Street performer: busker, Covent Garden, money
+Street performer: busker, statue, money
 Busker: street, music, coins
 Opera singer: fat lady, loud, stage
 Ballerina: tutu, dance, toes
@@ -2283,15 +2052,13 @@ Princess Diana: Charles, Wales, royal
 Prince Harry: Meghan, ginger, Spare
 Winston Churchill: cigar, war, beaches
 Henry VIII: six, wives, king
-Anne Boleyn: Henry, beheaded, wife
 Queen Victoria: amused, Albert, reign
 Julius Caesar: Roman, Brutus, March
 Cleopatra: Egypt, asp, Antony
 Tutankhamun: Egypt, tomb, mummy
 Napoleon: short, France, Waterloo
 Joan of Arc: burned, France, stake
-Guy Fawkes: gunpowder, Parliament, November
-William Shakespeare: Hamlet, playwright, Stratford
+William Shakespeare: Hamlet, playwright, Romeo
 Charles Dickens: author, Oliver Twist, Victorian
 Jane Austen: author, Darcy, ten-pound note
 J.K. Rowling: Harry Potter, author, Edinburgh
@@ -2319,12 +2086,10 @@ Barack Obama: president, Michelle, yes we can
 Marilyn Monroe: blonde, dress, diamonds
 Charlie Chaplin: silent, moustache, cane
 Audrey Hepburn: Breakfast, Tiffany's, actress
-Judi Dench: M, dame, actress
 Tom Hanks: Forrest Gump, Woody, actor
 Leonardo DiCaprio: Titanic, Jack, actor
 Meryl Streep: Prada, Oscars, actress
 Arnold Schwarzenegger: Terminator, bodybuilder, Austrian
-Shah Rukh Khan: Bollywood, actor, King
 David Attenborough: nature, voice, planet
 Oprah Winfrey: chat show, you get a car, American
 Simon Cowell: trousers, judge, X Factor
@@ -2332,19 +2097,15 @@ David Beckham: Posh, football, bend
 Lionel Messi: Argentina, football, Barcelona
 Cristiano Ronaldo: Portugal, football, seven
 Serena Williams: tennis, sister, Venus
-Andy Murray: tennis, Scottish, Wimbledon
 Usain Bolt: fast, Jamaica, sprint
 Muhammad Ali: boxer, butterfly, bee
-Mo Farah: running, Mobot, long
 Lewis Hamilton: Formula One, car, champion
-Sachin Tendulkar: cricket, India, batsman
 Elon Musk: Tesla, Twitter, rocket
 Bill Gates: Microsoft, rich, Windows
 Steve Jobs: Apple, polo neck, iPhone
 Mark Zuckerberg: Facebook, founder, social
 Greta Thunberg: climate, Swedish, how dare you
 Pope: Vatican, Catholic, white
-Vicar: church, Dibley, priest
 Nun: convent, habit, church
 Monk: bald, monastery, brown
 Undertaker: funeral, dead, coffin
@@ -2371,7 +2132,7 @@ Bouncer: nightclub, door, big
 Security guard: protect, uniform, shop
 Bodyguard: Whitney, protect, Kevin Costner
 Burglar: steal, house, swag
-Pickpocket: steal, wallet, Fagin
+Pickpocket: steal, wallet, thief
 Private investigator: detective, follow, hired
 Butler: servant, posh, did it
 Nanny: children, look after, Poppins
@@ -2440,7 +2201,7 @@ Shepherd: sheep, field, flock
 
 # Sports, games and hobbies
 Football: goal, kick, pitch
-Penalty shoot-out: football, England, spot
+Penalty shoot-out: football, goalkeeper, spot
 Offside: football, rule, flag
 Hat-trick: three, goals, football
 World Cup: football, four years, trophy
@@ -2452,7 +2213,6 @@ Half-time: middle, match, oranges
 Rugby: ball, scrum, try
 Scrum: rugby, push, pack
 Cricket: bat, wicket, insect
-Googly: cricket, bowl, spin
 Tea break: cricket, work, drink
 Tennis: racket, Wimbledon, net
 Wimbledon: tennis, strawberries, London
@@ -2466,13 +2226,10 @@ Golf buggy: drive, course, small
 Crazy golf: windmill, mini, putt
 Basketball: hoop, bounce, tall
 Slam dunk: basketball, hoop, jump
-Netball: hoop, girls, bib
 Volleyball: net, beach, hands
 Hockey: stick, ball, ice
-Lacrosse: net, stick, throw
 American football: touchdown, helmet, Super Bowl
 Baseball: bat, home run, America
-Rounders: bat, school, posts
 Frisbee: throw, disc, dog
 Boomerang: Australia, back, throw
 Archery: bow, arrow, target
@@ -2480,7 +2237,6 @@ Darts: pub, 180, throw
 Snooker: balls, cue, table
 Pool: table, balls, water
 Ten-pin bowling: pins, strike, alley
-Croquet: mallet, hoops, lawn
 Athletics: running, track, jumping
 Marathon: run, 26, London
 Hundred metres: sprint, fast, Bolt
@@ -2534,12 +2290,9 @@ Windsurfing: sail, board, water
 Water skiing: boat, pull, stand
 Kayaking: paddle, river, boat
 Rowing: oars, boat, Cambridge
-The Boat Race: Oxford, Cambridge, Thames
 Sailing: wind, boat, sea
 Fishing: rod, catch, river
 Horse racing: jockey, Grand National, bet
-Grand National: horses, jumps, Aintree
-Showjumping: horse, fences, ride
 Polo: horse, mint, mallet
 Cycling: pedal, helmet, ride
 Tour de France: bikes, yellow, jersey
@@ -2571,10 +2324,9 @@ Face painting: tiger, children, brush
 Baking: oven, cake, flour
 Gardening: plants, flowers, grow
 Karaoke: sing, microphone, words
-Ballroom dancing: Strictly, waltz, partner
+Ballroom dancing: couple, waltz, partner
 Tap dancing: shoes, noise, feet
 Line dancing: cowboy, country, row
-Morris dancing: bells, hankies, English
 Salsa dancing: Cuban, hips, partner
 Tango: dance, two, Argentina
 Waltz: dance, three, Vienna
@@ -2582,22 +2334,16 @@ Breakdancing: spin, floor, head
 Conga: line, dance, party
 Limbo: under, low, pole
 The Macarena: dance, arms, Spanish
-The Hokey Cokey: left leg, shake, dance
 Musical chairs: stop, sit, party
-Pass the parcel: music, unwrap, party
 Pin the tail on the donkey: blindfold, party, animal
 Musical statues: still, stop, party
-Sleeping lions: quiet, still, party
 Hide and seek: find, count, ready or not
 Tag: chase, it, catch
 Hopscotch: chalk, jump, squares
 Skipping rope: jump, over, playground
 Hula hoop: hips, spin, round
 Leapfrog: jump, over, back
-Conkers: string, autumn, smash
 Marbles: glass, balls, lose
-Sack race: jump, sports day, bag
-Egg and spoon race: sports day, balance, run
 Three-legged race: tie, partner, sports day
 Sports day: school, races, summer
 Monopoly: money, Mayfair, hotel
@@ -2613,7 +2359,6 @@ Battleships: sink, grid, hit
 Operation: buzz, tweezers, surgery
 Snakes and ladders: up, down, dice
 Hungry Hippos: marbles, eat, game
-Buckaroo: horse, kick, game
 Guess Who: face, glasses, game
 Dominoes: dots, fall, pizza
 Chess: king, board, check
@@ -2629,7 +2374,6 @@ Bingo: numbers, house, balls
 Lottery: numbers, ticket, win
 Scratch card: coin, win, rub
 Roulette: wheel, red, Russian
-Fruit machine: pub, cherries, lever
 Noughts and crosses: X, three, grid
 Hangman: letters, guess, rope
 I Spy: little eye, beginning, letter
@@ -2645,7 +2389,6 @@ Murder mystery: killer, party, dinner
 Escape room: locked, clues, hour
 Treasure hunt: clues, map, find
 Egg hunt: Easter, chocolate, garden
-Pub quiz: questions, team, Tuesday
 Paintball: gun, colour, shoot
 Laser tag: gun, dark, shoot
 Water fight: pistol, wet, summer
@@ -2772,24 +2515,19 @@ Moving house: boxes, van, pack
 Fancy dress: costume, party, wear
 Halloween: pumpkin, October, trick
 Trick or treat: sweets, Halloween, door
-Bonfire Night: November, fireworks, burn
 Valentine's Day: love, February, card
 Mother's Day: mum, flowers, card
-Pancake Day: Shrove, flip, Tuesday
 Easter: eggs, bunny, chocolate
 Diwali: lights, Hindu, festival
 Eid: Ramadan, Muslim, festival
 Hanukkah: Jewish, candles, eight
 Thanksgiving: America, turkey, November
 St Patrick's Day: Irish, green, March
-Burns Night: haggis, Scotland, poet
 Leap year: February, four, extra
 Wedding: marry, bride, church
 Wedding speech: best man, embarrassing, toast
 First dance: wedding, couple, song
 Bouquet toss: flowers, wedding, catch
-Stag do: groom, men, before
-Hen party: bride, women, before
 Proposal: knee, marry, ring
 Anniversary: year, married, celebrate
 First date: meet, nervous, dinner
@@ -2809,7 +2547,6 @@ Detention: school, naughty, stay
 School trip: coach, class, museum
 School uniform: tie, blazer, wear
 Assembly: school, hall, sing
-Spelling bee: letters, contest, insect
 Times tables: multiply, maths, school
 Algebra: maths, x, letters
 Maths: numbers, sums, school
@@ -2841,7 +2578,7 @@ Autograph: sign, famous, name
 Air-conditioning: cool, hot, office
 Power cut: electricity, dark, candles
 Internet banking: money, online, app
-Contactless payment: tap, card, thirty
+Contactless payment: tap, card, phone
 Cash machine: money, hole, PIN
 Credit card: money, pay, debt
 Loose change: coins, pocket, sofa
@@ -2852,8 +2589,8 @@ Discount: cheaper, sale, percent
 Black Friday: sales, November, shopping
 Window shopping: look, buy, glass
 Shopping trolley: supermarket, push, wonky
-Shopping bag: carry, plastic, 10p
-Queue-jumping: line, push in, British
+Shopping bag: carry, plastic, groceries
+Queue-jumping: line, push in, wait
 Haggling: price, market, lower
 Bargain: cheap, deal, price
 Auction: bid, going, hammer
@@ -2861,7 +2598,7 @@ Mortgage: house, bank, loan
 Rent: landlord, flat, monthly
 Bankruptcy: money, lost, Monopoly
 Millionaire: rich, money, lots
-Charity: give, money, Oxfam
+Charity: give, money, donate
 Sponsored walk: charity, money, miles
 Volunteer: free, help, work
 Election: vote, party, government
@@ -2902,7 +2639,7 @@ Camouflage: hide, army, blend
 Fingerprint: police, unique, hand
 Alibi: crime, where, innocent
 Ransom note: kidnap, letters, money
-Lie detector: truth, Jeremy Kyle, machine
+Lie detector: truth, police, machine
 Witness: see, crime, court
 Handcuffs: police, wrists, arrest
 Treasure map: X, pirate, find
@@ -2924,7 +2661,7 @@ Facelift: surgery, young, wrinkles
 Wrinkles: old, skin, lines
 Dimple: cheek, smile, chin
 Freckles: spots, ginger, face
-Moustache: lip, hair, Movember
+Moustache: lip, hair, beard
 Beard: face, hair, chin
 Eyebrow: face, hair, raise
 Belly button: stomach, fluff, middle
@@ -2942,16 +2679,13 @@ Paper cut: finger, hurts, small
 Brain freeze: ice cream, cold, headache
 Toothache: dentist, pain, mouth
 Common cold: sneeze, nose, ill
-Man flu: ill, exaggerate, cold
 Vaccination: injection, arm, needle
 Blood donor: arm, give, biscuit
 X-ray: bones, hospital, picture
 Diet: weight, eat, lose
-Dry January: alcohol, month, sober
 Cold turkey: quit, leftovers, stop
 Piece of cake: easy, slice, birthday
 Cup of tea: drink, hot, brew
-Storm in a teacup: fuss, weather, nothing
 Raining cats and dogs: weather, wet, pets
 Elephant in the room: obvious, ignore, big
 Wild goose chase: pointless, search, bird
@@ -3015,7 +2749,7 @@ Nap: sleep, short, afternoon
 Office party: work, drunk, colleagues
 Snow day: school, closed, weather
 Snow angel: lie, arms, wings
-Fireworks: sky, bang, November
+Fireworks: sky, bang, New Year
 Resolution: New Year, promise, give up
 Regifting: present, again, give
 Igloo: ice, house, Inuit
