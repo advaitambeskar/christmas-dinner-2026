@@ -77,6 +77,11 @@ h3 {
 
 section p { margin-top: 6px; }
 
+/* Wine ideas */
+ul { margin-top: 14px; padding: 0; list-style: none; }
+li { padding-block: 9px; border-top: 1px solid rgb(255 255 255 / 0.35); line-height: 1.25; }
+li b { display: block; font-size: 1.15em; }
+
 .starter { background: var(--pink); }
 .mains { background: var(--red); color: var(--white); }
 .guests { background: var(--green); color: var(--white); }
@@ -126,14 +131,17 @@ section p { margin-top: 6px; }
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding-block: clamp(16px, 2.6vh, 40px);
+    padding-block: clamp(14px, 2vh, 40px);
   }
 
   .mains { flex-grow: 2; }
   .title, section { padding-inline: clamp(24px, 4vw, 96px); }
-  h2, section p { font-size: clamp(16px, min(1.5vw, 2.4vh), 28px); }
-  h3 { margin-top: clamp(10px, 1.7vh, 24px); font-size: clamp(28px, min(3.3vw, 4.8vh), 72px); }
-  section p { margin-top: 4px; }
+  h2, section p, li { font-size: clamp(16px, min(1.5vw, 2.2vh), 28px); }
+  h3 { margin-top: clamp(8px, 1.4vh, 24px); font-size: clamp(28px, min(3.3vw, 4.2vh), 72px); }
+  section p { margin-top: 2px; }
+  ul { margin-top: clamp(6px, 1vh, 16px); }
+  li { padding-block: clamp(3px, 0.6vh, 10px); }
+  li b { display: inline; font-size: 1em; }
 
   /* The paper beside the menu is always in view, so it needs no second strip. */
   main .paper { display: none; }
