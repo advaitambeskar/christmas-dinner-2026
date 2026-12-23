@@ -1,3 +1,6 @@
+import { fail, json, text } from "./http.js";
+import { items } from "./items.js";
+
 const MAX_NAME = 60;
 const MAX_ALLERGIES = 300;
 
@@ -20,6 +23,7 @@ export default {
     const route = `${request.method} ${pathname}`;
     if (route === "GET /api/party") return json(await party(env, guestId));
     if (route === "PUT /api/rsvp") return saveRsvp(request, env, guestId);
+    if (pathname.startsWith("/api/items")) return items(request, env, guestId, pathname);
     return fail(404, "Not found.");
   },
 };
@@ -62,8 +66,3 @@ async function saveRsvp(request, env, guestId) {
 
   return json(await party(env, guestId));
 }
-
-const text = (value) => (typeof value === "string" ? value.trim() : "");
-const json = (data, status = 200) =>
-  Response.json(data, { status, headers: { "Cache-Control": "no-store" } });
-const fail = (status, error) => json({ error }, status);
