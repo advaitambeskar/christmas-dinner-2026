@@ -106,4 +106,18 @@ button:disabled { opacity: .6; cursor: default; }
 #guests .away { color: var(--wine-soft); }
 #guests p { margin: .1rem 0 0; font-size: .9375rem; }
 
+#items { margin-bottom: 3rem; }
+#items-open { margin: -.5rem 0 1rem; }
+#item-list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
+#item-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; padding: .5rem 0; border-top: 1px solid var(--line); }
+#item-list div { min-width: 0; overflow-wrap: anywhere; }
+#item-list strong { font-weight: 600; }
+#item-list p { margin: 0; font-size: .9375rem; }
+#item-list .taken { color: var(--wine-soft); }
+#item-list .mine p { color: var(--leaf-dark); font-weight: 600; }
+#item-list button { flex: none; width: auto; min-height: 2.75rem; padding: 0 1rem; font-size: 1rem; }
+#item-list .mine button { background: none; border: 1px solid var(--line); }
+#items-message { margin: .75rem 0; min-height: 1.5em; }
+#add-item { margin: 0; }
+
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

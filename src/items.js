@@ -21,12 +21,13 @@ export async function items(request, env, guestId, pathname) {
 }
 
 async function list(env, guestId) {
+  const coming = Boolean(await isComing(env, guestId));
   const { results } = await env.DB.prepare(
     `SELECT items.id, items.name, rsvps.name AS by, rsvps.guest_id = ? AS mine
      FROM items LEFT JOIN rsvps ON rsvps.guest_id = items.claimed_by AND rsvps.coming = 1
      ORDER BY items.id`,
   ).bind(guestId).all();
-  return { items: results.map((item) => ({ ...item, mine: item.mine === 1 })) };
+  return { coming, items: results.map((item) => ({ ...item, mine: item.mine === 1 })) };
 }
 
 async function add(request, env, guestId) {

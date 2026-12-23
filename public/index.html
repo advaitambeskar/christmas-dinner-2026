@@ -9,6 +9,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='18' r='12' fill='%23f08a24'/><path d='M16 8c2-5 7-6 11-5-1 5-6 7-11 5z' fill='%232f5d43'/></svg>">
   <link rel="stylesheet" href="/style.css">
   <script type="module" src="/app.js"></script>
+  <script type="module" src="/items.js"></script>
 </head>
 <body>
   <header>
@@ -60,6 +61,19 @@
         <button id="save">Send reply</button>
         <p id="form-message" role="status"></p>
       </form>
+
+      <section id="items">
+        <h2>Who brings what</h2>
+        <p id="items-open"></p>
+        <p class="hint" id="items-reply-first" hidden>Reply above that you’re coming, then pick what to bring.</p>
+        <ul id="item-list"></ul>
+        <p id="items-message" role="status"></p>
+        <form id="add-item" hidden>
+          <label for="item">Bringing something else?</label>
+          <input id="item" name="item" maxlength="60" autocomplete="off" required>
+          <button>Add it to the list</button>
+        </form>
+      </section>
 
       <section>
         <h2 id="count"></h2>
