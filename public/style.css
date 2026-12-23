@@ -1,0 +1,111 @@
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/familjen-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/familjen-grotesk-latin-ext-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF;
+}
+
+:root {
+  color-scheme: light;
+  --red: #d4213d;
+  --pink: #ffc2cf;
+  --green: #0d5a40;
+  --white: #fff;
+  --ink: #4a0716;
+  --gutter: max(24px, env(safe-area-inset-left), env(safe-area-inset-right));
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--white);
+  color: var(--ink);
+  font: 18px/1.4 "Familjen Grotesk", system-ui, sans-serif;
+}
+
+/* Wrapping paper */
+.tiles { position: absolute; }
+.paper { display: block; width: 100%; }
+.ground { fill: var(--ground); }
+.c { fill: var(--c); }
+.s { fill: var(--s); }
+
+.on-red { --ground: var(--red); }
+.on-pink { --ground: var(--pink); }
+.on-green { --ground: var(--green); }
+.on-white { --ground: var(--white); }
+
+.red-white { --c: var(--red); --s: var(--white); }
+.red-pink { --c: var(--red); --s: var(--pink); }
+.pink-red { --c: var(--pink); --s: var(--red); }
+.pink-white { --c: var(--pink); --s: var(--white); }
+.green-red { --c: var(--green); --s: var(--red); }
+.green-white { --c: var(--green); --s: var(--white); }
+.white-green { --c: var(--white); --s: var(--green); }
+
+/* Title */
+.title { padding: 30px var(--gutter) 32px; }
+
+h1 {
+  color: var(--red);
+  font-size: clamp(52px, 15.4vw, 88px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+h1 + p { margin-top: 18px; }
+.note { margin-top: 4px; font-size: 14px; }
+
+/* Courses */
+section { padding: 26px var(--gutter) 30px; }
+h2 { font-size: 18px; font-weight: 500; line-height: 1.2; }
+
+h3 {
+  margin-top: 16px;
+  font-size: clamp(30px, 8.2vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  overflow-wrap: break-word;
+}
+
+section p { margin-top: 6px; }
+
+.starter, .dessert { background: var(--pink); }
+.main { background: var(--red); color: var(--white); }
+.sides { background: var(--green); color: var(--white); }
+
+/* On a wide screen the title and paper stay put while the menu scrolls. */
+@media (min-width: 800px) {
+  body { display: grid; grid-template-columns: 1fr 1fr; }
+
+  header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+
+  header .paper { flex: 1; min-height: 0; }
+  .title, section { padding-inline: clamp(32px, 4vw, 64px); }
+  h1 { font-size: clamp(56px, 6.4vw, 104px); }
+  h3 { font-size: clamp(32px, 3.4vw, 48px); }
+}
+
+@media print {
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  section { break-inside: avoid; }
+}
