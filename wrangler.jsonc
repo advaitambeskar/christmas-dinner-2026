@@ -3,7 +3,11 @@
   "name": "christmas-dinner-2026",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
+  // Public at https://christmas-dinner-2026.<your-subdomain>.workers.dev, with no extra preview links.
+  "workers_dev": true,
+  "preview_urls": false,
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // The first deploy creates this database. Later deploys find it by name, so no database_id is needed.
   "d1_databases": [
     { "binding": "DB", "database_name": "christmas-dinner", "migrations_dir": "migrations" }
   ]

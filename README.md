@@ -24,3 +24,7 @@ This repository is public. Keep the address, the invite code and guest details o
 - `migrations/` holds the D1 (SQLite) tables.
 - Guests open a link ending in `#invite=CODE`. The API refuses requests without the right code. Everyone with the code can see all replies, including allergies.
 - Each browser keeps a random id, so a guest can change their own reply from the same phone but not anyone else's. Two people replying need two browsers.
+
+## Put it online
+
+See [DEPLOY.md](DEPLOY.md). It covers the Cloudflare account, the real settings and the link to send.

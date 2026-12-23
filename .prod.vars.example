@@ -1,0 +1,11 @@
+# Real settings for the online app. Copy this file to .prod.vars, which git ignores, and fill it in there.
+# Never put real values in this file: the repository is public.
+# `npm run deploy` uploads every line as an encrypted secret. Delete lines you do not know yet.
+# Keep each value inside double quotes, and avoid " and $ within it.
+
+# Required. The API refuses everyone until this is set. Make one with: openssl rand -hex 8
+INVITE_CODE=""
+EVENT_TITLE="Christmas dinner"
+EVENT_DATE=""
+EVENT_TIME=""
+EVENT_PLACE=""
