@@ -1,0 +1,124 @@
+@font-face {
+  font-family: "Tenor Sans";
+  src: url("fonts/tenor-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --red: #d4213d;
+  --pink: #ffc2cf;
+  --green: #0d5a40;
+  --white: #fff;
+  --ink: #4a0716;
+  --gutter: max(28px, env(safe-area-inset-left), env(safe-area-inset-right));
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html, body { overflow-x: clip; }
+
+body {
+  background: var(--white);
+  color: var(--ink);
+  font: 17px/1.45 "Tenor Sans", Optima, Candara, sans-serif;
+}
+
+/* Wrapping paper */
+.tiles { position: absolute; }
+
+/* Rounded up a few pixels so tiles land on whole pixels, which avoids hairlines between them. */
+.strip { display: block; width: 100%; width: round(up, 100%, 4px); }
+.backdrop { display: none; }
+
+.ground { fill: var(--ground); }
+.c { fill: var(--c); }
+.s { fill: var(--s); }
+
+.on-red { --ground: var(--red); }
+.on-pink { --ground: var(--pink); }
+.on-green { --ground: var(--green); }
+.on-white { --ground: var(--white); }
+
+.red-white { --c: var(--red); --s: var(--white); }
+.red-pink { --c: var(--red); --s: var(--pink); }
+.pink-red { --c: var(--pink); --s: var(--red); }
+.pink-white { --c: var(--pink); --s: var(--white); }
+.green-red { --c: var(--green); --s: var(--red); }
+.green-white { --c: var(--green); --s: var(--white); }
+.white-green { --c: var(--white); --s: var(--green); }
+
+/* The menu. Sizes are in em, so the whole card scales from its own font size. */
+main {
+  padding: 3.4em var(--gutter) 3.8em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+h1, h2, h3 { font-weight: 400; }
+h1 { color: var(--red); font-size: 2.65em; letter-spacing: -0.015em; line-height: 1.05; }
+h1 + p { margin-top: 0.8em; }
+
+section { margin-top: 3em; }
+h2 { color: var(--red); font-size: 1em; line-height: 1.2; }
+h3 { margin-top: 0.6em; font-size: 1.6em; line-height: 1.2; }
+section p { margin-top: 0.25em; }
+
+.pair { display: grid; gap: 1.5em; margin-top: 0.95em; }
+.pair h3 { margin-top: 0; font-size: 1.35em; }
+
+/* Tablets and up: a printed card lying on the wrapping paper, sized to fit the window's height. */
+@media screen and (min-width: 640px) {
+  body {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 3vh 32px;
+  }
+
+  .strip { display: none; }
+  .backdrop { display: block; position: fixed; inset: 0; }
+
+  main {
+    position: relative;
+    width: 100%;
+    max-width: 36em;
+    padding: 3.2em 3em 3.4em;
+    background: var(--white);
+    font-size: clamp(16px, 1.8vh, 30px);
+    line-height: 1.4;
+    box-shadow: 0 0.5em 2em rgb(74 7 22 / 0.4);
+  }
+
+  /* The fine printed border just inside the card's edge */
+  main::after {
+    content: "";
+    position: absolute;
+    inset: 0.8em;
+    border: 1px solid var(--red);
+    pointer-events: none;
+  }
+
+  section { margin-top: 2.3em; }
+  .pair { grid-template-columns: 1fr 1fr; gap: 1.1em 1.5em; }
+}
+
+/* Laptop windows are short, so the card tightens to stay on one screen. */
+@media screen and (min-width: 640px) and (max-height: 880px) {
+  body { padding-block: 16px; }
+  main { padding-block: 2.3em 2.2em; }
+  h1 { font-size: 2.3em; }
+  h1 + p { margin-top: 0.4em; }
+  section { margin-top: 1.6em; }
+  h3 { margin-top: 0.35em; }
+  .pair { margin-top: 0.5em; row-gap: 0.7em; }
+}
+
+@media print {
+  .strip { display: none; }
+  section { break-inside: avoid; }
+}

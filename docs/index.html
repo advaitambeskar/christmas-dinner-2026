@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#d4213d">
+  <title>Christmas dinner</title>
+  <meta name="description" content="The menu for Friday 25 December.">
+  <!-- Link preview in chat apps. These two addresses have to be absolute. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Christmas dinner">
+  <meta property="og:description" content="The menu for Friday 25 December.">
+  <meta property="og:url" content="https://advaitambeskar.github.io/christmas-dinner-2026/">
+  <meta property="og:image" content="https://advaitambeskar.github.io/christmas-dinner-2026/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/tenor-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- The tiles of the wrapping paper. Each has a ground, a main colour (--c) and a second colour (--s). -->
+  <svg class="tiles" width="0" height="0" aria-hidden="true">
+    <symbol id="tree" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="s" d="M44 76H56V100H44Z"/>
+      <path class="c" d="M50 8 74 44H26Z"/>
+      <path class="c" d="M50 32 86 80H14Z"/>
+    </symbol>
+    <symbol id="bauble" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="s" d="M48.5 0H51.5V18H58V28H42V18H48.5Z"/>
+      <circle class="c" cx="50" cy="59" r="33"/>
+      <path class="s" d="M18.4 50H81.6A33 33 0 0 1 81.6 68H18.4A33 33 0 0 1 18.4 50Z"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M50 4 60 40 96 50 60 60 50 96 40 60 4 50 40 40Z"/>
+      <path class="s" d="M50 26 55 45 74 50 55 55 50 74 45 55 26 50 45 45Z"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M0 0H50A50 50 0 0 1 100 50V100H50A50 50 0 0 1 0 50Z"/>
+      <path class="s" d="M11.4 8.6 91.4 88.6 88.6 91.4 8.6 11.4Z"/>
+    </symbol>
+    <symbol id="gift" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M14 38H86V100H14Z"/>
+      <path class="s" d="M42 38H58V100H42Z"/>
+      <path class="s" d="M50 38C20 38 16 10 32 10 44 10 50 26 50 38ZM50 38C80 38 84 10 68 10 56 10 50 26 50 38Z"/>
+    </symbol>
+    <symbol id="arch" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M0 100A100 100 0 0 1 100 0V100Z"/>
+      <path class="s" d="M50 100A50 50 0 0 1 100 50V100Z"/>
+    </symbol>
+    <!-- One sheet of paper, 4 tiles by 3 -->
+    <g id="sheet">
+      <use href="#bauble" x="0" y="0" width="100" height="100" class="on-pink red-white"/>
+      <use href="#leaf" x="100" y="0" width="100" height="100" class="on-red pink-red"/>
+      <use href="#tree" x="200" y="0" width="100" height="100" class="on-white green-red"/>
+      <use href="#arch" x="300" y="0" width="100" height="100" class="on-green pink-white"/>
+      <use href="#tree" x="0" y="100" width="100" height="100" class="on-green pink-red"/>
+      <use href="#star" x="100" y="100" width="100" height="100" class="on-white red-pink"/>
+      <use href="#bauble" x="200" y="100" width="100" height="100" class="on-red white-green"/>
+      <use href="#gift" x="300" y="100" width="100" height="100" class="on-pink green-red"/>
+      <use href="#leaf" x="0" y="200" width="100" height="100" class="on-white green-white"/>
+      <use href="#gift" x="100" y="200" width="100" height="100" class="on-red white-green"/>
+      <use href="#star" x="200" y="200" width="100" height="100" class="on-green pink-red"/>
+      <use href="#bauble" x="300" y="200" width="100" height="100" class="on-white red-pink"/>
+    </g>
+  </svg>
+
+  <!-- Phones get a strip of paper above and below the menu. Larger screens lay the menu on a full sheet. -->
+  <svg class="backdrop" width="100%" height="100%" aria-hidden="true">
+    <pattern id="paper" width="400" height="300" patternUnits="userSpaceOnUse" patternTransform="scale(1.6)">
+      <use href="#sheet"/>
+    </pattern>
+    <rect width="100%" height="100%" fill="url(#paper)"/>
+  </svg>
+  <svg class="strip" viewBox="0 0 400 200" aria-hidden="true"><use href="#sheet"/></svg>
+
+  <main>
+    <header>
+      <h1>Christmas dinner</h1>
+      <p>Friday 25 December</p>
+    </header>
+    <section>
+      <h2>To start</h2>
+      <h3>Bruschetta</h3>
+      <p>Tomato, basil &amp; balsamic vinegar</p>
+    </section>
+    <section>
+      <h2>The main event</h2>
+      <h3>Roast chicken</h3>
+      <p>Garlic, lemon, rosemary, thyme &amp; sage</p>
+    </section>
+    <section>
+      <h2>For the table</h2>
+      <div class="pair">
+        <div>
+          <h3>Brussels sprouts</h3>
+          <p>Garlic butter</p>
+        </div>
+        <div>
+          <h3>Roast potatoes</h3>
+          <p>Rosemary &amp; garlic</p>
+        </div>
+        <div>
+          <h3 lang="es">Arroz con espinacas</h3>
+          <p>Rice &amp; spinach</p>
+        </div>
+        <div>
+          <h3>Sauces</h3>
+          <p>Gravy &amp; cranberry</p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Guests’ choice</h2>
+      <div class="pair">
+        <div>
+          <h3>Dessert</h3>
+          <p>Yule&nbsp;log, lemon&nbsp;tart or&nbsp;tiramisu</p>
+        </div>
+        <div>
+          <h3>Wine</h3>
+          <p>Sauvignon&nbsp;Blanc, Chardonnay, Pinot&nbsp;Noir or&nbsp;Beaujolais</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <svg class="strip" viewBox="0 0 400 100" aria-hidden="true">
+      <use href="#star" x="0" y="0" width="100" height="100" class="on-red white-green"/>
+      <use href="#tree" x="100" y="0" width="100" height="100" class="on-pink green-red"/>
+      <use href="#gift" x="200" y="0" width="100" height="100" class="on-green pink-red"/>
+      <use href="#bauble" x="300" y="0" width="100" height="100" class="on-red pink-white"/>
+  </svg>
+</body>
+</html>
