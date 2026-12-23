@@ -13,6 +13,10 @@ A one-page menu for Christmas dinner, and a murder game to play at the table. Th
 
 The navigation on all three pages. Its look is in `docs/ribbon.css`, and its links are at the top of each page's `index.html`, so change a link in all three. The games hide it while someone is playing.
 
+## The opening
+
+The menu arrives as a present that unwraps itself, once per visit. Its look and timing are in `docs/opening.css`, and the script that starts it is in the `<head>` of `docs/index.html`. A tap speeds it up, and people who ask their device for less motion go straight to the menu. To see it again, open the page in a new tab. To remove it, delete that script.
+
 ## Dead by Dessert, the game
 
 A Mafia-style game for 5 to 16 people, each on their own phone, at `/mafia/`. One person starts a game and the others scan its square code.
