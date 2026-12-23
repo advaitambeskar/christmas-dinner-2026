@@ -1,0 +1,228 @@
+@font-face {
+  font-family: "Shrikhand";
+  src: url("fonts/shrikhand-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("fonts/familjen-grotesk-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --ink: #1a0b2e;
+  --white: #fff;
+  --pink: #ff8ac2;
+  --yellow: #ffd23f;
+  --red: #ff5136;
+  --violet: #3b1478;
+  --lilac: #c8a8ff;
+
+  /* The room: each phase repaints these. */
+  --room: var(--pink);
+  --text: var(--ink);
+  --accent: var(--ink);
+}
+
+/* Set on the body, not the root, so that it follows the phase's own room colour. */
+body { --on-accent: var(--room); }
+
+/* Night, talk and vote look different from across the table, so everyone can see who is still catching up. */
+[data-room="night"] { --room: var(--violet); --text: var(--white); --accent: var(--yellow); --on-accent: var(--ink); }
+[data-room="day"] { --room: var(--yellow); }
+[data-room="vote"] { --room: var(--red); }
+[data-room="verdict"] { --room: var(--lilac); }
+
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--room);
+  color: var(--text);
+  font: 500 17px/1.4 "Familjen Grotesk", "Trebuchet MS", sans-serif;
+  overflow-wrap: break-word;
+  transition: background-color 0.4s;
+}
+
+.tiles { position: absolute; }
+.strip { display: block; flex: none; width: 100%; max-height: 110px; background: var(--ink); }
+[data-playing] .strip { display: none; }
+
+.ground { fill: var(--ground); }
+.c { fill: var(--c); }
+.s { fill: var(--s); }
+.ink-white-red { --ground: var(--ink); --c: var(--white); --s: var(--red); }
+.red-white-ink { --ground: var(--red); --c: var(--white); --s: var(--ink); }
+.yellow-violet-red { --ground: var(--yellow); --c: var(--violet); --s: var(--red); }
+.violet-white-red { --ground: var(--violet); --c: var(--white); --s: var(--red); }
+.red-ink-yellow { --ground: var(--red); --c: var(--ink); --s: var(--yellow); }
+.yellow-red-ink { --ground: var(--yellow); --c: var(--red); --s: var(--ink); }
+
+/* Every role's tile has the same colours, so a glimpse across the table gives nothing away. */
+.tile { --ground: var(--yellow); --c: var(--ink); --s: var(--red); }
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 28px max(20px, env(safe-area-inset-right)) 28px max(20px, env(safe-area-inset-left));
+}
+
+h1, h2, #card h2 { font-family: "Shrikhand", "Cooper Black", serif; font-weight: 400; }
+th { font-weight: 500; }
+h1 { color: var(--accent); font-size: 2.6rem; line-height: 1.05; text-wrap: balance; }
+h1 + p { margin-top: 0.6rem; }
+h2 { margin-top: 2rem; color: var(--accent); font-size: 1.4rem; line-height: 1.2; }
+h2 + * { margin-top: 0.7rem; }
+p + p { margin-top: 0.6rem; }
+ul, ol { padding: 0; list-style: none; }
+
+/* Controls */
+button, input, select {
+  font: inherit;
+  color: inherit;
+  border-radius: 0;
+}
+
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.button {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin-top: 1.4rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.button.plain { background: none; color: var(--accent); }
+.button:disabled { opacity: 0.5; cursor: default; }
+
+label { display: block; margin-top: 1.4rem; }
+input, select {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin-top: 0.4rem;
+  padding: 0 0.9rem;
+  border: 2px solid currentColor;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1.15rem;
+}
+input.code { letter-spacing: 0.2em; text-transform: uppercase; }
+
+#notice {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  padding: 0.7rem 20px;
+  background: var(--ink);
+  color: var(--white);
+  text-align: center;
+}
+
+/* Lobby */
+.invite { display: flex; align-items: center; gap: 1rem; margin-top: 1.4rem; }
+.qr { flex: none; width: 150px; height: 150px; }
+.qr svg { display: block; width: 100%; height: 100%; }
+.invite strong { display: block; color: var(--accent); font-size: 2.3rem; font-weight: 700; letter-spacing: 0.04em; line-height: 1.2; }
+
+.people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.2rem; }
+.people li { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; min-height: 44px; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
+.people span { min-width: 0; }
+.people small { font-size: 0.85rem; text-align: right; }
+.people button { min-width: 44px; min-height: 44px; margin-right: -12px; border: 0; background: none; font-size: 1.4rem; line-height: 1; }
+
+/* Choosing a name */
+.names { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 1.2rem; }
+.names button {
+  width: 100%;
+  min-height: 52px;
+  height: 100%;
+  padding: 0.3rem 0.7rem;
+  border: 2px solid color-mix(in srgb, var(--text) 45%, transparent);
+  background: none;
+  text-align: left;
+  line-height: 1.2;
+}
+.names button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
+.names small { display: block; font-size: 0.85rem; }
+.wide { grid-column: 1 / -1; }
+
+.status { margin-top: 0.9rem; min-height: 2.9em; }
+.timer { margin-top: 1.4rem; color: var(--accent); font-size: 3.6rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.lead { font-size: 1.2rem; }
+
+blockquote { margin: 1.2rem 0; font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+blockquote small { display: block; font-size: 0.85rem; font-weight: 500; }
+
+.curse { display: flex; align-items: center; gap: 1rem; margin-top: 1.2rem; padding: 12px; background: var(--ink); color: var(--white); }
+.curse svg { flex: none; width: 72px; height: 72px; }
+.curse strong { display: block; font-size: 1.15rem; }
+
+.tally { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.tally th, .tally td { padding: 0.5rem 0; border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent); text-align: left; vertical-align: top; }
+.tally th { width: 40%; padding-right: 1rem; }
+
+.story li + li { margin-top: 0.4rem; }
+
+details { margin-top: 2rem; }
+summary { min-height: 44px; padding: 0.6rem 0; color: var(--accent); cursor: pointer; }
+.roles li { display: flex; gap: 0.9rem; margin-top: 0.9rem; }
+.roles svg { flex: none; width: 60px; height: 60px; }
+.roles strong { display: block; font-weight: 700; font-size: 1.15rem; }
+
+/* The secret card */
+#peek {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  min-height: calc(68px + env(safe-area-inset-bottom));
+  padding: 0 20px env(safe-area-inset-bottom);
+  border: 0;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 1.15rem;
+  font-weight: 700;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+#peek:focus-visible { outline-color: var(--yellow); outline-offset: -6px; }
+
+#card {
+  position: fixed;
+  inset: 0 0 calc(68px + env(safe-area-inset-bottom));
+  z-index: 2;
+  overflow: auto;
+  padding: 28px 20px;
+  background: var(--ink);
+  color: var(--white);
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#card > * { max-width: 28rem; margin-inline: auto; }
+#card svg { display: block; width: min(52vw, 26vh, 240px); height: min(52vw, 26vh, 240px); }
+#card h2 { margin-top: 1.2rem; font-size: 2.8rem; color: var(--yellow); }
+#card ul { margin-top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  body { transition: none; }
+}

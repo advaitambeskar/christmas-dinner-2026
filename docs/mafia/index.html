@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ff8ac2">
+  <title>Dead by Dessert</title>
+  <meta name="description" content="Someone at this table is a murderer.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dead by Dessert">
+  <meta property="og:description" content="Someone at this table is a murderer.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <!-- Picture tiles: a ground, a main colour (--c) and a second colour (--s). -->
+  <svg class="tiles" width="0" height="0" aria-hidden="true">
+    <symbol id="killer" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M58 4C40 18 34 42 36 62H58Z"/>
+      <path class="s" d="M36 66H58V96H36Z"/>
+      <path class="s" d="M76 34C84 47 87 52 87 59A11 11 0 0 1 65 59C65 52 68 47 76 34Z"/>
+    </symbol>
+    <symbol id="detective" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M4 50Q50 -4 96 50 50 104 4 50Z"/>
+      <circle class="s" cx="50" cy="50" r="20"/>
+      <circle class="ground" cx="50" cy="50" r="8"/>
+    </symbol>
+    <symbol id="doctor" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M50 92C10 62 2 42 11 25 21 7 43 10 50 28 57 10 79 7 89 25 98 42 90 62 50 92Z"/>
+      <path class="s" d="M20 47H80V52H20ZM28 38H33V61H28ZM41 38H46V61H41ZM54 38H59V61H54ZM67 38H72V61H67Z"/>
+    </symbol>
+    <symbol id="martyr" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="s" d="M50 4C66 22 65 38 50 40 35 38 34 22 50 4Z"/>
+      <path class="c" d="M36 46H64V70C64 78 72 76 72 84V94H28V74C28 68 36 70 36 62Z"/>
+    </symbol>
+    <symbol id="guest" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M25 8H75C78 36 70 53 54 56V84H71V93H29V84H46V56C30 53 22 36 25 8Z"/>
+      <path class="s" d="M31 26H69C68 41 62 49 50 49 38 49 32 41 31 26Z"/>
+    </symbol>
+    <symbol id="skull" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M50 8A37 37 0 0 0 13 45C13 58 20 66 30 70V92H70V70C80 66 87 58 87 45A37 37 0 0 0 50 8Z"/>
+      <circle class="s" cx="35" cy="47" r="10"/>
+      <circle class="s" cx="65" cy="47" r="10"/>
+      <path class="s" d="M50 57 56 68H44ZM41 78H45V92H41ZM55 78H59V92H55Z"/>
+    </symbol>
+    <symbol id="coffin" viewBox="0 0 100 100">
+      <path class="ground" d="M0 0H100V100H0Z"/>
+      <path class="c" d="M35 5H65L83 33 69 95H31L17 33Z"/>
+      <path class="s" d="M50 22 54 32 64 36 54 40 50 50 46 40 36 36 46 32Z"/>
+    </symbol>
+  </svg>
+
+  <svg class="strip" viewBox="0 0 600 100" aria-hidden="true">
+    <use href="#skull" x="0" width="100" height="100" class="ink-white-red"/>
+    <use href="#killer" x="100" width="100" height="100" class="red-white-ink"/>
+    <use href="#guest" x="200" width="100" height="100" class="yellow-violet-red"/>
+    <use href="#detective" x="300" width="100" height="100" class="violet-white-red"/>
+    <use href="#coffin" x="400" width="100" height="100" class="red-ink-yellow"/>
+    <use href="#doctor" x="500" width="100" height="100" class="yellow-red-ink"/>
+  </svg>
+
+  <p id="notice" role="status" hidden></p>
+  <main id="screen"><noscript><h1>Dead by Dessert</h1><p>This game needs JavaScript turned on.</p></noscript></main>
+
+  <!-- Stays in the page while the screen above it changes, so an update never closes a card someone is holding open. -->
+  <div id="card" hidden></div>
+  <button id="peek" type="button" aria-expanded="false" aria-controls="card" hidden>Hold to see your card</button>
+</body>
+</html>
