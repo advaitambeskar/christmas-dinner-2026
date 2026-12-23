@@ -11,5 +11,12 @@
   "durable_objects": {
     "bindings": [{ "name": "TABLES", "class_name": "Table" }]
   },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Table"] }]
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Table"] }],
+  // Only for the test copy Cloudflare builds for each pull request. It does not inherit the bindings above,
+  // so repeat every one here. Each copy gets its own storage, separate from the live site.
+  "previews": {
+    "durable_objects": {
+      "bindings": [{ "name": "TABLES", "class_name": "Table" }]
+    }
+  }
 }
