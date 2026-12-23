@@ -30,9 +30,11 @@ body {
 
 /* Wrapping paper */
 .tiles { position: absolute; }
+
 /* Rounded up a few pixels so tiles land on whole pixels, which avoids hairlines between them. */
 .strip { display: block; width: 100%; width: round(up, 100%, 4px); }
 .backdrop { display: none; }
+
 .ground { fill: var(--ground); }
 .c { fill: var(--c); }
 .s { fill: var(--s); }
@@ -66,7 +68,7 @@ h2 { color: var(--red); font-size: 1em; line-height: 1.2; }
 h3 { margin-top: 0.6em; font-size: 1.6em; line-height: 1.2; }
 section p { margin-top: 0.25em; }
 
-.pair { display: grid; gap: 1.5em 1.5em; margin-top: 0.95em; }
+.pair { display: grid; gap: 1.5em; margin-top: 0.95em; }
 .pair h3 { margin-top: 0; font-size: 1.35em; }
 
 /* Tablets and up: a printed card lying on the wrapping paper, sized to fit the window's height. */
