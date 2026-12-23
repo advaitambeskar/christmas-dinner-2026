@@ -5,14 +5,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "Familjen Grotesk";
-  src: url("fonts/familjen-grotesk-latin-ext-wght-normal.woff2") format("woff2");
-  font-weight: 400 700;
-  font-display: swap;
-  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF;
-}
-
 :root {
   color-scheme: light;
   --red: #d4213d;
@@ -36,7 +28,9 @@ body {
 
 /* Wrapping paper */
 .tiles { position: absolute; }
-.paper { display: block; width: 100%; }
+/* Rounded up a few pixels so tiles land on whole pixels, which avoids hairlines between them. */
+.paper { display: block; width: 100%; width: round(up, 100%, 4px); }
+header, main { overflow: clip; }
 .ground { fill: var(--ground); }
 .c { fill: var(--c); }
 .s { fill: var(--s); }
@@ -87,8 +81,9 @@ section p { margin-top: 6px; }
 .mains { background: var(--red); color: var(--white); }
 .guests { background: var(--green); color: var(--white); }
 
-/* On a wide screen the title and paper stay put while the menu scrolls. */
-@media (min-width: 800px) {
+/* Laptops, and phones or tablets held sideways: title and paper on the left, the whole menu on the right.
+   Type follows the height as well as the width, so the menu fits on one screen. */
+@media screen and (min-width: 640px) and (min-aspect-ratio: 1/1) {
   body { display: grid; grid-template-columns: 1fr 1fr; }
 
   header {
@@ -97,12 +92,51 @@ section p { margin-top: 6px; }
     display: flex;
     flex-direction: column;
     height: 100vh;
+    height: 100svh;
   }
 
-  header .paper { flex: 1; min-height: 0; }
-  .title, section { padding-inline: clamp(32px, 4vw, 64px); }
-  h1 { font-size: clamp(56px, 6.4vw, 104px); }
-  h3 { font-size: clamp(32px, 3.4vw, 48px); }
+  /* Whole tiles at 4:3, cropped only when the window is short. */
+  header .paper {
+    flex: 0 1 37.5vw;
+    flex-basis: calc(round(up, 50vw, 16px) * 0.75);
+    width: round(up, 100%, 16px);
+    min-height: 0;
+  }
+
+  .title {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 20px;
+  }
+
+  h1 { font-size: clamp(44px, min(7.4vw, 13vh), 160px); }
+  h1 + p { margin-top: clamp(8px, 2vh, 24px); font-size: clamp(18px, 1.6vw, 28px); }
+
+  main {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
+  section {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: clamp(16px, 2.6vh, 40px);
+  }
+
+  .mains { flex-grow: 2; }
+  .title, section { padding-inline: clamp(24px, 4vw, 96px); }
+  h2, section p { font-size: clamp(16px, min(1.5vw, 2.4vh), 28px); }
+  h3 { margin-top: clamp(10px, 1.7vh, 24px); font-size: clamp(28px, min(3.3vw, 4.8vh), 72px); }
+  section p { margin-top: 4px; }
+
+  /* The paper beside the menu is always in view, so it needs no second strip. */
+  main .paper { display: none; }
 }
 
 @media print {
