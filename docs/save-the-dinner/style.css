@@ -111,7 +111,30 @@ legend { padding: 0; color: var(--red); font-size: 19px; }
 .cats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .cats span { min-height: 44px; padding-inline: 14px; }
 .setup .big { margin-top: 30px; }
-.setup .link { align-self: center; margin-top: 8px; }
+.setup .link { align-self: center; margin-top: 14px; }
+.setup .bad { margin-top: 14px; }
+
+.join { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--pink); }
+.join div { display: flex; gap: 8px; margin-top: 8px; }
+.join input { flex: 1; min-height: 48px; padding: 8px 12px; border: 1px solid var(--ink); border-radius: 4px; background: var(--white); text-transform: uppercase; }
+.join input::placeholder { text-transform: none; }
+.join button { min-height: 48px; padding: 8px 22px; border: 1px solid var(--ink); border-radius: 4px; background: none; }
+
+/* A table for several phones */
+.lobby h1, .pick h1, .settings h1 { color: var(--red); }
+.lobby h1 + p, .pick h1 + p { margin-top: 10px; }
+.lobby b { font-weight: 400; color: var(--red); overflow-wrap: anywhere; }
+.qr { width: min(62vw, 230px); aspect-ratio: 1; margin: 18px auto; }
+.qr svg { display: block; width: 100%; height: 100%; }
+.teams { display: grid; gap: 8px; margin-top: 10px; }
+.teams button { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 8px 16px; border: 0; border-radius: 4px; background: var(--ground); color: var(--on); font-size: 20px; }
+.teams button span:last-child { flex: none; font-size: 16px; }
+.teams [aria-pressed="true"] { outline: 3px solid var(--ink); outline-offset: 3px; }
+.teams [aria-pressed="true"] span:first-child::after { content: " (you)"; }
+.lobby .big, .settings .big { margin-top: 26px; }
+.links { display: grid; justify-items: center; margin-top: 8px; }
+#offline { position: fixed; inset: auto 0 0; padding: 10px 16px max(10px, env(safe-area-inset-bottom)); background: var(--ink); color: var(--white); text-align: center; }
+#offline[hidden] { display: none; }
 
 /* Between turns, and the end. Text sits straight on the team's colour. */
 .on { color: var(--on); }

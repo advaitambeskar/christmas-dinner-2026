@@ -27,9 +27,13 @@ A Mafia-style game for 5 to 16 people, each on their own phone, at `/mafia/`. On
 
 ## Save the Dinner
 
-A word-guessing game for one shared phone, in `docs/save-the-dinner`, at https://christmas-dinner-2026.advait-account.workers.dev/save-the-dinner/. It has no server: scores and used words stay on the phone.
+A word-guessing game for one phone passed around, or several phones joined with a code, at https://christmas-dinner-2026.advait-account.workers.dev/save-the-dinner/.
 
-The words are in `docs/save-the-dinner/words.txt`, one card per line, as `Shrek: green, ogre, donkey`. The game skips any line it can't read, and "See all the words" in the game lists the ones it skipped.
+- `docs/save-the-dinner/` is the page. `rules.js` holds the rules, and both the page and the server use it.
+- The words are in `docs/save-the-dinner/words.txt`, one card per line, as `Shrek: green, ogre, donkey`. The game skips any line it can't read, and "See all the words" in the game lists the ones it skipped.
+- On one phone there is no server: scores and used words stay on that phone.
+- On several phones, `worker/save-the-dinner/` holds the game, so words don't repeat between phones. It forgets the game 12 hours after the last tap. It uses `docs/mafia/qr.js` to draw the square code.
+- Check the rules and the word list: `node --test worker/save-the-dinner/rules.test.js`.
 
 ## Before you publish
 
