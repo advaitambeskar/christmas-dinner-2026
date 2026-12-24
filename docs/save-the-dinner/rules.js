@@ -3,7 +3,7 @@
 
 export const NAMES = ['Holly', 'Ivy', 'Mistletoe', 'Robin'];
 // The dishes on the menu. One table plays one turn for each.
-export const DISHES = ['Bruschetta', 'Roast chicken', 'Brussels sprouts', 'Roast potatoes', 'Arroz con espinacas', 'Gravy', 'Cranberry sauce', 'Dessert', 'Wine'];
+export const DISHES = ['Bruschetta', 'Roast chicken', 'Brussels sprouts', 'Mashed potatoes', 'Arroz con espinacas', 'Gravy', 'Cranberry sauce', 'Dessert', 'Wine'];
 export const POINTS = { got: 1, skip: 0, buzz: -1 };
 
 const CHOICES = { mode: ['teams', 'table'], count: [2, 3, 4], turns: [3, 4, 6, 8], target: [4, 5, 7], secs: [45, 60, 90] };
